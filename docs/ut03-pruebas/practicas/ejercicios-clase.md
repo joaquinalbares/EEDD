@@ -3,8 +3,8 @@
 ---
 
 /// note | Cómo se evalúan estos ejercicios
-* Las **actividades de cuaderno (AC)** se hacen a mano en tu cuaderno y cuentan para el **10 % de cuaderno**.
-* Los **ejercicios de clase (EC)** se hacen en el aula, de forma guiada, y cuentan para el **10 % de ejercicios de clase**. Se corrigen en clase; enseña al profesor el resultado (cuaderno, pantalla o repositorio) antes de que termine la sesión.
+* Las **actividades de cuaderno (AC)** se hacen a mano en tu cuaderno y cuentan para el **15 % de libreta**.
+* Los **ejercicios de clase (EC)** se hacen en el aula, de forma guiada, y cuentan para el **15 % de ejercicios de clase**. Se corrigen en clase; enseña al profesor el resultado (cuaderno, pantalla o repositorio) antes de que termine la sesión.
 
 Todos los proyectos Java de la unidad usan **IntelliJ IDEA**, **JDK 21**, **Maven** y **JUnit 5**. El paquete de todos los ejercicios es `es.albares.eedd.ut03`.
 ///

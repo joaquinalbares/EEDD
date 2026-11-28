@@ -2,7 +2,8 @@
 
 | | |
 |---|---|
-| **Resultados de aprendizaje y criterios de evaluación** | Actividad de inicio de curso. Prepara las destrezas necesarias para RA2 – CE a) y RA2 – CE c) |
+| **Entrega en el aula virtual** | **UT00-P01**, junto con las prácticas 01, 02 y 03 de esta unidad |
+| **Resultados de aprendizaje y criterios de evaluación** | RA2 – CE c). Se califica dentro de las prácticas en el aula virtual del RA2 |
 | **Duración estimada** | 2 sesiones (2 h): 1 h para Xubuntu y 1 h para PowerShell |
 | **Modalidad** | Individual |
 | **Sistemas operativos** | Xubuntu 24.04 y Windows 11 |

@@ -97,22 +97,27 @@ El curso se divide en 6 Unidades de Trabajo (UT) distribuidas en 50 sesiones lec
 
 Para la recogida de información y comprobación de adquisición de competencias se utilizarán:
 
-1. **Teoría y Ejercicios Prácticos:** Pruebas teórico-prácticas por cada UT para comprobar conocimientos y capacidades prácticas.
-2. **Ejercicios de Clase:** Ejercicios guiados realizados durante las sesiones lectivas.
-3. **Revisión del Cuaderno/Apuntes:** Seguimiento de las notas, aclaraciones y reflexiones que el alumno recopila verbalmente en clase.
-4. **Prácticas:** Ejercicios y proyectos que el alumno resuelve de forma autónoma.
+1. **Examen teórico-práctico:** una prueba por cada UT para comprobar conocimientos y capacidades prácticas.
+2. **Prácticas en el aula virtual:** prácticas que resuelves de forma autónoma y entregas en Moodle.
+3. **Ejercicios de clase:** ejercicios guiados realizados durante las sesiones lectivas.
+4. **Libreta:** notas, ejercicios, esquemas y reflexiones que recoges en clase.
 
 ---
 
-### Ponderación de Instrumentos por Bloque
+### Ponderación de Instrumentos por Resultado de Aprendizaje
 
-Cada Resultado de Aprendizaje se evalúa dividiéndose en bloques de criterios. La calificación de cada bloque se obtiene mediante la siguiente estructura de ponderaciones:
+Cada Resultado de Aprendizaje se evalúa dividiéndose en bloques de criterios. La nota de cada bloque se obtiene sumando la nota de cada instrumento con la ponderación de su RA:
 
-| Instrumento de Evaluación | Ponderación |
-| --- | --- |
-| **Teoría + Ejercicios Prácticos (Exámenes/Prácticas)** | **80%** |
-| **Ejercicios de Clase** | **10%** |
-| **Revisión del Cuaderno / Apuntes** | **10%** |
+| RA | Examen teórico-práctico | Prácticas en el aula virtual | Ejercicios de clase | Libreta |
+| --- | --- | --- | --- | --- |
+| **RA1** | 55 % | 15 % | 15 % | 15 % |
+| **RA2** | 40 % | 30 % | 15 % | 15 % |
+| **RA3** | 45 % | 25 % | 15 % | 15 % |
+| **RA4** | 40 % | 30 % | 15 % | 15 % |
+| **RA5** | 55 % | 15 % | 15 % | 15 % |
+| **RA6** | 55 % | 15 % | 15 % | 15 % |
+
+Las prácticas de la UT00 (entregas UT00-P01 y UT00-P02) cuentan dentro de las prácticas del **RA2**.
 
 ---
 
