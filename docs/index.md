@@ -97,10 +97,11 @@ El curso se divide en 6 Unidades de Trabajo (UT) distribuidas en 50 sesiones lec
 
 Para la recogida de información y comprobación de adquisición de competencias se utilizarán:
 
-1. **Examen teórico-práctico:** una prueba por cada UT para comprobar conocimientos y capacidades prácticas.
-2. **Prácticas en el aula virtual:** prácticas que resuelves de forma autónoma y entregas en Moodle.
-3. **Ejercicios de clase:** ejercicios guiados realizados durante las sesiones lectivas.
-4. **Libreta:** notas, ejercicios, esquemas y reflexiones que recoges en clase.
+1. **Examen teórico-práctico:** una prueba por cada UT que evalúa todos sus criterios de evaluación.
+2. **Cuestionario:** test en el aula virtual sobre los contenidos más teóricos de la UT. Cuenta dentro del porcentaje del examen.
+3. **Prácticas en el aula virtual:** prácticas que resuelves de forma autónoma y entregas en Moodle.
+4. **Ejercicios de clase:** ejercicios guiados realizados durante las sesiones lectivas.
+5. **Libreta:** notas, ejercicios, esquemas y reflexiones que recoges en clase.
 
 ---
 
