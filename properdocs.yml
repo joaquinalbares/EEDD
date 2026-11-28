@@ -22,6 +22,7 @@ nav:
     - PRÁCTICA 02: ut03-pruebas/practicas/practica02.md
     - PRÁCTICA 03: ut03-pruebas/practicas/practica03.md
     - EJERCICIOS DE CLASE: ut03-pruebas/practicas/ejercicios-clase.md
+    - EJERCICIO CAJA BLANCA: ut03-pruebas/practicas/ejercicio-caja-blanca-fidelizacion.md
 
 theme:
   name: readthedocs
