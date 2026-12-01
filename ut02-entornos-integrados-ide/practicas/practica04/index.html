@@ -56,17 +56,21 @@
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica03/">PRÁCTICA 03</a>
                   </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
               </ul>
               <p class="caption"><span class="caption-text">UT01</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/">CONTENIDOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/ut01/">CONTENIDOS</a>
                   </li>
-                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/practica01/">PRÁCTICA 01</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicio-libreta-lenguajes/">EJERCICIO DE LIBRETA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
                   </li>
               </ul>
               <p class="caption"><span class="caption-text">UT02</span></p>
               <ul class="current">
-                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/">CONTENIDOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/ut02/">CONTENIDOS</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../practica01/">PRÁCTICA 01</a>
                   </li>
@@ -159,7 +163,17 @@
               </ul>
               <p class="caption"><span class="caption-text">UT03</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/teoria/">CONTENIDOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/teoria/ut03/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/ejercicio-caja-blanca-fidelizacion/">EJERCICIO CAJA BLANCA</a>
                   </li>
               </ul>
       </div>
@@ -186,7 +200,7 @@
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
             <div class="section" itemprop="articleBody">
               
-                <h1 id="practica-ut02p04-instalacion-y-configuracion-de-intellij-idea-para-java">Práctica UT02P04: Instalación y configuración de IntelliJ IDEA para Java</h1>
+                <h2 id="ut02-practica-04-instalacion-y-configuracion-de-intellij-idea-para-java">UT02 - PRÁCTICA 04 · Instalación y configuración de IntelliJ IDEA para Java</h2>
 <table>
 <thead>
 <tr>
@@ -214,7 +228,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="objetivos">🎯 Objetivos</h2>
+<h3 id="objetivos">🎯 Objetivos</h3>
 <ul>
 <li>Instalar <strong>IntelliJ IDEA</strong> en Xubuntu y en Windows 11.</li>
 <li>Añadir y eliminar <em>plugins</em>.</li>
@@ -224,7 +238,7 @@
 <li>Configurar las actualizaciones.</li>
 <li>Comparar IntelliJ IDEA con VS Code generando el ejecutable del mismo código en los dos entornos.</li>
 </ul>
-<h2 id="requisitos">🧰 Requisitos</h2>
+<h3 id="requisitos">🧰 Requisitos</h3>
 <ul>
 <li>Haber terminado la <strong>Práctica 02</strong> (Temurin 21 con <code>JAVA_HOME</code> y <code>PATH</code>) y la <strong>Práctica 03</strong> (VS Code con el proyecto <code>hola-vscode</code>).</li>
 <li>Al menos <strong>8 GB de RAM</strong> (IntelliJ consume bastante más memoria que VS Code).</li>
@@ -244,23 +258,23 @@
 <p>Durante la práctica, completa en tu <strong>cuaderno</strong> una tabla comparativa entre <strong>VS Code</strong> e <strong>IntelliJ IDEA</strong> con estas filas: tipo de herramienta (editor o IDE), licencia, forma de instalación en cada sistema, memoria que consume, cómo se añaden módulos, cómo se configura el JDK, cómo se ejecuta y depura, y cómo se actualiza. La usarás en el último apartado.</p>
 </div>
 <hr />
-<h2 id="1-instalacion-en-xubuntu-2404">1. Instalación en Xubuntu 24.04</h2>
+<h3 id="1-instalacion-en-xubuntu-2404">1. Instalación en Xubuntu 24.04</h3>
 <p>En Linux, la forma más sencilla y oficial de instalar IntelliJ IDEA es mediante <strong>Snap</strong>, el sistema de paquetes de Canonical. Los paquetes Snap se actualizan solos en segundo plano.</p>
-<h3 id="paso-1-comprobar-que-snap-esta-disponible">Paso 1: Comprobar que Snap está disponible</h3>
+<h4 id="paso-1-comprobar-que-snap-esta-disponible">Paso 1: Comprobar que Snap está disponible</h4>
 <p>Xubuntu 24.04 trae Snap instalado. Compruébalo:</p>
 <div class="highlight"><pre><span></span><code>snap<span class="w"> </span>version
 </code></pre></div>
 <p>Si no aparece, instálalo:</p>
 <div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>update<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>snapd
 </code></pre></div>
-<h3 id="paso-2-instalar-intellij-idea">Paso 2: Instalar IntelliJ IDEA</h3>
+<h4 id="paso-2-instalar-intellij-idea">Paso 2: Instalar IntelliJ IDEA</h4>
 <div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>snap<span class="w"> </span>install<span class="w"> </span>intellij-idea<span class="w"> </span>--classic
 </code></pre></div>
 <details>
 <summary>¿Qué significa <code>--classic</code>?</summary>
 <p>Los paquetes Snap se ejecutan normalmente <strong>aislados</strong> del resto del sistema. Un IDE necesita acceder a tus carpetas, al JDK, a Git…, así que se instala en modo <strong>clásico</strong>, sin ese aislamiento. Por eso Snap te pide confirmarlo con <code>--classic</code>.</p>
 </details>
-<h3 id="paso-3-comprobar-la-instalacion">Paso 3: Comprobar la instalación</h3>
+<h4 id="paso-3-comprobar-la-instalacion">Paso 3: Comprobar la instalación</h4>
 <div class="highlight"><pre><span></span><code>snap<span class="w"> </span>list<span class="w"> </span>intellij-idea
 snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 </code></pre></div>
@@ -274,10 +288,10 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 <p>En este caso tendrás que actualizarlo a mano y, si quieres el comando en la terminal, añadir la carpeta <code>bin</code> al <code>PATH</code> como en la práctica 02. También puedes usar <strong>JetBrains Toolbox</strong>, una aplicación que instala y actualiza todos los IDE de JetBrains.</p>
 </details>
 <hr />
-<h2 id="2-instalacion-en-windows-11">2. Instalación en Windows 11</h2>
-<h3 id="paso-1-descargar-el-instalador">Paso 1: Descargar el instalador</h3>
+<h3 id="2-instalacion-en-windows-11">2. Instalación en Windows 11</h3>
+<h4 id="paso-1-descargar-el-instalador">Paso 1: Descargar el instalador</h4>
 <p>Entra en <a href="https://www.jetbrains.com/idea/download/">jetbrains.com/idea/download</a>, selecciona <strong>Windows</strong> y descarga el instalador <strong><code>.exe</code></strong>.</p>
-<h3 id="paso-2-ejecutar-el-instalador">Paso 2: Ejecutar el instalador</h3>
+<h4 id="paso-2-ejecutar-el-instalador">Paso 2: Ejecutar el instalador</h4>
 <p>En la pantalla <strong>Installation Options</strong>, marca estas opciones:</p>
 <table>
 <thead>
@@ -311,7 +325,7 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 </tbody>
 </table>
 <p>Termina la instalación y <strong>reinicia</strong> el equipo si te lo pide: es necesario para que se aplique el cambio en el <code>PATH</code>.</p>
-<h3 id="paso-3-comprobar-el-path">Paso 3: Comprobar el <code>PATH</code></h3>
+<h4 id="paso-3-comprobar-el-path">Paso 3: Comprobar el <code>PATH</code></h4>
 <p>En una <strong>nueva</strong> ventana de PowerShell:</p>
 <div class="highlight"><pre><span></span><code><span class="nv">$env:Path</span> <span class="n">-split</span> <span class="s1">';'</span> <span class="p">|</span> <span class="nb">Select-String</span> <span class="s2">"JetBrains"</span>
 </code></pre></div>
@@ -319,8 +333,8 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 <div class="highlight"><pre><span></span><code><span class="n">idea64</span>
 </code></pre></div>
 <hr />
-<h2 id="3-primer-arranque">3. Primer arranque</h2>
-<h3 id="paso-1-pantalla-de-bienvenida">Paso 1: Pantalla de bienvenida</h3>
+<h3 id="3-primer-arranque">3. Primer arranque</h3>
+<h4 id="paso-1-pantalla-de-bienvenida">Paso 1: Pantalla de bienvenida</h4>
 <p>Al abrirlo por primera vez:</p>
 <ol>
 <li>Acepta el <strong>acuerdo de usuario</strong>.</li>
@@ -328,7 +342,7 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 <li>Si te ofrece la prueba de las funciones avanzadas, <strong>no la actives</strong>: la versión gratuita es suficiente.</li>
 </ol>
 <p>Llegarás a la pantalla <strong>Welcome to IntelliJ IDEA</strong>.</p>
-<h3 id="paso-2-tema-e-idioma">Paso 2: Tema e idioma</h3>
+<h4 id="paso-2-tema-e-idioma">Paso 2: Tema e idioma</h4>
 <ol>
 <li>En la pantalla de bienvenida, abre <strong>Customize</strong>.</li>
 <li>En <strong>Color theme</strong>, elige el tema que prefieras.</li>
@@ -339,17 +353,17 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 <p>Como el IDE está en inglés, en esta práctica los menús aparecen con su nombre original. En Windows y Linux, la configuración se abre en <strong>File → Settings</strong> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-s">S</kbd></span>).</p>
 </div>
 <hr />
-<h2 id="4-plugins-anadir-y-eliminar-modulos">4. <em>Plugins</em>: añadir y eliminar módulos</h2>
+<h3 id="4-plugins-anadir-y-eliminar-modulos">4. <em>Plugins</em>: añadir y eliminar módulos</h3>
 <p>En IntelliJ, los módulos adicionales se llaman <em><strong>plugins</strong></em>. A diferencia de VS Code, el soporte para Java ya viene <strong>incluido de serie</strong>.</p>
-<h3 id="paso-1-ver-los-plugins-instalados">Paso 1: Ver los <em>plugins</em> instalados</h3>
+<h4 id="paso-1-ver-los-plugins-instalados">Paso 1: Ver los <em>plugins</em> instalados</h4>
 <p>Abre <strong>File → Settings → Plugins</strong> y entra en la pestaña <strong>Installed</strong>. Localiza los <em>plugins</em> de Java, Maven, Git y JUnit que vienen de serie.</p>
-<h3 id="paso-2-instalar-un-plugin">Paso 2: Instalar un <em>plugin</em></h3>
+<h4 id="paso-2-instalar-un-plugin">Paso 2: Instalar un <em>plugin</em></h4>
 <ol>
 <li>Entra en la pestaña <strong>Marketplace</strong>.</li>
 <li>Busca <strong>Key Promoter X</strong>. Este <em>plugin</em> te enseña los atajos de teclado: cada vez que usas el ratón para algo que tiene atajo, te lo muestra.</li>
 <li>Pulsa <strong>Install</strong> y reinicia el IDE cuando te lo pida.</li>
 </ol>
-<h3 id="paso-3-desinstalar-un-plugin">Paso 3: Desinstalar un <em>plugin</em></h3>
+<h4 id="paso-3-desinstalar-un-plugin">Paso 3: Desinstalar un <em>plugin</em></h4>
 <p>Instala también el <em>plugin</em> <strong>VSCode Keymap</strong>, que permite usar en IntelliJ los mismos atajos de teclado que en VS Code. Después, en la pestaña <strong>Installed</strong>, búscalo, despliega la flecha junto a <strong>Disable</strong> y elige <strong>Uninstall</strong>. Reinicia el IDE.</p>
 <details>
 <summary>Desactivar no es lo mismo que desinstalar</summary>
@@ -360,9 +374,9 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 <p>Desactivar <em>plugins</em> que no usas hace que el IDE arranque más rápido y consuma menos memoria.</p>
 </details>
 <hr />
-<h2 id="5-configurar-el-jdk">5. Configurar el JDK</h2>
+<h3 id="5-configurar-el-jdk">5. Configurar el JDK</h3>
 <p>IntelliJ llama <strong>SDK</strong> al kit de desarrollo con el que compila un proyecto. Vamos a registrar el <strong>Temurin 21</strong> de la práctica 02.</p>
-<h3 id="paso-1-anadir-el-jdk">Paso 1: Añadir el JDK</h3>
+<h4 id="paso-1-anadir-el-jdk">Paso 1: Añadir el JDK</h4>
 <ol>
 <li>Abre <strong>File → Project Structure</strong> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-s">S</kbd></span>). Si estás en la pantalla de bienvenida, crea antes el proyecto del apartado 6.</li>
 <li>En <strong>Platform Settings → SDKs</strong>, pulsa <strong>+</strong> y elige <strong>Add JDK from disk…</strong></li>
@@ -381,8 +395,8 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 <p>En el desplegable del SDK, IntelliJ ofrece la opción <strong>Download JDK…</strong>. <strong>No la uses</strong> en esta práctica: trabajamos con el Temurin 21 que instalaste y configuraste tú.</p>
 </div>
 <hr />
-<h2 id="6-crear-ejecutar-y-depurar-un-proyecto-java">6. Crear, ejecutar y depurar un proyecto Java</h2>
-<h3 id="paso-1-crear-el-proyecto">Paso 1: Crear el proyecto</h3>
+<h3 id="6-crear-ejecutar-y-depurar-un-proyecto-java">6. Crear, ejecutar y depurar un proyecto Java</h3>
+<h4 id="paso-1-crear-el-proyecto">Paso 1: Crear el proyecto</h4>
 <ol>
 <li>Elige <strong>New Project</strong> en la pantalla de bienvenida (o <strong>File → New → Project</strong>).</li>
 <li>Rellena el asistente:</li>
@@ -428,7 +442,7 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 └── hola-intellij.iml   ← descripción del módulo
 </code></pre></div>
 <p>Al compilar aparecerá también la carpeta <code>out/</code>, con los ficheros <code>.class</code>.</p>
-<h3 id="paso-2-escribir-el-programa">Paso 2: Escribir el programa</h3>
+<h4 id="paso-2-escribir-el-programa">Paso 2: Escribir el programa</h4>
 <p>Sustituye el contenido de <code>src/Main.java</code> por el mismo programa de la práctica 03, cambiando solo el nombre de la clase y el mensaje:</p>
 <div class="highlight"><pre><span></span><code><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Main</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -446,9 +460,9 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 <span class="w">    </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
-<h3 id="paso-3-ejecutar">Paso 3: Ejecutar</h3>
+<h4 id="paso-3-ejecutar">Paso 3: Ejecutar</h4>
 <p>Pulsa el triángulo verde ▶ junto al método <code>main</code> y elige <strong>Run 'Main.main()'</strong> (o <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f10">F10</kbd></span>). La salida aparece en la ventana <strong>Run</strong>, en la parte inferior.</p>
-<h3 id="paso-4-depurar">Paso 4: Depurar</h3>
+<h4 id="paso-4-depurar">Paso 4: Depurar</h4>
 <ol>
 <li>Haz clic en el margen izquierdo de la línea <code>suma = suma + i;</code> para poner un <strong>punto de ruptura</strong>.</li>
 <li>Pulsa el triángulo verde y elige <strong>Debug 'Main.main()'</strong> (o <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f9">F9</kbd></span>).</li>
@@ -460,17 +474,17 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 <p>Compara la depuración con la de VS Code en la práctica 03: ¿qué ventanas y atajos cambian? ¿Cuál te resulta más cómoda? Anótalo en tu tabla comparativa.</p>
 </div>
 <hr />
-<h2 id="7-personalizar-y-automatizar-el-entorno">7. Personalizar y automatizar el entorno</h2>
-<h3 id="paso-1-tamano-de-letra">Paso 1: Tamaño de letra</h3>
+<h3 id="7-personalizar-y-automatizar-el-entorno">7. Personalizar y automatizar el entorno</h3>
+<h4 id="paso-1-tamano-de-letra">Paso 1: Tamaño de letra</h4>
 <p>En <strong>File → Settings → Editor → Font</strong>, cambia <strong>Size</strong> a 16.</p>
-<h3 id="paso-2-acciones-al-guardar">Paso 2: Acciones al guardar</h3>
+<h4 id="paso-2-acciones-al-guardar">Paso 2: Acciones al guardar</h4>
 <p>En <strong>File → Settings → Tools → Actions on Save</strong>, marca:</p>
 <ul>
 <li><strong>Reformat code</strong>: da formato al código automáticamente.</li>
 <li><strong>Optimize imports</strong>: elimina los <code>import</code> que no se usan.</li>
 </ul>
 <p>IntelliJ guarda los cambios automáticamente, así que estas acciones se aplican también cuando cambias de ventana. Pruébalo: desordena la sangría de <code>Main.java</code>, pulsa <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> y observa cómo se corrige.</p>
-<h3 id="paso-3-plantillas-de-codigo-live-templates">Paso 3: Plantillas de código (<em>live templates</em>)</h3>
+<h4 id="paso-3-plantillas-de-codigo-live-templates">Paso 3: Plantillas de código (<em>live templates</em>)</h4>
 <p>Las plantillas escriben fragmentos de código por ti. En una línea vacía dentro de una clase o un método, escribe la abreviatura y pulsa <span class="keys"><kbd class="key-tab">Tab</kbd></span>:</p>
 <table>
 <thead>
@@ -496,7 +510,7 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 </table>
 <p>Puedes ver y modificar todas las plantillas en <strong>File → Settings → Editor → Live Templates</strong>.</p>
 <hr />
-<h2 id="8-configurar-las-actualizaciones">8. Configurar las actualizaciones</h2>
+<h3 id="8-configurar-las-actualizaciones">8. Configurar las actualizaciones</h3>
 <p>Abre <strong>File → Settings → Appearance &amp; Behavior → System Settings → Updates</strong>:</p>
 <table>
 <thead>
@@ -525,11 +539,11 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 </ul>
 </div>
 <hr />
-<h2 id="9-el-mismo-codigo-en-dos-entornos">9. El mismo código en dos entornos</h2>
+<h3 id="9-el-mismo-codigo-en-dos-entornos">9. El mismo código en dos entornos</h3>
 <p>Abre en IntelliJ el proyecto <strong><code>hola-vscode</code></strong> que creaste en la práctica 03 (<strong>File → Open</strong> y selecciona la carpeta). Ejecútalo y comprueba que funciona igual que en VS Code.</p>
 <p>Observa qué carpetas y ficheros nuevos ha creado IntelliJ dentro del proyecto (por ejemplo, <code>.idea/</code>) y cuáles había creado VS Code (<code>.vscode/</code>). Cada entorno guarda su propia configuración, pero el <strong>código fuente</strong> de <code>src/</code> es el mismo.</p>
 <hr />
-<h2 id="entregables">📑 Entregables</h2>
+<h3 id="entregables">📑 Entregables</h3>
 <p>Carpeta <strong><code>ut02p04</code></strong> comprimida en un fichero llamado <strong><code>ut02p04_apellido_nombre.zip</code></strong> con:</p>
 <ul>
 <li>El proyecto <strong><code>hola-intellij</code></strong> completo (sin la carpeta <code>out/</code>).</li>
@@ -553,7 +567,7 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
 <p>Sube el <code>.zip</code> a la tarea <strong>«UT02 – Práctica 04: IntelliJ IDEA para Java»</strong> del aula virtual (<a href="https://aulavirtual.murciaeduca.es">aulavirtual.murciaeduca.es</a>) antes de la fecha indicada en la tarea.</p>
 </div>
 <hr />
-<h2 id="criterios-de-correccion">✅ Criterios de corrección</h2>
+<h3 id="criterios-de-correccion">✅ Criterios de corrección</h3>
 <table>
 <thead>
 <tr>
@@ -637,7 +651,7 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
           </div><footer>
     <div class="rst-footer-buttons" role="navigation" aria-label="Navegación de pie de página">
         <a href="../practica03/" class="btn btn-neutral float-left" title="PRÁCTICA 03"><span class="icon icon-circle-arrow-left"></span> Anterior</a>
-        <a href="../../../ut03-pruebas/teoria/" class="btn btn-neutral float-right" title="CONTENIDOS">Siguiente <span class="icon icon-circle-arrow-right"></span></a>
+        <a href="../../../ut03-pruebas/teoria/ut03/" class="btn btn-neutral float-right" title="CONTENIDOS">Siguiente <span class="icon icon-circle-arrow-right"></span></a>
     </div>
 
   <hr/>
@@ -663,7 +677,7 @@ snap<span class="w"> </span>info<span class="w"> </span>intellij-idea
       <span><a href="../practica03/" style="color: #fcfcfc">&laquo; Anterior</a></span>
     
     
-      <span><a href="../../../ut03-pruebas/teoria/" style="color: #fcfcfc">Siguiente &raquo;</a></span>
+      <span><a href="../../../ut03-pruebas/teoria/ut03/" style="color: #fcfcfc">Siguiente &raquo;</a></span>
     
   </span>
 </div>

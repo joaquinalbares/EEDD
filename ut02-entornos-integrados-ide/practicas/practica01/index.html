@@ -56,75 +56,81 @@
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica03/">PRÁCTICA 03</a>
                   </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
               </ul>
               <p class="caption"><span class="caption-text">UT01</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/">CONTENIDOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/ut01/">CONTENIDOS</a>
                   </li>
-                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/practica01/">PRÁCTICA 01</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicio-libreta-lenguajes/">EJERCICIO DE LIBRETA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
                   </li>
               </ul>
               <p class="caption"><span class="caption-text">UT02</span></p>
               <ul class="current">
-                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/">CONTENIDOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/ut02/">CONTENIDOS</a>
                   </li>
                   <li class="toctree-l1 current"><a class="reference internal current" href="#">PRÁCTICA 01</a>
     <ul class="current">
-    <li class="toctree-l2"><a class="reference internal" href="#1-python-3-pip">1. Python 3 &amp; Pip</a>
+    <li class="toctree-l2"><a class="reference internal" href="#objetivos">🎯 Objetivos</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#requisitos">🧰 Requisitos</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#1-preparacion">1. Preparación</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-python-3-y-pip">2. Python 3 y pip</a>
         <ul>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-1-verificar-la-version-de-python">Paso 1: Verificar la versión de Python</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-1-comprobar-la-version-de-python">Paso 1: Comprobar la versión de Python</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-2-instalar-pip-y-entornos-virtuales">Paso 2: Instalar pip y entornos virtuales</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-2-instalar-pip-y-venv">Paso 2: Instalar pip y venv</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-3-verificar-la-instalacion-de-pip">Paso 3: Verificar la instalación de pip</a>
-    </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-4-crear-el-archivo-del-script">Paso 4: Crear el archivo del script</a>
-    </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-5-ejecutar-el-script">Paso 5: Ejecutar el script</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-3-crear-y-ejecutar-el-programa">Paso 3: Crear y ejecutar el programa</a>
     </li>
         </ul>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#2-rust-rustup">2. Rust (rustup)</a>
+    <li class="toctree-l2"><a class="reference internal" href="#3-rust-con-rustup">3. Rust con rustup</a>
         <ul>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-1-instalar-dependencias-del-sistema">Paso 1: Instalar dependencias del sistema</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-1-instalar-las-dependencias">Paso 1: Instalar las dependencias</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-2-ejecutar-el-script-oficial-de-instalacion">Paso 2: Ejecutar el script oficial de instalación</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-2-ejecutar-el-instalador-oficial">Paso 2: Ejecutar el instalador oficial</a>
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#paso-3-cargar-las-variables-de-entorno">Paso 3: Cargar las variables de entorno</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-4-verificar-la-instalacion-de-rust-y-cargo">Paso 4: Verificar la instalación de Rust y Cargo</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-4-comprobar-la-instalacion">Paso 4: Comprobar la instalación</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-5-creacion-y-ejecucion-del-archivo-hola-mundo">Paso 5: Creación y ejecución del archivo "Hola, Mundo".</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-5-compilar-y-ejecutar-hola-mundo">Paso 5: Compilar y ejecutar «Hola, mundo»</a>
         <ul>
-    <li class="toctree-l4"><a class="reference internal" href="#opcion-a-compilacion-directa-con-rustc">Opción A: Compilación directa con rustc</a>
+    <li class="toctree-l4"><a class="reference internal" href="#opcion-a-compilar-directamente-con-rustc">Opción A: compilar directamente con rustc</a>
     </li>
-    <li class="toctree-l4"><a class="reference internal" href="#opcion-b-mediante-cargo-gestor-de-proyectos-estandar">Opción B: Mediante cargo (Gestor de proyectos estándar)</a>
+    <li class="toctree-l4"><a class="reference internal" href="#opcion-b-crear-un-proyecto-con-cargo">Opción B: crear un proyecto con cargo</a>
     </li>
         </ul>
     </li>
         </ul>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#3-ruby-para-desarrolladores-usando-rbenv">3. Ruby para desarrolladores (usando rbenv)</a>
+    <li class="toctree-l2"><a class="reference internal" href="#4-ruby-con-rbenv">4. Ruby con rbenv</a>
         <ul>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-1-instalar-dependencias-del-sistema_1">Paso 1: Instalar dependencias del sistema</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-1-instalar-las-dependencias_1">Paso 1: Instalar las dependencias</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-2-descargar-e-instalar-rbenv-y-ruby-build">Paso 2: Descargar e instalar rbenv y ruby-build</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-2-instalar-rbenv-y-ruby-build">Paso 2: Instalar rbenv y ruby-build</a>
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#paso-3-configurar-las-variables-de-entorno">Paso 3: Configurar las variables de entorno</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-4-instalar-la-version-deseada-de-ruby">Paso 4: Instalar la versión deseada de Ruby</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-4-instalar-ruby">Paso 4: Instalar Ruby</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-5-establecer-la-version-por-defecto">Paso 5: Establecer la versión por defecto</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-5-elegir-la-version-por-defecto-y-comprobarla">Paso 5: Elegir la versión por defecto y comprobarla</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-6-comprobar-la-instalacion">Paso 6: Comprobar la instalación</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-6-instalar-bundler">Paso 6: Instalar Bundler</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-7-instalar-bundler">Paso 7: Instalar Bundler</a>
-    </li>
-    <li class="toctree-l3"><a class="reference internal" href="#paso-8-crear-un-hola-mundo">Paso 8: Crear un "Hola, Mundo"</a>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-7-crear-y-ejecutar-el-programa">Paso 7: Crear y ejecutar el programa</a>
     </li>
         </ul>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#entregables-de-la-practica">📑 Entregables de la Práctica</a>
+    <li class="toctree-l2"><a class="reference internal" href="#entregables">📑 Entregables</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#criterios-de-correccion">✅ Criterios de corrección</a>
     </li>
     </ul>
                   </li>
@@ -137,7 +143,17 @@
               </ul>
               <p class="caption"><span class="caption-text">UT03</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/teoria/">CONTENIDOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/teoria/ut03/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/ejercicio-caja-blanca-fidelizacion/">EJERCICIO CAJA BLANCA</a>
                   </li>
               </ul>
       </div>
@@ -164,204 +180,297 @@
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
             <div class="section" itemprop="articleBody">
               
-                <h1 id="practica-ut02-instalacion-de-entornos-de-ejecucion-en-xubuntu">Práctica UT02: Instalación de Entornos de Ejecución en Xubuntu</h1>
+                <h2 id="ut02-practica-01-instalacion-de-entornos-de-ejecucion-en-xubuntu-python-rust-y-ruby">UT02 -PRÁCTICA 01 · Instalación de entornos de ejecución en Xubuntu (Python, Rust y Ruby)</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Resultados de aprendizaje y criterios de evaluación</strong></td>
+<td>RA2 – CE e), RA1 – CE c)</td>
+</tr>
+<tr>
+<td><strong>Duración estimada</strong></td>
+<td>2 sesiones (2 h)</td>
+</tr>
+<tr>
+<td><strong>Modalidad</strong></td>
+<td>Individual</td>
+</tr>
+<tr>
+<td><strong>Sistema operativo</strong></td>
+<td>Xubuntu 24.04</td>
+</tr>
+</tbody>
+</table>
 <hr />
-<div class="admonition warning">
-<p class="admonition-title">Actualización Inicial de Repositorios y creación de carpeta de prácticas</p>
-<p>Antes de comenzar cualquier instalación, ejecuta siempre en tu terminal el comando de actualización del sistema:</p>
-<p><div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>update<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>sudo<span class="w"> </span>apt<span class="w"> </span>upgrade<span class="w"> </span>-y
+<h3 id="objetivos">🎯 Objetivos</h3>
+<ul>
+<li>Instalar desde la terminal las herramientas de tres lenguajes: <strong>Python 3</strong> (con <code>pip</code> y <code>venv</code>), <strong>Rust</strong> (con <code>rustup</code>) y <strong>Ruby</strong> (con <code>rbenv</code>).</li>
+<li>Crear, compilar o interpretar y ejecutar un programa «Hola, mundo» en cada lenguaje.</li>
+<li>Diferenciar un lenguaje <strong>compilado</strong> (Rust), que genera un ejecutable, de uno <strong>interpretado</strong> (Python y Ruby).</li>
+<li>Conocer los <strong>gestores de versiones y de proyectos</strong> de cada lenguaje (<code>rustup</code>, <code>cargo</code>, <code>rbenv</code>).</li>
+</ul>
+<h3 id="requisitos">🧰 Requisitos</h3>
+<ul>
+<li>Una máquina (física o virtual) con <strong>Xubuntu 24.04</strong>.</li>
+<li>Usuario con permisos de administrador (<code>sudo</code>).</li>
+<li>Conexión a Internet.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">¿Por qué tres lenguajes?</p>
+<p>Un entorno de desarrollo solo puede compilar o ejecutar un lenguaje si en el sistema están instaladas sus herramientas: compilador, intérprete, gestor de paquetes… En esta práctica las instalas y las usas <strong>desde la terminal</strong>. En las prácticas 03 y 04 verás cómo un IDE se apoya en esas mismas herramientas.</p>
+<p>Los ejemplos de «Hola, mundo» en muchos lenguajes están en <a href="https://es.wikipedia.org/wiki/Hola_mundo">es.wikipedia.org/wiki/Hola_mundo</a>.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Trabajo en el cuaderno</p>
+<p>Durante la práctica, completa en tu <strong>cuaderno</strong> una tabla con una fila por lenguaje y estas columnas: <strong>comando de instalación</strong>, <strong>comando para comprobar la versión</strong>, <strong>comando para ejecutar el programa</strong> y <strong>fichero que se ejecuta</strong> (el código fuente o un ejecutable).</p>
+<p>Al terminar, dibuja el esquema <code>hola.rs</code> → <code>rustc</code> → <code>hola</code> → ejecución e indica qué es <strong>código fuente</strong> y qué es <strong>código ejecutable</strong>.</p>
+</div>
+<hr />
+<h3 id="1-preparacion">1. Preparación</h3>
+<p>Actualiza el sistema antes de instalar nada:</p>
+<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>update<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>sudo<span class="w"> </span>apt<span class="w"> </span>upgrade<span class="w"> </span>-y
 </code></pre></div>
-Y debemos crear la estructura de carpetas siguiente (una carpeta por lenguaje dentro de <code>ut02p01</code>):</p>
+<p>Crea la carpeta de la práctica, con una subcarpeta por lenguaje:</p>
 <div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>~/ut02p01/<span class="o">{</span>python,rust,ruby<span class="o">}</span>
 <span class="nb">cd</span><span class="w"> </span>~/ut02p01
 </code></pre></div>
-</div>
-<div class="admonition hint">
-<p class="admonition-title">Actualización Inicial de Repositorios</p>
-<p>Los ejemplos de código de esta página se pueden obtener de </p>
-<p><a href="https://es.wikipedia.org/wiki/Hola_mundo">https://es.wikipedia.org/wiki/Hola_mundo</a></p>
+<div class="admonition warning">
+<p class="admonition-title">Trabaja en la carpeta de cada lenguaje</p>
+<p>Antes de crear los ficheros de cada apartado, entra en su carpeta (<code>cd ~/ut02p01/python</code>, <code>cd ~/ut02p01/rust</code> o <code>cd ~/ut02p01/ruby</code>). Así la entrega quedará ordenada.</p>
 </div>
 <hr />
-<h2 id="1-python-3-pip">1. Python 3 &amp; Pip</h2>
-<p>Xubuntu incluye Python 3 preinstalado, pero es necesario instalar las herramientas de desarrollo y gestión de paquetes.</p>
-<h3 id="paso-1-verificar-la-version-de-python">Paso 1: Verificar la versión de Python</h3>
-<p>Comprueba qué versión de Python 3 está activa en el sistema:</p>
-<div class="highlight"><span class="filename">Terminal</span><pre><span></span><code>python3<span class="w"> </span>--version
+<h3 id="2-python-3-y-pip">2. Python 3 y <code>pip</code></h3>
+<p>Xubuntu trae Python 3 instalado, pero no las herramientas para gestionar paquetes y entornos virtuales.</p>
+<h4 id="paso-1-comprobar-la-version-de-python">Paso 1: Comprobar la versión de Python</h4>
+<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>--version
 </code></pre></div>
-<h3 id="paso-2-instalar-pip-y-entornos-virtuales">Paso 2: Instalar <code>pip</code> y entornos virtuales</h3>
-<p>Instala el gestor de paquetes <code>pip</code> y el módulo para entornos virtuales <code>venv</code>:</p>
-<div class="highlight"><span class="filename">Terminal - Instalación de herramientas Python</span><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>python3-pip<span class="w"> </span>python3-venv<span class="w"> </span>-y
+<h4 id="paso-2-instalar-pip-y-venv">Paso 2: Instalar <code>pip</code> y <code>venv</code></h4>
+<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>python3-pip<span class="w"> </span>python3-venv
+pip3<span class="w"> </span>--version
 </code></pre></div>
-<h3 id="paso-3-verificar-la-instalacion-de-pip">Paso 3: Verificar la instalación de <code>pip</code></h3>
-<p>Asegúrate de que <code>pip3</code> está listo para su uso:</p>
-<div class="highlight"><span class="filename">Comando de Verificación</span><pre><span></span><code>pip3<span class="w"> </span>--version
+<details>
+<summary>¿Por qué <code>pip3 install</code> da el error <code>externally-managed-environment</code>?</summary>
+<p>Desde Ubuntu 23.04, <code>pip</code> no deja instalar paquetes en el Python del sistema, para no romper programas del propio sistema operativo. Los paquetes se instalan dentro de un <strong>entorno virtual</strong>:</p>
+<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>.venv
+<span class="nb">source</span><span class="w"> </span>.venv/bin/activate
+pip<span class="w"> </span>install<span class="w"> </span>&lt;paquete&gt;
 </code></pre></div>
-<h3 id="paso-4-crear-el-archivo-del-script">Paso 4: Crear el archivo del script</h3>
-<p>Crea un archivo llamado <code>hola.py</code>:</p>
-<div class="highlight"><pre><span></span><code>nano<span class="w"> </span>hola.py
+<p>En esta práctica no necesitas instalar ningún paquete.</p>
+</details>
+<h4 id="paso-3-crear-y-ejecutar-el-programa">Paso 3: Crear y ejecutar el programa</h4>
+<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>~/ut02p01/python
+nano<span class="w"> </span>hola.py
 </code></pre></div>
-<p>Escribe el código:</p>
+<p>Escribe el código, guarda (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-o">O</kbd></span>, <span class="keys"><kbd class="key-enter">Enter</kbd></span>) y sal (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-x">X</kbd></span>):</p>
 <div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="s2">"¡Hola, mundo desde Python!"</span><span class="p">)</span>
 </code></pre></div>
-<p>Guarda y sal del editor.</p>
-<h3 id="paso-5-ejecutar-el-script">Paso 5: Ejecutar el script</h3>
-<p>Ejecuta el programa directamente con el intérprete:</p>
+<p>Ejecútalo con el intérprete:</p>
 <div class="highlight"><pre><span></span><code>python3<span class="w"> </span>hola.py
 </code></pre></div>
 <hr />
-<h2 id="2-rust-rustup">2. Rust (<code>rustup</code>)</h2>
-<p>La vía oficial y recomendada para instalar Rust en entornos Unix es mediante <strong><code>rustup</code></strong>.</p>
-<h3 id="paso-1-instalar-dependencias-del-sistema">Paso 1: Instalar dependencias del sistema</h3>
-<p>Rust requiere un compilador de C y herramientas de construcción nativas:</p>
-<div class="highlight"><span class="filename">Terminal - Instalación de dependencias</span><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>build-essential<span class="w"> </span>curl<span class="w"> </span>-y
+<h3 id="3-rust-con-rustup">3. Rust con <code>rustup</code></h3>
+<p>La forma oficial de instalar Rust es <strong><code>rustup</code></strong>, que instala el compilador <code>rustc</code> y el gestor de proyectos <code>cargo</code>, y permite actualizarlos.</p>
+<h4 id="paso-1-instalar-las-dependencias">Paso 1: Instalar las dependencias</h4>
+<p>Rust necesita un enlazador de C y herramientas de compilación del sistema:</p>
+<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>build-essential<span class="w"> </span>curl
 </code></pre></div>
-<h3 id="paso-2-ejecutar-el-script-oficial-de-instalacion">Paso 2: Ejecutar el script oficial de instalación</h3>
-<p>Descarga e inicia el instalador interactivamente:</p>
-<div class="highlight"><span class="filename">Terminal - Descarga de Rustup</span><pre><span></span><code>curl<span class="w"> </span>--proto<span class="w"> </span><span class="s1">'=https'</span><span class="w"> </span>--tlsv1.2<span class="w"> </span>-sSf<span class="w"> </span>https://sh.rustup.rs<span class="w"> </span><span class="p">|</span><span class="w"> </span>sh
+<h4 id="paso-2-ejecutar-el-instalador-oficial">Paso 2: Ejecutar el instalador oficial</h4>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>--proto<span class="w"> </span><span class="s1">'=https'</span><span class="w"> </span>--tlsv1.2<span class="w"> </span>-sSf<span class="w"> </span>https://sh.rustup.rs<span class="w"> </span><span class="p">|</span><span class="w"> </span>sh
 </code></pre></div>
-<div class="admonition">
-<p class="admonition-title">Proceso interactivo</p>
-<div class="highlight"><pre><span></span><code>Cuando la terminal solicite seleccionar el tipo de instalación, presiona ++1++ (opción *default*) y a continuación ++enter++.
-</code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Instalación interactiva</p>
+<p>Cuando el instalador te pregunte el tipo de instalación, pulsa <span class="keys"><kbd class="key-1">1</kbd></span> (<em>default</em>) y después <span class="keys"><kbd class="key-enter">Enter</kbd></span>.</p>
 </div>
-<h3 id="paso-3-cargar-las-variables-de-entorno">Paso 3: Cargar las variables de entorno</h3>
-<p>Aplica los cambios en el PATH de tu sesión actual sin necesidad de cerrar sesión:</p>
-<div class="highlight"><span class="filename">Terminal</span><pre><span></span><code><span class="nb">source</span><span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.cargo/env"</span>
+<h4 id="paso-3-cargar-las-variables-de-entorno">Paso 3: Cargar las variables de entorno</h4>
+<p>El instalador añade <code>~/.cargo/bin</code> al <code>PATH</code>, pero solo en las terminales nuevas. Para usarlo en la actual:</p>
+<div class="highlight"><pre><span></span><code><span class="nb">source</span><span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.cargo/env"</span>
 </code></pre></div>
-<h3 id="paso-4-verificar-la-instalacion-de-rust-y-cargo">Paso 4: Verificar la instalación de Rust y Cargo</h3>
-<p>Verifica que el compilador <code>rustc</code> y el gestor de paquetes y proyectos <code>cargo</code> funcionan correctamente:</p>
-<div class="highlight"><span class="filename">Comandos de Verificación</span><pre><span></span><code>rustc<span class="w"> </span>--version
+<h4 id="paso-4-comprobar-la-instalacion">Paso 4: Comprobar la instalación</h4>
+<div class="highlight"><pre><span></span><code>rustc<span class="w"> </span>--version
 cargo<span class="w"> </span>--version
 </code></pre></div>
-<h3 id="paso-5-creacion-y-ejecucion-del-archivo-hola-mundo">Paso 5: Creación y ejecución del archivo "Hola, Mundo".</h3>
-<p>En Rust tenemos dos opciones para crear nuestro hola mundo particular. haremos las dos.</p>
-<h4 id="opcion-a-compilacion-directa-con-rustc">Opción A: Compilación directa con <code>rustc</code></h4>
+<h4 id="paso-5-compilar-y-ejecutar-hola-mundo">Paso 5: Compilar y ejecutar «Hola, mundo»</h4>
+<p>Lo harás de dos formas.</p>
+<h5 id="opcion-a-compilar-directamente-con-rustc">Opción A: compilar directamente con <code>rustc</code></h5>
 <ol>
 <li>
-<p><strong>Crear el archivo fuente:</strong>
-<div class="highlight"><pre><span></span><code>nano<span class="w"> </span>hola.rs
-</code></pre></div></p>
+<p>Crea el fichero fuente:</p>
+<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>~/ut02p01/rust
+nano<span class="w"> </span>hola.rs
+</code></pre></div>
 </li>
 <li>
-<p><strong>Escribir el código:</strong>
+<p>Escribe el código:</p>
 <div class="highlight"><pre><span></span><code><span class="k">fn</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="fm">println!</span><span class="p">(</span><span class="s">"¡Hola, mundo desde Rust!"</span><span class="p">);</span>
 <span class="p">}</span>
-</code></pre></div></p>
+</code></pre></div>
 </li>
 <li>
-<p><strong>Compilar:</strong>
+<p>Compílalo. Se genera un fichero ejecutable llamado <code>hola</code>:</p>
 <div class="highlight"><pre><span></span><code>rustc<span class="w"> </span>hola.rs
-</code></pre></div></p>
+ls<span class="w"> </span>-l
+</code></pre></div>
+</li>
+<li>
+<p>Ejecútalo:</p>
+<div class="highlight"><pre><span></span><code>./hola
+</code></pre></div>
 </li>
 </ol>
-<p>Esto generará un archivo binario ejecutable llamado <code>hola</code>.
-4. <strong>Ejecutar:</strong>
-<div class="highlight"><pre><span></span><code>./hola
-</code></pre></div></p>
-<h4 id="opcion-b-mediante-cargo-gestor-de-proyectos-estandar">Opción B: Mediante <code>cargo</code> (Gestor de proyectos estándar)</h4>
+<h5 id="opcion-b-crear-un-proyecto-con-cargo">Opción B: crear un proyecto con <code>cargo</code></h5>
 <ol>
 <li>
-<p><strong>Crear un nuevo proyecto:</strong>
-<div class="highlight"><pre><span></span><code>cargo<span class="w"> </span>new<span class="w"> </span>hola_cargo
+<p>Crea el proyecto y entra en su carpeta:</p>
+<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>~/ut02p01/rust
+cargo<span class="w"> </span>new<span class="w"> </span>hola_cargo
 <span class="nb">cd</span><span class="w"> </span>hola_cargo
-</code></pre></div></p>
+</code></pre></div>
 </li>
 <li>
-<p><strong>Compilar y ejecutar en un solo paso:</strong>
+<p>Abre <code>src/main.rs</code> y cambia el mensaje por <code>¡Hola, mundo desde Cargo!</code>.</p>
+</li>
+<li>
+<p>Compila y ejecuta en un solo paso:</p>
 <div class="highlight"><pre><span></span><code>cargo<span class="w"> </span>run
-</code></pre></div></p>
+</code></pre></div>
+<p>El ejecutable queda en <code>target/debug/hola_cargo</code>.</p>
 </li>
 </ol>
 <hr />
-<h2 id="3-ruby-para-desarrolladores-usando-rbenv">3. Ruby para desarrolladores (usando <code>rbenv</code>)</h2>
-<h3 id="paso-1-instalar-dependencias-del-sistema_1">Paso 1: Instalar dependencias del sistema</h3>
-<p>Para compilar versiones de Ruby desde el código fuente, necesitas instalar herramientas de compilación y librerías de desarrollo:</p>
-<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>update
-sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>git<span class="w"> </span>curl<span class="w"> </span>autoconf<span class="w"> </span>bison<span class="w"> </span>build-essential<span class="w"> </span>libssl-dev<span class="w"> </span>libreadline-dev<span class="w"> </span>zlib1g-dev<span class="w"> </span>libyaml-dev<span class="w"> </span>libffi-dev<span class="w"> </span>libgdbm-dev
+<h3 id="4-ruby-con-rbenv">4. Ruby con <code>rbenv</code></h3>
+<p><strong><code>rbenv</code></strong> permite instalar varias versiones de Ruby y elegir cuál usar, sin tocar el Ruby del sistema. Su complemento <strong><code>ruby-build</code></strong> descarga y compila Ruby desde el código fuente.</p>
+<h4 id="paso-1-instalar-las-dependencias_1">Paso 1: Instalar las dependencias</h4>
+<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>git<span class="w"> </span>curl<span class="w"> </span>autoconf<span class="w"> </span>bison<span class="w"> </span>build-essential<span class="w"> </span>libssl-dev<span class="w"> </span>libreadline-dev<span class="w"> </span>zlib1g-dev<span class="w"> </span>libyaml-dev<span class="w"> </span>libffi-dev<span class="w"> </span>libgdbm-dev
 </code></pre></div>
-<h3 id="paso-2-descargar-e-instalar-rbenv-y-ruby-build">Paso 2: Descargar e instalar <code>rbenv</code> y <code>ruby-build</code></h3>
-<p>Ejecuta el script oficial que descarga e instala <code>rbenv</code> junto con su complemento de compilación:</p>
+<h4 id="paso-2-instalar-rbenv-y-ruby-build">Paso 2: Instalar <code>rbenv</code> y <code>ruby-build</code></h4>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://github.com/rbenv/rbenv-installer/raw/HEAD/bin/rbenv-installer<span class="w"> </span><span class="p">|</span><span class="w"> </span>bash
 </code></pre></div>
-<h3 id="paso-3-configurar-las-variables-de-entorno">Paso 3: Configurar las variables de entorno</h3>
-<p>Agrega <code>rbenv</code> a tu archivo de configuración de terminal (<code>~/.bashrc</code>) para que se cargue automáticamente cada vez que abras la consola:</p>
+<h4 id="paso-3-configurar-las-variables-de-entorno">Paso 3: Configurar las variables de entorno</h4>
+<p>Añade <code>rbenv</code> al final de tu <code>~/.bashrc</code> para que se cargue en cada terminal:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">echo</span><span class="w"> </span><span class="s1">'export PATH="$HOME/.rbenv/bin:$PATH"'</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.bashrc
 <span class="nb">echo</span><span class="w"> </span><span class="s1">'eval "$(rbenv init -)"'</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.bashrc
+<span class="nb">source</span><span class="w"> </span>~/.bashrc
+rbenv<span class="w"> </span>--version
 </code></pre></div>
-<p>Aplica los cambios en la sesión actual:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">source</span><span class="w"> </span>~/.bashrc
-</code></pre></div>
-<p>Verifica que <code>rbenv</code> se haya instalado correctamente:</p>
-<div class="highlight"><pre><span></span><code>rbenv<span class="w"> </span>version
-</code></pre></div>
-<h3 id="paso-4-instalar-la-version-deseada-de-ruby">Paso 4: Instalar la versión deseada de Ruby</h3>
-<p>Puedes ver la lista de versiones disponibles con:</p>
+<div class="admonition danger">
+<p class="admonition-title">Cuidado con <code>&gt;&gt;</code></p>
+<p>Usa siempre <strong>dos</strong> símbolos <code>&gt;&gt;</code> (añadir al final). Con uno solo (<code>&gt;</code>) <strong>borrarías todo el contenido</strong> de tu <code>~/.bashrc</code>.</p>
+</div>
+<h4 id="paso-4-instalar-ruby">Paso 4: Instalar Ruby</h4>
+<p>Consulta las versiones estables disponibles:</p>
 <div class="highlight"><pre><span></span><code>rbenv<span class="w"> </span>install<span class="w"> </span>-l
 </code></pre></div>
-<p>Para instalar una versión estable (por ejemplo, Ruby 3.3.0):</p>
+<p>Instala la <strong>3.3.0</strong> (o la versión 3.3 más reciente de la lista):</p>
 <div class="highlight"><pre><span></span><code>rbenv<span class="w"> </span>install<span class="w"> </span><span class="m">3</span>.3.0
 </code></pre></div>
-<p><em>(Este proceso puede tardar un par de minutos mientras se compila).</em></p>
-<h3 id="paso-5-establecer-la-version-por-defecto">Paso 5: Establecer la versión por defecto</h3>
-<p>Configura la versión instalada como la versión global del sistema para tu usuario:</p>
+<div class="admonition note">
+<p class="admonition-title">Paciencia</p>
+<p><code>rbenv</code> compila Ruby desde el código fuente: puede tardar entre 3 y 10 minutos. Si falla con errores sobre <code>psych</code> u <code>openssl</code>, repite el paso 1: falta alguna librería.</p>
+</div>
+<h4 id="paso-5-elegir-la-version-por-defecto-y-comprobarla">Paso 5: Elegir la versión por defecto y comprobarla</h4>
 <div class="highlight"><pre><span></span><code>rbenv<span class="w"> </span>global<span class="w"> </span><span class="m">3</span>.3.0
+rbenv<span class="w"> </span>version
+ruby<span class="w"> </span>-v
 </code></pre></div>
-<h3 id="paso-6-comprobar-la-instalacion">Paso 6: Comprobar la instalación</h3>
-<p>Verifica la versión activa de Ruby:</p>
-<div class="highlight"><pre><span></span><code>ruby<span class="w"> </span>-v
-</code></pre></div>
-<h3 id="paso-7-instalar-bundler">Paso 7: Instalar Bundler</h3>
-<p>Si vas a trabajar en proyectos con dependencias o gemas, instala <strong>Bundler</strong>:</p>
+<h4 id="paso-6-instalar-bundler">Paso 6: Instalar Bundler</h4>
+<p><strong>Bundler</strong> gestiona las dependencias (<em>gemas</em>) de los proyectos Ruby:</p>
 <div class="highlight"><pre><span></span><code>gem<span class="w"> </span>install<span class="w"> </span>bundler
 </code></pre></div>
-<hr />
-<h3 id="paso-8-crear-un-hola-mundo">Paso 8: Crear un "Hola, Mundo"</h3>
-<p>Puedes crear un programa rápido de prueba para comprobar que el entorno funciona adecuadamente:</p>
-<ol>
-<li>
-<p>Crea un archivo llamado <code>hola.rb</code>:
-<div class="highlight"><pre><span></span><code>nano<span class="w"> </span>hola.rb
-</code></pre></div></p>
-</li>
-<li>
-<p>Escribe el siguiente código dentro del archivo:
-<div class="highlight"><pre><span></span><code><span class="nb">puts</span><span class="w"> </span><span class="s2">"¡Hola, Mundo!"</span>
-</code></pre></div></p>
-</li>
-<li>
-<p>Guarda (<code>Ctrl + O</code>, <code>Enter</code>) y sal (<code>Ctrl + X</code>).</p>
-</li>
-<li>
-<p>Ejecuta el archivo:
+<h4 id="paso-7-crear-y-ejecutar-el-programa">Paso 7: Crear y ejecutar el programa</h4>
+<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>~/ut02p01/ruby
+nano<span class="w"> </span>hola.rb
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="nb">puts</span><span class="w"> </span><span class="s2">"¡Hola, mundo desde Ruby!"</span>
+</code></pre></div>
 <div class="highlight"><pre><span></span><code>ruby<span class="w"> </span>hola.rb
-</code></pre></div></p>
-</li>
-</ol>
+</code></pre></div>
 <hr />
-<h2 id="entregables-de-la-practica">📑 Entregables de la Práctica</h2>
-<div class="admonition check">
-<p class="admonition-title">Documentación a Entregar</p>
-<p>CARPETA <strong>'ut02p01'</strong> comprimida con los siguientes contenidos:</p>
+<h3 id="entregables">📑 Entregables</h3>
+<p>Carpeta <strong><code>ut02p01</code></strong> comprimida en un fichero llamado <strong><code>ut02p01_apellido_nombre.zip</code></strong> con:</p>
 <ul>
-<li>
-<p>Archivos fuentes en cada carpeta.</p>
-</li>
-<li>
-<p>Capturas de pantalla de la terminal mostrando la salida de los siguientes comandos en cada una de las carpetas de los lenguajes:</p>
-<ul>
-<li><strong>Captura 1 (Python):</strong> Salida gráfica de los comandos <code>python3 --version</code> y <code>pip3 --version</code>.</li>
-<li><strong>Captura 2 (Rust):</strong> Salida gráfica de los comandos <code>rustc --version</code> y <code>cargo --version</code>.</li>
-<li><strong>Captura 3 (Ruby):</strong> Salida gráfica de los comandos <code>ruby -v</code> y <code>rbenv version</code>.</li>
+<li><code>python/hola.py</code>, <code>rust/hola.rs</code>, el proyecto <code>rust/hola_cargo</code> (sin la carpeta <code>target/</code>) y <code>ruby/hola.rb</code>.</li>
+<li>Un documento <strong><code>ut02p01.md</code></strong> con las siguientes capturas, cada una con una breve explicación:<ul>
+<li><strong>Captura 1 (Python):</strong> salida de <code>python3 --version</code>, <code>pip3 --version</code> y <code>python3 hola.py</code>.</li>
+<li><strong>Captura 2 (Rust):</strong> salida de <code>rustc --version</code>, <code>cargo --version</code>, <code>ls -l</code> tras compilar con <code>rustc</code> y <code>./hola</code>.</li>
+<li><strong>Captura 3 (Rust):</strong> salida de <code>cargo run</code>.</li>
+<li><strong>Captura 4 (Ruby):</strong> salida de <code>rbenv version</code>, <code>ruby -v</code> y <code>ruby hola.rb</code>.</li>
 </ul>
 </li>
+<li>Foto de las páginas del <strong>cuaderno</strong> con la tabla de comandos y el esquema de Rust.</li>
 </ul>
+<div class="admonition info">
+<p class="admonition-title">Entrega en Moodle</p>
+<p>Sube el <code>.zip</code> a la tarea <strong>«UT02 – Práctica 01: Entornos de ejecución»</strong> del aula virtual (<a href="https://aulavirtual.murciaeduca.es">aulavirtual.murciaeduca.es</a>) antes de la fecha indicada en la tarea.</p>
 </div>
+<hr />
+<h3 id="criterios-de-correccion">✅ Criterios de corrección</h3>
+<table>
+<thead>
+<tr>
+<th>Criterio</th>
+<th>RA – CE</th>
+<th>Excelente (100 %)</th>
+<th>Adecuado (50 %)</th>
+<th>Insuficiente (0 %)</th>
+<th>Peso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Python: herramientas instaladas y programa ejecutado</td>
+<td>RA2 – CE e)</td>
+<td><code>pip</code> y <code>venv</code> instalados; versiones y ejecución con evidencias</td>
+<td>Falta alguna evidencia</td>
+<td>No realizado</td>
+<td>20 %</td>
+</tr>
+<tr>
+<td>Rust: instalación con <code>rustup</code> y compilación con <code>rustc</code> y con <code>cargo</code></td>
+<td>RA2 – CE e), RA1 – CE c)</td>
+<td>Las dos formas funcionan, con evidencias del ejecutable generado</td>
+<td>Solo una de las dos</td>
+<td>No realizado</td>
+<td>30 %</td>
+</tr>
+<tr>
+<td>Ruby: <code>rbenv</code>, Ruby 3.3 y programa ejecutado</td>
+<td>RA2 – CE e)</td>
+<td><code>rbenv version</code> y <code>ruby -v</code> correctos; programa ejecutado</td>
+<td>Ruby instalado sin <code>rbenv</code> o falta alguna evidencia</td>
+<td>No realizado</td>
+<td>25 %</td>
+</tr>
+<tr>
+<td>Organización de la entrega</td>
+<td>—</td>
+<td>Carpetas por lenguaje, nombre del <code>.zip</code> correcto, sin <code>target/</code></td>
+<td>Ficheros desordenados pero completos</td>
+<td>Faltan ficheros fuente</td>
+<td>10 %</td>
+</tr>
+<tr>
+<td>Cuaderno: tabla de comandos y esquema de Rust</td>
+<td>RA1 – CE c)</td>
+<td>Tabla completa y esquema que distingue fuente y ejecutable</td>
+<td>Incompletos</td>
+<td>No presentado</td>
+<td>15 %</td>
+</tr>
+</tbody>
+</table>
+<hr />
               
             </div>
           </div><footer>
     <div class="rst-footer-buttons" role="navigation" aria-label="Navegación de pie de página">
-        <a href="../../teoria/" class="btn btn-neutral float-left" title="CONTENIDOS"><span class="icon icon-circle-arrow-left"></span> Anterior</a>
+        <a href="../../teoria/ut02/" class="btn btn-neutral float-left" title="CONTENIDOS"><span class="icon icon-circle-arrow-left"></span> Anterior</a>
         <a href="../practica02/" class="btn btn-neutral float-right" title="PRÁCTICA 02">Siguiente <span class="icon icon-circle-arrow-right"></span></a>
     </div>
 
@@ -385,7 +494,7 @@ sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> <
   <span class="rst-current-version" data-toggle="rst-current-version">
     
     
-      <span><a href="../../teoria/" style="color: #fcfcfc">&laquo; Anterior</a></span>
+      <span><a href="../../teoria/ut02/" style="color: #fcfcfc">&laquo; Anterior</a></span>
     
     
       <span><a href="../practica02/" style="color: #fcfcfc">Siguiente &raquo;</a></span>

@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="es" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../../../img/favicon.ico" />
+    <title>PRÁCTICA 03 - Entornos de Desarrollo - IES Los Albares</title>
+    <link rel="stylesheet" href="../../../css/theme.css" />
+    <link rel="stylesheet" href="../../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../../../css/estilo.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var properdocs_page_name = "PR\u00c1CTICA 03";
+        var properdocs_page_input_path = "ut03-pruebas/practicas/practica03.md";
+        var properdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../../.." class="icon icon-home"> Entornos de Desarrollo - IES Los Albares
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+      <input type="text" name="q" placeholder="Buscar documentos" aria-label="Buscar documentos" title="Escriba el término de búsqueda aquí" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu de navegación">
+              <ul>
+                <li class="toctree-l1"><a class="" href="https://joaquinalbares.github.io/">HOME</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../..">GUÍA DEL MÓDULO</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT00</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT01</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/ut01/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicio-libreta-lenguajes/">EJERCICIO DE LIBRETA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT02</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/teoria/ut02/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT03</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/ut03/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">PRÁCTICA 03</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#objetivos">Objetivos</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#requisitos">Requisitos</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#enunciado">Enunciado</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#codigo-de-partida">Código de partida</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#parte-a-sintomas">Parte A. Síntomas</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#parte-b-localiza-los-defectos-con-el-depurador-ce-d">Parte B. Localiza los defectos con el depurador (CE d)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#parte-c-examina-y-modifica-en-tiempo-de-ejecucion-ce-e">Parte C. Examina y modifica en tiempo de ejecución (CE e)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#parte-d-correccion">Parte D. Corrección</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#ficha-de-depuracion">Ficha de depuración</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#entregables">Entregables</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#entrega-en-moodle">Entrega en Moodle</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#rubrica">Rúbrica</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ejercicio-caja-blanca-fidelizacion/">EJERCICIO CAJA BLANCA</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menú de navegación en móvil">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../..">Entornos de Desarrollo - IES Los Albares</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../.." class="icon icon-home" aria-label="Documentos"></a></li>
+          <li class="breadcrumb-item">UT03</li>
+      <li class="breadcrumb-item active">PRÁCTICA 03</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="practica-03-depuracion-con-intellij-estadisticas-de-notas">PRÁCTICA 03: DEPURACIÓN CON INTELLIJ — ESTADÍSTICAS DE NOTAS</h1>
+<hr />
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Resultado de aprendizaje</strong></td>
+<td>RA3. Verifica el funcionamiento de programas diseñando y realizando pruebas.</td>
+</tr>
+<tr>
+<td><strong>Criterios de evaluación</strong></td>
+<td>RA3 – CE d) Se han utilizado herramientas de depuración para definir puntos de ruptura y seguimiento · RA3 – CE e) Se han utilizado las herramientas de depuración para examinar y modificar el comportamiento de un programa en tiempo de ejecución</td>
+</tr>
+<tr>
+<td><strong>Duración</strong></td>
+<td>1 sesión en el aula + 2 h en casa</td>
+</tr>
+<tr>
+<td><strong>Modalidad</strong></td>
+<td>Individual</td>
+</tr>
+</tbody>
+</table>
+<h2 id="objetivos">Objetivos</h2>
+<ul>
+<li>Usar <strong>puntos de ruptura</strong> de línea, condicionales y de registro.</li>
+<li>Seguir la ejecución <strong>paso a paso</strong> (Step Over, Step Into, Step Out, Run to Cursor).</li>
+<li><strong>Examinar</strong> el estado del programa con Variables, Watches, Frames y Evaluate Expression.</li>
+<li><strong>Modificar</strong> el comportamiento del programa en ejecución con Set Value.</li>
+<li>Registrar el proceso de depuración en una <strong>ficha</strong> y corregir los defectos con <strong>Git</strong>.</li>
+</ul>
+<h2 id="requisitos">Requisitos</h2>
+<ul>
+<li>IntelliJ IDEA con JDK 21 y Git.</li>
+<li>Haber hecho EC6 y la actividad de cuaderno AC2.</li>
+</ul>
+<hr />
+<h2 id="enunciado">Enunciado</h2>
+<p>El departamento quiere un programa que saque estadísticas de las notas de un grupo, pero los resultados no cuadran con los que ha calculado a mano el tutor.</p>
+<h3 id="codigo-de-partida">Código de partida</h3>
+<p>Crea un proyecto Maven <code>ut03-practica03</code> (paquete <code>es.albares.eedd.ut03</code>), un repositorio privado <code>eedd-ut03-practica03</code> en GitHub (invita al profesor) y añade estas dos clases <strong>sin modificarlas</strong>. Primer commit: <code>Código de partida</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">package</span><span class="w"> </span><span class="nn">es.albares.eedd.ut03</span><span class="p">;</span>
+
+<span class="cm">/**</span>
+<span class="cm"> * Estadísticas básicas sobre las notas de un grupo.</span>
+<span class="cm"> */</span>
+<span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">EstadisticasNotas</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">    </span><span class="c1">// Devuelve la media aritmética de las notas</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="nf">media</span><span class="p">(</span><span class="kt">double</span><span class="o">[]</span><span class="w"> </span><span class="n">notas</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kt">double</span><span class="w"> </span><span class="n">suma</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">notas</span><span class="p">.</span><span class="na">length</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">suma</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">notas</span><span class="o">[</span><span class="n">i</span><span class="o">]</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">suma</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">notas</span><span class="p">.</span><span class="na">length</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="c1">// Devuelve cuántas notas son suspensos (nota menor que 5)</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">contarSuspensos</span><span class="p">(</span><span class="kt">double</span><span class="o">[]</span><span class="w"> </span><span class="n">notas</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">suspensos</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">nota</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">notas</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">nota</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">5</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">suspensos</span><span class="o">++</span><span class="p">;</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">suspensos</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="c1">// Devuelve la posición (índice) de la nota más alta</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">posicionMaxima</span><span class="p">(</span><span class="kt">double</span><span class="o">[]</span><span class="w"> </span><span class="n">notas</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">pos</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">notas</span><span class="p">.</span><span class="na">length</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">notas</span><span class="o">[</span><span class="n">i</span><span class="o">]</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">notas</span><span class="o">[</span><span class="n">pos</span><span class="o">]</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">pos</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">i</span><span class="p">;</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">pos</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="c1">// Devuelve la calificación en texto: Insuficiente (&lt;5), Suficiente [5,6),</span>
+<span class="w">    </span><span class="c1">// Bien [6,7), Notable [7,9) y Sobresaliente [9,10]</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="nf">calificacion</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">nota</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">nota</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">5</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="s">"Insuficiente"</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">nota</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">6</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="s">"Suficiente"</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">nota</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">7</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="s">"Bien"</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">nota</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">9</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="s">"Notable"</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="s">"Sobresaliente"</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="kn">package</span><span class="w"> </span><span class="nn">es.albares.eedd.ut03</span><span class="p">;</span>
+
+<span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Main</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kt">double</span><span class="o">[]</span><span class="w"> </span><span class="n">notas</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mf">6.5</span><span class="p">,</span><span class="w"> </span><span class="mf">7.0</span><span class="p">,</span><span class="w"> </span><span class="mf">4.25</span><span class="p">,</span><span class="w"> </span><span class="mf">8.0</span><span class="p">,</span><span class="w"> </span><span class="mf">3.5</span><span class="p">,</span><span class="w"> </span><span class="mf">9.0</span><span class="p">,</span><span class="w"> </span><span class="mf">5.5</span><span class="p">,</span><span class="w"> </span><span class="mf">6.0</span><span class="p">,</span><span class="w"> </span><span class="mf">7.75</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0</span><span class="p">,</span>
+<span class="w">                          </span><span class="mf">5.0</span><span class="p">,</span><span class="w"> </span><span class="mf">8.5</span><span class="p">,</span><span class="w"> </span><span class="mf">6.25</span><span class="p">,</span><span class="w"> </span><span class="mf">4.5</span><span class="p">,</span><span class="w"> </span><span class="mf">7.0</span><span class="p">,</span><span class="w"> </span><span class="mf">5.75</span><span class="p">,</span><span class="w"> </span><span class="mf">6.0</span><span class="p">,</span><span class="w"> </span><span class="mf">8.25</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0</span><span class="p">,</span><span class="w"> </span><span class="mf">7.5</span><span class="p">};</span>
+
+<span class="w">        </span><span class="kt">double</span><span class="w"> </span><span class="n">media</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">EstadisticasNotas</span><span class="p">.</span><span class="na">media</span><span class="p">(</span><span class="n">notas</span><span class="p">);</span>
+<span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">suspensos</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">EstadisticasNotas</span><span class="p">.</span><span class="na">contarSuspensos</span><span class="p">(</span><span class="n">notas</span><span class="p">);</span>
+<span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">posMax</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">EstadisticasNotas</span><span class="p">.</span><span class="na">posicionMaxima</span><span class="p">(</span><span class="n">notas</span><span class="p">);</span>
+<span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">calificacionMejor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">EstadisticasNotas</span><span class="p">.</span><span class="na">calificacion</span><span class="p">(</span><span class="n">notas</span><span class="o">[</span><span class="n">posMax</span><span class="o">]</span><span class="p">);</span>
+
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">"Media del grupo:          "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">media</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">"  (esperado: 6.0625)"</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">"Número de suspensos:      "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">suspensos</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">"  (esperado: 5)"</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">"Posición de la mejor:     "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">posMax</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">"  (esperado: 5)"</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">"Calificación de la mejor: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">calificacionMejor</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">"  (esperado: Sobresaliente)"</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">Normas de la práctica</p>
+<ul>
+<li><strong>No modifiques el código</strong> hasta la parte D. Las partes B y C se hacen solo con el depurador.</li>
+<li>No añadas <code>System.out.println</code> para buscar los errores: usa las herramientas del IDE.</li>
+<li>Cada captura debe mostrar el <strong>editor</strong> (con el punto de ruptura visible) y la <strong>ventana Debug</strong>.</li>
+</ul>
+</div>
+<h3 id="parte-a-sintomas">Parte A. Síntomas</h3>
+<p>Ejecuta <code>Main</code> y anota en la ficha qué resultados <strong>no coinciden</strong> con los esperados. Hay <strong>tres defectos</strong>, uno en cada uno de los métodos <code>media</code>, <code>contarSuspensos</code> y <code>calificacion</code>.</p>
+<h3 id="parte-b-localiza-los-defectos-con-el-depurador-ce-d">Parte B. Localiza los defectos con el depurador (CE d)</h3>
+<p><strong>Defecto 1 · <code>media</code>: punto de ruptura de línea y paso a paso</strong></p>
+<ol>
+<li>Pon un punto de ruptura de línea en <code>suma += notas[i];</code> y lanza <code>Main</code> en modo depuración (<span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f9">F9</kbd></span>).</li>
+<li>Cuando se detenga, observa en el panel <strong>Variables</strong> el valor de <code>i</code>. Compáralo con el índice que debería tener en la primera vuelta.</li>
+<li>Añade una <strong>watch</strong> con la expresión <code>notas[i]</code> y otra con <code>suma</code>. Avanza tres vueltas con <span class="keys"><kbd class="key-f9">F9</kbd></span> y anota sus valores.</li>
+<li>Quita el punto de ruptura, usa <strong>Step Out</strong> (<span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f8">F8</kbd></span>) para volver a <code>main</code>, avanza una línea con <span class="keys"><kbd class="key-f8">F8</kbd></span> y comprueba en <strong>Variables</strong> el valor que ha recibido la variable <code>media</code>.</li>
+<li><strong>Captura B1.</strong></li>
+</ol>
+<p><strong>Defecto 2 · <code>contarSuspensos</code>: punto de ruptura de registro y condicional</strong></p>
+<ol>
+<li>Pon un punto de ruptura en <code>suspensos++;</code>. Haz clic derecho sobre él, <strong>desmarca <em>Suspend</em></strong> y marca <strong>Evaluate and log</strong> con la expresión <code>"Cuento como suspenso: " + nota</code>.</li>
+<li>Ejecuta en modo depuración. La consola listará todas las notas que el método cuenta como suspenso <strong>sin parar el programa</strong>. ¿Cuál sobra?</li>
+<li>Ahora vuelve a marcar <em>Suspend</em> y escribe una <strong>condición</strong> para que se detenga <strong>solo</strong> cuando va a contar una nota que no es suspenso. Ejecuta y comprueba que para una sola vez.</li>
+<li>En esa parada, abre <strong>Evaluate Expression</strong> (<span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f8">F8</kbd></span>) y evalúa <code>nota &lt; 5</code> y <code>nota &lt;= 5</code>. ¿Qué te dicen?</li>
+<li><strong>Captura B2</strong> (consola con el registro) y <strong>captura B3</strong> (parada condicional con la evaluación).</li>
+</ol>
+<p><strong>Defecto 3 · <code>calificacion</code>: Step Into y Frames</strong></p>
+<ol>
+<li>Pon un punto de ruptura en la línea de <code>main</code> que llama a <code>calificacion</code>.</li>
+<li>Cuando se detenga, entra en el método con <strong>Step Into</strong> (<span class="keys"><kbd class="key-f7">F7</kbd></span>). Si IntelliJ te deja elegir entre varias llamadas de la línea, usa <strong>Smart Step Into</strong> (<span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f7">F7</kbd></span>).</li>
+<li>Mira el panel <strong>Frames</strong>: ¿qué métodos hay en la pila? Haz clic en <code>main</code> y comprueba que puedes ver <code>posMax</code> y <code>notas</code> desde ahí. Vuelve a <code>calificacion</code>.</li>
+<li>Avanza con <strong>Step Over</strong> (<span class="keys"><kbd class="key-f8">F8</kbd></span>) y anota por qué rama sale el método con <code>nota = 9.0</code>.</li>
+<li><strong>Captura B4.</strong></li>
+</ol>
+<h3 id="parte-c-examina-y-modifica-en-tiempo-de-ejecucion-ce-e">Parte C. Examina y modifica en tiempo de ejecución (CE e)</h3>
+<ol>
+<li><strong>Evaluate Expression como banco de pruebas.</strong> Con el programa detenido dentro de <code>calificacion</code>, evalúa <code>calificacion(8.99)</code>, <code>calificacion(9.0)</code>, <code>calificacion(9.01)</code> y <code>calificacion(10)</code>. Anota los resultados en una tabla y deduce dónde está exactamente el límite erróneo. <strong>Captura C1.</strong></li>
+<li><strong>Set Value sobre un parámetro.</strong> Vuelve a detenerte al entrar en <code>calificacion</code>. Antes de que se evalúe ninguna condición, cambia con <strong>Set Value</strong> (<span class="keys"><kbd class="key-f2">F2</kbd></span>) el valor de <code>nota</code> a <code>9.5</code> y continúa. ¿Qué calificación imprime ahora <code>main</code>? <strong>Captura C2.</strong></li>
+<li><strong>Set Value para corregir un resultado.</strong> Detente en <code>return suma / notas.length;</code> del método <code>media</code>. Calcula con <strong>Evaluate Expression</strong> cuánto debería valer <code>suma</code> (pista: <code>suma + notas[0]</code>) y ponle ese valor con <strong>Set Value</strong>. Continúa: <code>main</code> debe imprimir la media correcta <strong>sin haber cambiado el código</strong>. <strong>Captura C3.</strong></li>
+<li><strong>Run to Cursor.</strong> Pon el cursor en la línea <code>return pos;</code> de <code>posicionMaxima</code> y usa <strong>Run to Cursor</strong> (<span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f9">F9</kbd></span>) sin poner ningún punto de ruptura allí. Anota el valor de <code>pos</code> y de <code>notas[pos]</code>. ¿Tiene este método algún defecto?</li>
+</ol>
+<h3 id="parte-d-correccion">Parte D. Corrección</h3>
+<ol>
+<li>Corrige los tres defectos, <strong>uno por commit</strong>, con un mensaje que lo describa.</li>
+<li>Escribe una clase <code>EstadisticasNotasTest</code> con <strong>una prueba de regresión por defecto</strong> (como mínimo), que habría fallado antes de la corrección y ahora pasa.</li>
+<li>Ejecuta <code>Main</code> y <code>mvn test</code> y comprueba que todo cuadra. Haz <code>push</code>.</li>
+</ol>
+<h3 id="ficha-de-depuracion">Ficha de depuración</h3>
+<p>Para cada defecto, completa en la memoria esta tabla:</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Defecto 1</th>
+<th>Defecto 2</th>
+<th>Defecto 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Método y línea</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Síntoma observado</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Herramientas del depurador usadas</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Valores observados que revelan el defecto</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Causa</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Corrección aplicada (y commit)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="entregables">Entregables</h2>
+<ol>
+<li><strong>Memoria en PDF</strong> (<code>apellido1_apellido2_nombre_ut03p03.pdf</code>) con portada y <strong>enlace al repositorio</strong>, la ficha de depuración, las respuestas de las partes B y C, y las capturas <strong>B1, B2, B3, B4, C1, C2 y C3</strong>, más una captura final de <code>mvn test</code> con todas las pruebas en verde.</li>
+<li><strong>Repositorio de GitHub</strong> con el código corregido, las pruebas y un commit por corrección.</li>
+</ol>
+<h2 id="entrega-en-moodle">Entrega en Moodle</h2>
+<p>Sube <strong>solo el PDF</strong> a la tarea <strong>"UT03 · PRÁCTICA 03"</strong> del aula virtual antes de la fecha indicada en ella. Las prácticas entregadas fuera de plazo no se califican.</p>
+<h2 id="rubrica">Rúbrica</h2>
+<table>
+<thead>
+<tr>
+<th>Criterio</th>
+<th>CE</th>
+<th>Excelente</th>
+<th>Adecuado</th>
+<th>Insuficiente</th>
+<th>Puntos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Síntomas (parte A)</td>
+<td>—</td>
+<td>Identifica los tres resultados erróneos (0,5)</td>
+<td>Identifica dos (0,25)</td>
+<td>Uno o ninguno (0)</td>
+<td>0,5</td>
+</tr>
+<tr>
+<td>Defecto 1: punto de ruptura de línea, watches y Step Out</td>
+<td>d)</td>
+<td>Uso correcto, valores anotados y causa explicada (2)</td>
+<td>Uso correcto pero explicación incompleta (1)</td>
+<td>No usa el depurador o no localiza el defecto (0)</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Defecto 2: punto de registro y condicional</td>
+<td>d)</td>
+<td>Registro y condición correctos, una única parada, evaluación razonada (2)</td>
+<td>Solo una de las dos técnicas (1)</td>
+<td>No usa estas técnicas (0)</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Defecto 3: Step Into y Frames</td>
+<td>d)</td>
+<td>Entra en el método, explica la pila y la rama recorrida (1,5)</td>
+<td>Localiza el defecto sin explicar la pila (0,75)</td>
+<td>No lo localiza con el depurador (0)</td>
+<td>1,5</td>
+</tr>
+<tr>
+<td>Examinar y modificar en ejecución (parte C)</td>
+<td>e)</td>
+<td>Las cuatro tareas con capturas y conclusiones correctas (2)</td>
+<td>Dos o tres tareas (1)</td>
+<td>Una o ninguna (0)</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Corrección, regresión y Git (parte D)</td>
+<td>—</td>
+<td>Tres correcciones en commits separados y tres pruebas de regresión en verde (1,5)</td>
+<td>Correcciones en un solo commit o faltan pruebas (0,75)</td>
+<td>Sin corregir o sin repositorio (0)</td>
+<td>1,5</td>
+</tr>
+<tr>
+<td>Ficha de depuración y memoria</td>
+<td>—</td>
+<td>Ficha completa, clara y con todas las capturas (0,5)</td>
+<td>Ficha incompleta (0,25)</td>
+<td>Sin ficha (0)</td>
+<td>0,5</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>10</strong></td>
+</tr>
+</tbody>
+</table>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navegación de pie de página">
+        <a href="../practica02/" class="btn btn-neutral float-left" title="PRÁCTICA 02"><span class="icon icon-circle-arrow-left"></span> Anterior</a>
+        <a href="../ejercicios-clase/" class="btn btn-neutral float-right" title="EJERCICIOS DE CLASE">Siguiente <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Construído con <a href="https://properdocs.org/">ProperDocs</a> usando un <a href="https://github.com/readthedocs/sphinx_rtd_theme">tema</a> provisto por <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versiones">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../practica02/" style="color: #fcfcfc">&laquo; Anterior</a></span>
+    
+    
+      <span><a href="../ejercicios-clase/" style="color: #fcfcfc">Siguiente &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../../..";</script>
+    <script src="../../../js/theme_extra.js"></script>
+    <script src="../../../js/theme.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      <script src="../../../js/copy-button.js"></script>
+      <script src="../../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

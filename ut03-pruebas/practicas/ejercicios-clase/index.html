@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="es" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../../../img/favicon.ico" />
+    <title>EJERCICIOS DE CLASE - Entornos de Desarrollo - IES Los Albares</title>
+    <link rel="stylesheet" href="../../../css/theme.css" />
+    <link rel="stylesheet" href="../../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../../../css/estilo.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var properdocs_page_name = "EJERCICIOS DE CLASE";
+        var properdocs_page_input_path = "ut03-pruebas/practicas/ejercicios-clase.md";
+        var properdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../../.." class="icon icon-home"> Entornos de Desarrollo - IES Los Albares
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+      <input type="text" name="q" placeholder="Buscar documentos" aria-label="Buscar documentos" title="Escriba el término de búsqueda aquí" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu de navegación">
+              <ul>
+                <li class="toctree-l1"><a class="" href="https://joaquinalbares.github.io/">HOME</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../..">GUÍA DEL MÓDULO</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT00</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT01</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/ut01/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicio-libreta-lenguajes/">EJERCICIO DE LIBRETA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT02</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/teoria/ut02/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT03</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/ut03/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">EJERCICIOS DE CLASE</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#ac1-clasifica-las-pruebas">AC1. Clasifica las pruebas</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ac2-herramientas-de-prueba-y-depuracion-de-tu-ide">AC2. Herramientas de prueba y depuración de tu IDE</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ec2-caja-blanca-camino-basico">EC2. Caja blanca: camino básico</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ec3-caja-negra-tarifa-del-aparcamiento">EC3. Caja negra: tarifa del aparcamiento</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ec4-primer-proyecto-maven-con-junit-5">EC4. Primer proyecto Maven con JUnit 5</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ec5-pruebas-parametrizadas-el-cine">EC5. Pruebas parametrizadas: el cine</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ec6-depuracion-guiada-contar-palabras">EC6. Depuración guiada: contar palabras</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ec7-documenta-la-incidencia">EC7. Documenta la incidencia</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ejercicio-caja-blanca-fidelizacion/">EJERCICIO CAJA BLANCA</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menú de navegación en móvil">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../..">Entornos de Desarrollo - IES Los Albares</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../.." class="icon icon-home" aria-label="Documentos"></a></li>
+          <li class="breadcrumb-item">UT03</li>
+      <li class="breadcrumb-item active">EJERCICIOS DE CLASE</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="ut-03-ejercicios-de-clase">UT 03: EJERCICIOS DE CLASE</h1>
+<hr />
+<div class="admonition note">
+<p class="admonition-title">Cómo se evalúan estos ejercicios</p>
+<ul>
+<li>Las <strong>actividades de cuaderno (AC)</strong> se hacen a mano en tu cuaderno y cuentan para el <strong>15 % de libreta</strong>.</li>
+<li>Los <strong>ejercicios de clase (EC)</strong> se hacen en el aula, de forma guiada, y cuentan para el <strong>15 % de ejercicios de clase</strong>. Se corrigen en clase; enseña al profesor el resultado (cuaderno, pantalla o repositorio) antes de que termine la sesión.</li>
+</ul>
+<p>Todos los proyectos Java de la unidad usan <strong>IntelliJ IDEA</strong>, <strong>JDK 21</strong>, <strong>Maven</strong> y <strong>JUnit 5</strong>. El paquete de todos los ejercicios es <code>es.albares.eedd.ut03</code>.</p>
+</div>
+<hr />
+<h2 id="ac1-clasifica-las-pruebas">AC1. Clasifica las pruebas</h2>
+<p><strong>RA3 – CE a)</strong> · Duración: 20 min · En el cuaderno</p>
+<p>Para cada situación, indica: <strong>nivel</strong> (unitaria, integración, sistema o aceptación), <strong>técnica</strong> (caja negra o caja blanca) y si es <strong>manual o automática</strong>. Si además encaja en otro tipo (regresión, rendimiento, seguridad, usabilidad, humo…), indícalo.</p>
+<ol>
+<li>Escribes una prueba JUnit que comprueba que <code>calcularIVA(100)</code> devuelve <code>21.0</code>.</li>
+<li>El cliente usa la aplicación de reservas durante una semana con sus empleados antes de pagarla.</li>
+<li>Dibujas el grafo de flujo de un método y diseñas un caso para cada camino independiente.</li>
+<li>Simulas 5.000 usuarios conectados a la vez para ver si la web sigue respondiendo en menos de 2 segundos.</li>
+<li>Tras corregir un error en el cálculo de descuentos, vuelves a ejecutar las 300 pruebas del proyecto.</li>
+<li>Compruebas que el módulo de pedidos guarda correctamente los datos en la base de datos MySQL.</li>
+<li>Una compañera prueba el formulario de registro escribiendo <code>' OR 1=1 --</code> en el campo de usuario.</li>
+<li>Antes de probar a fondo una nueva versión, compruebas que arranca y que se puede iniciar sesión.</li>
+<li>Observas a cinco personas mayores intentando comprar una entrada en la web y anotas dónde se atascan.</li>
+<li>Un <em>workflow</em> de GitHub Actions ejecuta <code>mvn test</code> cada vez que alguien hace <code>push</code>.</li>
+</ol>
+<p><strong>Criterios de corrección:</strong> 1 punto por situación bien clasificada (nivel, técnica y modo). Se acepta cualquier respuesta razonada si la situación admite varias.</p>
+<hr />
+<h2 id="ac2-herramientas-de-prueba-y-depuracion-de-tu-ide">AC2. Herramientas de prueba y depuración de tu IDE</h2>
+<p><strong>RA3 – CE c)</strong> · Duración: 20 min · En el cuaderno, con IntelliJ abierto</p>
+<p>Localiza en IntelliJ cada herramienta y completa en tu cuaderno una tabla con tres columnas: <strong>herramienta</strong>, <strong>dónde está / cómo se abre</strong> y <strong>para qué sirve</strong>.</p>
+<ul>
+<li>Ejecutar una clase de prueba y ver el informe de resultados.</li>
+<li>Crear una clase de prueba a partir de una clase.</li>
+<li>Ejecutar las pruebas con cobertura.</li>
+<li>Ventana Maven y fase <code>test</code>.</li>
+<li>Iniciar la depuración de un programa y de una prueba.</li>
+<li>Poner un punto de ruptura de línea y uno condicional.</li>
+<li>Ver todos los puntos de ruptura (<em>View Breakpoints</em>).</li>
+<li>Step Over, Step Into, Step Out, Run to Cursor y Resume (con sus teclas).</li>
+<li>Paneles Variables, Watches y Frames.</li>
+<li>Evaluate Expression y Set Value.</li>
+</ul>
+<p>Termina con una línea: ¿qué <strong>dos</strong> herramientas tiene también VS Code (con el <em>Extension Pack for Java</em>) y cómo se llaman allí?</p>
+<p><strong>Criterios de corrección:</strong> tabla completa (6 puntos), teclas correctas (2 puntos), comparación con VS Code (2 puntos).</p>
+<hr />
+<h2 id="ec2-caja-blanca-camino-basico">EC2. Caja blanca: camino básico</h2>
+<p><strong>RA3 – CE b)</strong> · Duración: 55 min · En el cuaderno</p>
+<p>Para <strong>cada uno</strong> de estos métodos: copia el código y numera los nodos, dibuja el grafo de flujo, calcula V(G) con <strong>las tres fórmulas</strong>, escribe los caminos independientes y diseña un caso de prueba para cada camino.</p>
+<p><strong>Método A</strong></p>
+<div class="highlight"><pre><span></span><code><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">sumarDigitos</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">n</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">-</span><span class="n">n</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">suma</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">suma</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">10</span><span class="p">;</span>
+<span class="w">        </span><span class="n">n</span><span class="w"> </span><span class="o">/=</span><span class="w"> </span><span class="mi">10</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">suma</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<p><strong>Método B</strong></p>
+<div class="highlight"><pre><span></span><code><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">esBisiesto</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">anio</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">boolean</span><span class="w"> </span><span class="n">bisiesto</span><span class="p">;</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">((</span><span class="n">anio</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">anio</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">100</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">anio</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">400</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">bisiesto</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">bisiesto</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">bisiesto</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>En el método B, ¿hay algún camino del grafo que <strong>no se pueda recorrer</strong> con ningún año? Explica por qué.</p>
+<p><strong>Criterios de corrección (por método, 5 puntos):</strong> numeración y grafo (2), V(G) con las tres fórmulas coincidentes (1), caminos independientes (1), casos de prueba con resultado esperado (1).</p>
+<hr />
+<h2 id="ec3-caja-negra-tarifa-del-aparcamiento">EC3. Caja negra: tarifa del aparcamiento</h2>
+<p><strong>RA3 – CE b)</strong> · Duración: 45 min · En el cuaderno</p>
+<p>Un aparcamiento calcula su tarifa con el método <code>int calcularTarifa(int minutos)</code>:</p>
+<ul>
+<li>De 0 a 15 minutos: <strong>gratis</strong>.</li>
+<li>De 16 a 60 minutos: <strong>2 €</strong>.</li>
+<li>Más de 60 minutos: <strong>2 €</strong> más <strong>1 € por cada hora o fracción</strong> adicional (61 minutos son 3 €; 121 minutos, 4 €).</li>
+<li>La tarifa nunca supera <strong>15 €</strong> al día.</li>
+<li>Valores válidos: de 0 a 1440 minutos (un día). Fuera de ese rango lanza <code>IllegalArgumentException</code>.</li>
+</ul>
+<p>Se pide:</p>
+<ol>
+<li>Tabla de <strong>clases de equivalencia</strong> (válidas y no válidas) con un representante de cada una y su resultado esperado.</li>
+<li>Tabla de <strong>valores límite</strong>. Pista: ¿a partir de qué minuto se alcanza el tope de 15 €?</li>
+<li>Tabla final de <strong>casos de prueba</strong> con la plantilla de la teoría (ID, descripción, entrada, resultado esperado). Mínimo 12 casos.</li>
+</ol>
+<p><strong>Criterios de corrección:</strong> clases de equivalencia (3 puntos), valores límite incluido el del tope (4 puntos), tabla de casos con formato correcto (3 puntos).</p>
+<hr />
+<h2 id="ec4-primer-proyecto-maven-con-junit-5">EC4. Primer proyecto Maven con JUnit 5</h2>
+<p><strong>RA3 – CE f), g)</strong> · Duración: 2 sesiones · En el ordenador, con Git</p>
+<ol>
+<li>Crea en IntelliJ un proyecto <strong>Maven</strong> llamado <code>ut03-ejercicios</code> (GroupId <code>es.albares.eedd</code>, JDK 21), siguiendo el apartado 7.4 de la teoría.</li>
+<li>Sustituye el <code>pom.xml</code> por el de la teoría (apartado 7.2) y recarga Maven.</li>
+<li>Inicializa Git en la carpeta del proyecto y haz el primer commit: <code>git init</code>, <code>git add .</code>, <code>git commit -m "Proyecto Maven inicial"</code>. Añade un <code>.gitignore</code> con la línea <code>target/</code>.</li>
+<li>
+<p>Crea la clase <code>Calculadora</code> en <code>src/main/java/es/albares/eedd/ut03</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">package</span><span class="w"> </span><span class="nn">es.albares.eedd.ut03</span><span class="p">;</span>
+
+<span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Calculadora</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">sumar</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">b</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">restar</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">b</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">multiplicar</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">b</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">dividir</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">b</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">throw</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArithmeticException</span><span class="p">(</span><span class="s">"No se puede dividir entre cero"</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">b</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">esPar</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+</li>
+<li>
+<p>Genera <code>CalculadoraTest</code> con <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-t">T</kbd></span>. Crea el objeto <code>Calculadora</code> en un método <code>@BeforeEach</code>.</p>
+</li>
+<li>Escribe <strong>al menos 8 pruebas</strong>: dos para <code>sumar</code> (con positivos y con un negativo), una para <code>restar</code>, una para <code>multiplicar</code> por cero, dos para <code>dividir</code> (exacta y con decimales truncados), una que compruebe la excepción <strong>y su mensaje</strong> con <code>assertThrows</code>, y una para <code>esPar</code> con <code>assertAll</code> que compruebe 0, un par, un impar y dos negativos.</li>
+<li>Ejecútalas desde el IDE. Después ciérralo todo y ejecútalas desde la terminal con <code>mvn test</code>. Localiza en la salida la línea <code>Tests run: …, Failures: …</code>.</li>
+<li>Rompe a propósito <code>sumar</code> (<code>return a - b;</code>), ejecuta <code>mvn package</code> y observa qué ocurre. Deshaz el cambio.</li>
+<li>Commit: <code>git commit -am "Pruebas unitarias de Calculadora"</code>.</li>
+</ol>
+<p><strong>Criterios de corrección:</strong> proyecto Maven correcto y en Git (2 puntos), 8 pruebas que pasan (5 puntos), ejecución con <code>mvn test</code> (2 puntos), explicación oral de qué pasó en el paso 8 (1 punto).</p>
+<hr />
+<h2 id="ec5-pruebas-parametrizadas-el-cine">EC5. Pruebas parametrizadas: el cine</h2>
+<p><strong>RA3 – CE b), f)</strong> · Duración: 45 min · En el ordenador, mismo proyecto</p>
+<ol>
+<li>Copia en el proyecto la clase <code>PrecioEntrada</code> del apartado 6.3 de la teoría (escríbela tú a partir de la especificación).</li>
+<li>Crea <code>PrecioEntradaTest</code> con:<ul>
+<li>Una prueba <code>@ParameterizedTest</code> con <code>@CsvSource</code> que cubra <strong>todas</strong> las clases válidas y <strong>todos</strong> los valores límite válidos de las tablas de la teoría.</li>
+<li>Una prueba <code>@ParameterizedTest</code> con <code>@ValueSource</code> para las edades no válidas.</li>
+<li>Un nombre legible en cada ejecución con <code>name = "edad {0} → {1} €"</code>.</li>
+</ul>
+</li>
+<li>Ejecuta la clase de prueba <strong>con cobertura</strong>. ¿Qué porcentaje de líneas cubre? ¿Hay alguna línea amarilla o roja?</li>
+<li>Introduce un error de límite en la clase (cambia <code>edad &lt;= 17</code> por <code>edad &lt; 17</code>) y comprueba qué prueba lo detecta. Deshaz el cambio.</li>
+<li>Commit.</li>
+</ol>
+<p><strong>Criterios de corrección:</strong> pruebas parametrizadas correctas (6 puntos), 100 % de cobertura de líneas (2 puntos), identifica la prueba que detecta el error (2 puntos).</p>
+<hr />
+<h2 id="ec6-depuracion-guiada-contar-palabras">EC6. Depuración guiada: contar palabras</h2>
+<p><strong>RA3 – CE d), e)</strong> · Duración: 2 sesiones · En el ordenador y en el cuaderno</p>
+<p>Este método debería contar las palabras de una frase (separadas por uno o varios espacios), pero tiene un defecto:</p>
+<div class="highlight"><pre><span></span><code><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">contarPalabras</span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">frase</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">palabras</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">boolean</span><span class="w"> </span><span class="n">dentroPalabra</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">frase</span><span class="p">.</span><span class="na">length</span><span class="p">();</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kt">char</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">frase</span><span class="p">.</span><span class="na">charAt</span><span class="p">(</span><span class="n">i</span><span class="p">);</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="sc">' '</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">dentroPalabra</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">palabras</span><span class="o">++</span><span class="p">;</span>
+<span class="w">                </span><span class="n">dentroPalabra</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">palabras</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<ol>
+<li>Añádelo a una clase <code>Texto</code> y crea un <code>main</code> que imprima <code>contarPalabras("hola que tal")</code>. ¿Qué devuelve? ¿Qué debería devolver?</li>
+<li><strong>Punto de ruptura de línea</strong> en <code>if (c != ' ') {</code>. Lanza en modo depuración y avanza con <span class="keys"><kbd class="key-f9">F9</kbd></span>. En el cuaderno, haz una <strong>traza</strong>: tabla con <code>i</code>, <code>c</code>, <code>dentroPalabra</code> y <code>palabras</code> en cada parada.</li>
+<li>Añade una <strong>watch</strong> con la expresión <code>c == ' '</code>.</li>
+<li>Cambia el punto de ruptura a <strong>condicional</strong> con la condición <code>c == ' '</code>. ¿En qué valores de <code>i</code> se detiene? ¿Qué valor tiene <code>dentroPalabra</code> en esas paradas? ¿Qué debería valer después del espacio?</li>
+<li><strong>Modifica en ejecución:</strong> en la parada de <code>i == 4</code>, usa <strong>Set Value</strong> (<span class="keys"><kbd class="key-f2">F2</kbd></span> en el panel Variables) para poner <code>dentroPalabra</code> a <code>false</code> y continúa con <span class="keys"><kbd class="key-f9">F9</kbd></span>. Haz lo mismo en la parada de <code>i == 8</code>. ¿Cuántas palabras devuelve ahora? ¿Qué te confirma eso?</li>
+<li>Usa <strong>Evaluate Expression</strong> (<span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f8">F8</kbd></span>) para calcular <code>frase.split(" ").length</code> y compáralo con el resultado. ¿Funcionaría <code>split</code> con dos espacios seguidos?</li>
+<li>Corrige el defecto y comprueba <code>"hola que tal"</code>, <code>"  dos   espacios "</code>, <code>""</code> y <code>"una"</code>.</li>
+</ol>
+<p><strong>Criterios de corrección:</strong> traza correcta en el cuaderno (3 puntos), uso del punto de ruptura condicional y la watch (3 puntos), uso de Set Value y Evaluate Expression con conclusión (2 puntos), corrección del defecto (2 puntos).</p>
+<hr />
+<h2 id="ec7-documenta-la-incidencia">EC7. Documenta la incidencia</h2>
+<p><strong>RA3 – CE h)</strong> · Duración: 40 min · En el ordenador, con GitHub</p>
+<ol>
+<li>Sube el proyecto <code>ut03-ejercicios</code> a un repositorio de GitHub (si no lo has hecho ya).</li>
+<li><strong>Antes de corregir</strong> el defecto de EC6 (si ya lo corregiste, vuelve a la versión anterior con <code>git stash</code> o deshaciendo el cambio), escribe una prueba JUnit <code>contarPalabrasConEspacios</code> que lo reproduzca. Comprueba que <strong>falla</strong>.</li>
+<li>Crea una <strong>Issue</strong> en GitHub con la plantilla de informe de incidencia de la teoría (apartado 11): título, entorno, pasos para reproducirla, resultado esperado, resultado obtenido, gravedad, prioridad y, como evidencia, el mensaje de la prueba que falla.</li>
+<li>Corrige el defecto y comprueba que la prueba pasa.</li>
+<li>Haz commit con el mensaje <code>Corrige el conteo de palabras tras un espacio. Fixes #N</code> (N = número de tu issue) y haz <code>push</code>. Comprueba que la issue se ha cerrado sola.</li>
+</ol>
+<p><strong>Criterios de corrección:</strong> prueba que reproduce el defecto (3 puntos), informe completo y reproducible (5 puntos), cierre de la issue desde el commit (2 puntos).</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navegación de pie de página">
+        <a href="../practica03/" class="btn btn-neutral float-left" title="PRÁCTICA 03"><span class="icon icon-circle-arrow-left"></span> Anterior</a>
+        <a href="../ejercicio-caja-blanca-fidelizacion/" class="btn btn-neutral float-right" title="EJERCICIO CAJA BLANCA">Siguiente <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Construído con <a href="https://properdocs.org/">ProperDocs</a> usando un <a href="https://github.com/readthedocs/sphinx_rtd_theme">tema</a> provisto por <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versiones">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../practica03/" style="color: #fcfcfc">&laquo; Anterior</a></span>
+    
+    
+      <span><a href="../ejercicio-caja-blanca-fidelizacion/" style="color: #fcfcfc">Siguiente &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../../..";</script>
+    <script src="../../../js/theme_extra.js"></script>
+    <script src="../../../js/theme.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      <script src="../../../js/copy-button.js"></script>
+      <script src="../../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

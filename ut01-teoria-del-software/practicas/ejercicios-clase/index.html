@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="es" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../../../img/favicon.ico" />
+    <title>EJERCICIOS DE CLASE - Entornos de Desarrollo - IES Los Albares</title>
+    <link rel="stylesheet" href="../../../css/theme.css" />
+    <link rel="stylesheet" href="../../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../../../css/estilo.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var properdocs_page_name = "EJERCICIOS DE CLASE";
+        var properdocs_page_input_path = "ut01-teoria-del-software/practicas/ejercicios-clase.md";
+        var properdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../../.." class="icon icon-home"> Entornos de Desarrollo - IES Los Albares
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+      <input type="text" name="q" placeholder="Buscar documentos" aria-label="Buscar documentos" title="Escriba el término de búsqueda aquí" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu de navegación">
+              <ul>
+                <li class="toctree-l1"><a class="" href="https://joaquinalbares.github.io/">HOME</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../..">GUÍA DEL MÓDULO</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT00</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT01</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/ut01/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ejercicio-libreta-lenguajes/">EJERCICIO DE LIBRETA</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">EJERCICIOS DE CLASE</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#ec1-fases-y-modelos-de-desarrollo">EC1. Fases y modelos de desarrollo</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ec2-que-lenguaje-para-cada-proyecto">EC2. ¿Qué lenguaje para cada proyecto?</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ec3-evalua-las-herramientas-de-programacion">EC3. Evalúa las herramientas de programación</a>
+    </li>
+    </ul>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT02</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/teoria/ut02/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT03</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/teoria/ut03/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/ejercicio-caja-blanca-fidelizacion/">EJERCICIO CAJA BLANCA</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menú de navegación en móvil">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../..">Entornos de Desarrollo - IES Los Albares</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../.." class="icon icon-home" aria-label="Documentos"></a></li>
+          <li class="breadcrumb-item">UT01</li>
+      <li class="breadcrumb-item active">EJERCICIOS DE CLASE</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="ut-01-ejercicios-de-clase">UT 01: EJERCICIOS DE CLASE</h1>
+<hr />
+<div class="admonition note">
+<p class="admonition-title">Cómo se evalúan estos ejercicios</p>
+<p>Los <strong>ejercicios de clase (EC)</strong> se hacen en el aula, de forma guiada, y cuentan para el <strong>15 % de ejercicios de clase</strong> del RA1. Se corrigen en clase: enseña al profesor el resultado (libreta, papel o pantalla) antes de que termine la sesión.</p>
+</div>
+<hr />
+<h2 id="ec1-fases-y-modelos-de-desarrollo">EC1. Fases y modelos de desarrollo</h2>
+<p><strong>RA1 – CE b)</strong> · Duración: 30 min · Por parejas, en papel</p>
+<p>El instituto quiere una aplicación web para <strong>reservar las pistas deportivas</strong> en los recreos. Estas son algunas de las tareas del proyecto, desordenadas:</p>
+<table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Tarea</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Instalar la aplicación en el servidor del instituto</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Escribir el código que comprueba si una pista está libre</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Preguntar al profesorado de Educación Física qué necesitan y firmar el documento de requisitos</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Calcular si el proyecto se puede hacer en un trimestre con dos personas</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Dibujar las pantallas y decidir las tablas de la base de datos</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Comprobar que dos alumnos no pueden reservar la misma pista a la vez</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Corregir un error que aparece en marzo, cuando ya se usa la aplicación</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Comentar en el código qué hace cada función y qué parámetros recibe</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Guardar los datos y retirar la aplicación cuando el instituto cambie de sistema</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Asigna cada tarea a una <strong>fase del ciclo de vida</strong> de los apuntes (análisis, requisitos, diseño, codificación, pruebas, explotación, mantenimiento, evaluación o fin de vida). Ordena las tareas según el orden de las fases.</li>
+<li>Para cada situación, elige el <strong>modelo o metodología</strong> más adecuado (cascada, espiral, iterativo e incremental, Scrum o Kanban) y justifícalo en una o dos líneas:<ul>
+<li>a) El cliente no sabe bien qué quiere y prefiere ver una primera versión cuanto antes.</li>
+<li>b) Un programa para controlar una máquina de radioterapia, con requisitos fijos y muchos riesgos.</li>
+<li>c) El departamento de informática recibe a diario pequeños encargos y quiere ver en un tablero en qué estado está cada uno.</li>
+<li>d) Una aplicación sencilla cuyos requisitos están completamente cerrados y firmados desde el principio.</li>
+</ul>
+</li>
+</ol>
+<p><strong>Criterios de corrección:</strong> tareas bien asignadas a su fase (6 puntos, a razón de 2/3 de punto cada una) y modelo elegido con una justificación coherente (4 puntos, 1 por situación). Se acepta cualquier respuesta razonada si una situación admite dos modelos.</p>
+<hr />
+<h2 id="ec2-que-lenguaje-para-cada-proyecto">EC2. ¿Qué lenguaje para cada proyecto?</h2>
+<p><strong>RA1 – CE e)</strong> · Duración: 25 min · Individual, en papel</p>
+<p><strong>Parte A.</strong> Observa estos cuatro fragmentos de código e indica para cada uno el <strong>paradigma</strong> (imperativo, orientado a objetos, funcional o declarativo) y el <strong>método de traducción</strong> del lenguaje (compilado, interpretado o híbrido). Indica qué detalle del código te ha dado la pista.</p>
+<div class="highlight"><pre><span></span><code><span class="c1">-- Fragmento 1</span>
+<span class="k">SELECT</span><span class="w"> </span><span class="n">nombre</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">alumnos</span><span class="w"> </span><span class="k">WHERE</span><span class="w"> </span><span class="n">nota</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="k">ORDER</span><span class="w"> </span><span class="k">BY</span><span class="w"> </span><span class="n">nombre</span><span class="p">;</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="cm">/* Fragmento 2 */</span>
+<span class="kt">int</span><span class="w"> </span><span class="n">suma</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">10</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">suma</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">suma</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">i</span><span class="p">;</span>
+<span class="p">}</span>
+<span class="n">printf</span><span class="p">(</span><span class="s">"%d</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span><span class="w"> </span><span class="n">suma</span><span class="p">);</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="c1">// Fragmento 3</span>
+<span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Alumno</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">nombre</span><span class="p">;</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">Alumno</span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">nombre</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">nombre</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">nombre</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="nf">getNombre</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">nombre</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="c1"># Fragmento 4</span>
+<span class="n">notas</span> <span class="o">=</span> <span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
+<span class="n">aprobadas</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">filter</span><span class="p">(</span><span class="k">lambda</span> <span class="n">n</span><span class="p">:</span> <span class="n">n</span> <span class="o">&gt;=</span> <span class="mi">5</span><span class="p">,</span> <span class="n">notas</span><span class="p">))</span>
+</code></pre></div>
+<p><strong>Parte B.</strong> Elige el lenguaje que usarías en cada proyecto entre <strong>Python, JavaScript, Java, C, SQL y PHP</strong>, y justifícalo con <strong>al menos un criterio de clasificación</strong> (nivel, traducción, paradigma o tipado):</p>
+<ol>
+<li>El programa que controla el sensor de temperatura de una lavadora.</li>
+<li>Las animaciones y la validación de un formulario en una página web.</li>
+<li>Un análisis de las notas de todo el instituto para sacar estadísticas y gráficos.</li>
+<li>Una aplicación de escritorio que debe funcionar igual en Windows, Linux y macOS sin recompilar.</li>
+<li>Obtener de la base de datos los alumnos con alguna materia suspensa.</li>
+</ol>
+<p><strong>Criterios de corrección:</strong> parte A, 1 punto por fragmento (paradigma, traducción y pista); parte B, 1,2 puntos por proyecto (lenguaje adecuado y justificación con un criterio).</p>
+<hr />
+<h2 id="ec3-evalua-las-herramientas-de-programacion">EC3. Evalúa las herramientas de programación</h2>
+<p><strong>RA1 – CE f)</strong> · Duración: 35 min · Individual, en el ordenador (Xubuntu)</p>
+<p>Vas a usar, una por una, las herramientas básicas de programación con un programa en Python, que ya viene instalado en Xubuntu.</p>
+<p><strong>1. Editor.</strong> Abre <strong>Mousepad</strong> y escribe este programa. Guárdalo como <code>media.py</code> en tu carpeta <code>EDD_2026_2027/UT01_Introduccion</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="n">notas</span> <span class="o">=</span> <span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span>
+<span class="n">suma</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="k">for</span> <span class="n">nota</span> <span class="ow">in</span> <span class="n">notas</span><span class="p">:</span>
+    <span class="n">suma</span> <span class="o">=</span> <span class="n">suma</span> <span class="o">+</span> <span class="n">nota</span>
+<span class="n">media</span> <span class="o">=</span> <span class="n">suma</span> <span class="o">/</span> <span class="mi">3</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Media:"</span><span class="p">,</span> <span class="n">media</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>2. Intérprete.</strong> Ejecútalo desde la terminal:</p>
+<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>~/Escritorio/EDD_2026_2027/UT01_Introduccion
+python3<span class="w"> </span>media.py
+</code></pre></div>
+<p>Calcula a mano la media de las cuatro notas. ¿Coincide con la que muestra el programa?</p>
+<p><strong>3. Error de sintaxis.</strong> Borra los dos puntos (<code>:</code>) del final de la línea <code>for</code> y vuelve a ejecutarlo. Copia el mensaje del intérprete. ¿En qué línea dice que está el error? Vuelve a poner los dos puntos.</p>
+<p><strong>4. Depurador.</strong> Ejecuta el programa con el depurador de Python, <code>pdb</code>, y busca el error de la media:</p>
+<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-m<span class="w"> </span>pdb<span class="w"> </span>media.py
+</code></pre></div>
+<p>Usa estos comandos y anota en papel lo que muestra cada uno:</p>
+<table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>l</code></td>
+<td>Muestra el código alrededor de la línea actual</td>
+</tr>
+<tr>
+<td><code>b 5</code></td>
+<td>Pone un punto de ruptura en la línea 5</td>
+</tr>
+<tr>
+<td><code>c</code></td>
+<td>Continúa hasta el siguiente punto de ruptura</td>
+</tr>
+<tr>
+<td><code>p suma</code></td>
+<td>Muestra el valor de la variable <code>suma</code></td>
+</tr>
+<tr>
+<td><code>p len(notas)</code></td>
+<td>Muestra cuántas notas hay</td>
+</tr>
+<tr>
+<td><code>n</code></td>
+<td>Ejecuta la línea siguiente</td>
+</tr>
+<tr>
+<td><code>q</code></td>
+<td>Sale del depurador</td>
+</tr>
+</tbody>
+</table>
+<p>¿Cuál es el error? Corrígelo en Mousepad y comprueba que ahora la media es correcta.</p>
+<p><strong>5. Control de versiones.</strong> Ejecuta <code>git --version</code>. ¿Está instalado Git en tu equipo? ¿Para qué te serviría en este programa?</p>
+<p><strong>6. Valoración.</strong> Completa en papel esta tabla con las herramientas que has usado:</p>
+<table>
+<thead>
+<tr>
+<th>Herramienta</th>
+<th>Tipo (editor, intérprete, depurador, control de versiones)</th>
+<th>Qué te ha permitido hacer</th>
+<th>Qué echas de menos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mousepad</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>python3</code></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>pdb</code></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Git</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Termina con una conclusión de dos o tres líneas: ¿qué ganarías si <strong>todas</strong> estas herramientas estuvieran juntas en una sola aplicación? ¿Cómo se llama ese tipo de aplicación?</p>
+<p><strong>Criterios de corrección:</strong> error de sintaxis localizado (1 punto), error lógico encontrado con el depurador y corregido (3 puntos), comandos de <code>pdb</code> usados y anotados (2 puntos), tabla de valoración completa (3 puntos), conclusión sobre los IDE (1 punto).</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navegación de pie de página">
+        <a href="../ejercicio-libreta-lenguajes/" class="btn btn-neutral float-left" title="EJERCICIO DE LIBRETA"><span class="icon icon-circle-arrow-left"></span> Anterior</a>
+        <a href="../../../ut02-entornos-integrados-ide/teoria/ut02/" class="btn btn-neutral float-right" title="CONTENIDOS">Siguiente <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Construído con <a href="https://properdocs.org/">ProperDocs</a> usando un <a href="https://github.com/readthedocs/sphinx_rtd_theme">tema</a> provisto por <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versiones">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../ejercicio-libreta-lenguajes/" style="color: #fcfcfc">&laquo; Anterior</a></span>
+    
+    
+      <span><a href="../../../ut02-entornos-integrados-ide/teoria/ut02/" style="color: #fcfcfc">Siguiente &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../../..";</script>
+    <script src="../../../js/theme_extra.js"></script>
+    <script src="../../../js/theme.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      <script src="../../../js/copy-button.js"></script>
+      <script src="../../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

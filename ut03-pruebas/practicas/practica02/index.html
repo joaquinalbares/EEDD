@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="es" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../../../img/favicon.ico" />
+    <title>PRÁCTICA 02 - Entornos de Desarrollo - IES Los Albares</title>
+    <link rel="stylesheet" href="../../../css/theme.css" />
+    <link rel="stylesheet" href="../../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../../../css/estilo.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var properdocs_page_name = "PR\u00c1CTICA 02";
+        var properdocs_page_input_path = "ut03-pruebas/practicas/practica02.md";
+        var properdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../../.." class="icon icon-home"> Entornos de Desarrollo - IES Los Albares
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+      <input type="text" name="q" placeholder="Buscar documentos" aria-label="Buscar documentos" title="Escriba el término de búsqueda aquí" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu de navegación">
+              <ul>
+                <li class="toctree-l1"><a class="" href="https://joaquinalbares.github.io/">HOME</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../..">GUÍA DEL MÓDULO</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT00</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT01</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/ut01/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicio-libreta-lenguajes/">EJERCICIO DE LIBRETA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT02</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/teoria/ut02/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT03</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/ut03/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">PRÁCTICA 02</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#objetivos">Objetivos</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#requisitos">Requisitos</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#enunciado">Enunciado</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#parte-a-diseno-de-los-casos-de-prueba-en-la-memoria">Parte A. Diseño de los casos de prueba (en la memoria)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#parte-b-proyecto-maven-y-repositorio">Parte B. Proyecto Maven y repositorio</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#parte-c-pruebas-junit">Parte C. Pruebas JUnit</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#parte-d-ejecucion-automatica-y-correccion">Parte D. Ejecución automática y corrección</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#parte-e-vuelve-a-la-practica-01-los-caminos-no-bastan">Parte E. Vuelve a la PRÁCTICA 01: los caminos no bastan</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#entregables">Entregables</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#entrega-en-moodle">Entrega en Moodle</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#rubrica">Rúbrica</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ejercicio-caja-blanca-fidelizacion/">EJERCICIO CAJA BLANCA</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menú de navegación en móvil">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../..">Entornos de Desarrollo - IES Los Albares</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../.." class="icon icon-home" aria-label="Documentos"></a></li>
+          <li class="breadcrumb-item">UT03</li>
+      <li class="breadcrumb-item active">PRÁCTICA 02</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="practica-02-caja-negra-y-junit-coste-de-envio">PRÁCTICA 02: CAJA NEGRA Y JUNIT — COSTE DE ENVÍO</h1>
+<hr />
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Resultado de aprendizaje</strong></td>
+<td>RA3. Verifica el funcionamiento de programas diseñando y realizando pruebas.</td>
+</tr>
+<tr>
+<td><strong>Criterios de evaluación</strong></td>
+<td>RA3 – CE b) Se han definido casos de prueba · RA3 – CE f) Se han efectuado pruebas unitarias de clases y funciones · RA3 – CE g) Se han implementado pruebas automáticas</td>
+</tr>
+<tr>
+<td><strong>Duración</strong></td>
+<td>2 sesiones en el aula + 1 h en casa</td>
+</tr>
+<tr>
+<td><strong>Modalidad</strong></td>
+<td>Individual</td>
+</tr>
+</tbody>
+</table>
+<h2 id="objetivos">Objetivos</h2>
+<ul>
+<li>Diseñar casos de prueba con <strong>clases de equivalencia</strong> y <strong>valores límite</strong> a partir de una especificación.</li>
+<li>Convertir los casos de prueba en <strong>pruebas JUnit 5</strong> parametrizadas y de excepciones.</li>
+<li>Ejecutar las pruebas de forma <strong>automática con Maven</strong>.</li>
+<li>Usar las pruebas para <strong>encontrar defectos</strong> reales y llevar el trabajo con <strong>Git</strong>.</li>
+<li>Comprobar que la caja negra completa a la caja blanca: los caminos independientes no garantizan que los límites estén bien.</li>
+</ul>
+<h2 id="requisitos">Requisitos</h2>
+<ul>
+<li>IntelliJ IDEA con JDK 21.</li>
+<li>Haber hecho los ejercicios de clase EC3 (caja negra) y EC5 (pruebas parametrizadas).</li>
+<li>Tener hecha la PRÁCTICA 01: la necesitas para la parte E.</li>
+<li>Cuenta de GitHub.</li>
+</ul>
+<hr />
+<h2 id="enunciado">Enunciado</h2>
+<p>Una empresa de mensajería te pasa la clase <code>CalculadoraEnvio</code>, que calcula el coste de enviar un paquete. Esta es la <strong>especificación</strong>:</p>
+<ul>
+<li><code>double calcularCoste(double pesoKg, String zona)</code></li>
+<li>El peso debe ser <strong>mayor que 0 y como máximo 30 kg</strong>. Si no, lanza <code>IllegalArgumentException</code>.</li>
+<li>La zona debe ser exactamente <code>"PENINSULA"</code>, <code>"BALEARES"</code> o <code>"CANARIAS"</code>. Cualquier otro valor, incluido <code>null</code>, lanza <code>IllegalArgumentException</code>.</li>
+<li>Precio base según el peso:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Peso</th>
+<th>Precio base</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hasta 2 kg (incluido)</td>
+<td>4,50 €</td>
+</tr>
+<tr>
+<td>Más de 2 kg y hasta 10 kg (incluido)</td>
+<td>7,90 €</td>
+</tr>
+<tr>
+<td>Más de 10 kg y hasta 30 kg (incluido)</td>
+<td>12,50 €</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Recargo por zona: península, 0 €; Baleares, <strong>+3,00 €</strong>; Canarias, <strong>+8,00 €</strong>.</li>
+</ul>
+<p>Los pesos se expresan con dos decimales como máximo, así que el valor "inmediatamente posterior" a un límite está a <strong>0,01 kg</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">La clase tiene defectos</p>
+<p>El programador asegura que la clase "funciona", pero contiene <strong>dos defectos</strong>. Tu batería de pruebas debe encontrarlos. <strong>No leas el código buscando los errores</strong>: diseña primero las pruebas a partir de la especificación, como harías en una empresa con una caja negra.</p>
+</div>
+<h3 id="parte-a-diseno-de-los-casos-de-prueba-en-la-memoria">Parte A. Diseño de los casos de prueba (en la memoria)</h3>
+<ol>
+<li><strong>Clases de equivalencia</strong> para el peso y para la zona: tabla con número de clase, tipo (válida / no válida), condición, representante y resultado esperado.</li>
+<li><strong>Valores límite</strong> del peso: para cada límite (0, 2, 10 y 30), el valor del límite y los inmediatamente anterior y posterior, con su resultado esperado.</li>
+<li><strong>Tabla de casos de prueba</strong> con la plantilla de la teoría (ID, descripción, entrada, resultado esperado). Combina peso y zona: no hace falta probar todos los pesos en todas las zonas, pero <strong>cada zona</strong> debe aparecer con <strong>cada tramo</strong> de peso al menos una vez.</li>
+</ol>
+<h3 id="parte-b-proyecto-maven-y-repositorio">Parte B. Proyecto Maven y repositorio</h3>
+<ol>
+<li>Crea un repositorio <strong>privado</strong> en GitHub llamado <code>eedd-ut03-practica02</code> e invita a tu profesor como colaborador.</li>
+<li>Crea en IntelliJ un proyecto Maven <code>ut03-practica02</code> con el <code>pom.xml</code> de la teoría (apartado 7.2). Paquete: <code>es.albares.eedd.ut03</code>.</li>
+<li>Añade la clase tal como te la dan:</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="kn">package</span><span class="w"> </span><span class="nn">es.albares.eedd.ut03</span><span class="p">;</span>
+
+<span class="cm">/**</span>
+<span class="cm"> * Calcula el coste de envío de un paquete según su peso y la zona de destino.</span>
+<span class="cm"> */</span>
+<span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">CalculadoraEnvio</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">PENINSULA</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"PENINSULA"</span><span class="p">;</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">BALEARES</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"BALEARES"</span><span class="p">;</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">CANARIAS</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"CANARIAS"</span><span class="p">;</span>
+
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="nf">calcularCoste</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">pesoKg</span><span class="p">,</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">zona</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">pesoKg</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">pesoKg</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">30</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">throw</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">IllegalArgumentException</span><span class="p">(</span><span class="s">"Peso no válido: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">pesoKg</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">zona</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="kc">null</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">throw</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">IllegalArgumentException</span><span class="p">(</span><span class="s">"La zona no puede ser nula"</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="kt">double</span><span class="w"> </span><span class="n">coste</span><span class="p">;</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">pesoKg</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">coste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">4.50</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">pesoKg</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">10</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">coste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">7.90</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">coste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">12.50</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">zona</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">case</span><span class="w"> </span><span class="n">PENINSULA</span><span class="p">:</span>
+<span class="w">                </span><span class="k">break</span><span class="p">;</span>
+<span class="w">            </span><span class="k">case</span><span class="w"> </span><span class="n">BALEARES</span><span class="p">:</span>
+<span class="w">                </span><span class="n">coste</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mf">3.00</span><span class="p">;</span>
+<span class="w">                </span><span class="k">break</span><span class="p">;</span>
+<span class="w">            </span><span class="k">case</span><span class="w"> </span><span class="n">CANARIAS</span><span class="p">:</span>
+<span class="w">                </span><span class="n">coste</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mf">8.00</span><span class="p">;</span>
+<span class="w">                </span><span class="k">break</span><span class="p">;</span>
+<span class="w">            </span><span class="k">default</span><span class="p">:</span>
+<span class="w">                </span><span class="k">throw</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">IllegalArgumentException</span><span class="p">(</span><span class="s">"Zona desconocida: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">zona</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">coste</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<ol>
+<li>Añade un <code>.gitignore</code> con <code>target/</code> y <code>.idea/</code>, haz el primer commit (<code>Proyecto inicial con CalculadoraEnvio</code>) y súbelo.</li>
+</ol>
+<h3 id="parte-c-pruebas-junit">Parte C. Pruebas JUnit</h3>
+<p>Crea <code>CalculadoraEnvioTest</code> en <code>src/test/java</code> e implementa <strong>todos</strong> los casos de tu tabla de la parte A:</p>
+<ol>
+<li>Una prueba <code>@ParameterizedTest</code> con <code>@CsvSource</code> para los <strong>tramos de peso en península</strong> (clases válidas y valores límite).</li>
+<li>Una prueba <code>@ParameterizedTest</code> con <code>@CsvSource</code> para los <strong>recargos por zona</strong> (columnas: peso, zona, esperado).</li>
+<li>Una prueba <code>@ParameterizedTest</code> con <code>@ValueSource(doubles = …)</code> para los <strong>pesos no válidos</strong>.</li>
+<li>Una prueba <code>@ParameterizedTest</code> con <code>@ValueSource(strings = …)</code> para las <strong>zonas no válidas</strong>, y una prueba <code>@Test</code> aparte para la zona <code>null</code>.</li>
+<li>Todas con <code>@DisplayName</code> o con un <code>name</code> legible en la prueba parametrizada.</li>
+<li>Recuerda usar un margen al comparar <code>double</code>: <code>assertEquals(esperado, obtenido, 0.001)</code>.</li>
+</ol>
+<p>Haz commit: <code>Pruebas de caja negra de CalculadoraEnvio</code>.</p>
+<h3 id="parte-d-ejecucion-automatica-y-correccion">Parte D. Ejecución automática y corrección</h3>
+<ol>
+<li>Ejecuta <code>mvn test</code> en la terminal. Algunas pruebas fallarán: <strong>anota en la memoria</strong> qué ejecuciones fallan y el mensaje de cada una.</li>
+<li>A partir de los fallos, localiza los <strong>dos defectos</strong> en el código. Explica cada uno en la memoria: línea, qué dice el código, qué dice la especificación.</li>
+<li>Corrige <strong>cada defecto en un commit distinto</strong>, con un mensaje que lo describa (por ejemplo <code>Corrige el límite superior del peso (30 kg es válido)</code>).</li>
+<li>Vuelve a ejecutar <code>mvn test</code>: todas las pruebas deben pasar. Ejecuta también la clase de prueba <strong>con cobertura</strong>.</li>
+<li>Haz <code>push</code>.</li>
+</ol>
+<h3 id="parte-e-vuelve-a-la-practica-01-los-caminos-no-bastan">Parte E. Vuelve a la PRÁCTICA 01: los caminos no bastan</h3>
+<p>Los caminos independientes de <code>contarAprobados</code> (PRÁCTICA 01) no garantizan que los <strong>límites</strong> estén bien.</p>
+<ol>
+<li>En el proyecto <code>ut03-practica01</code>, añade a <code>AnalisisArraysTest</code> una prueba parametrizada con los valores límite de la condición <code>nota &gt;= 5 &amp;&amp; nota &lt;= 10</code>, usando arrays de una sola nota (por ejemplo <code>4.99</code>, <code>5</code>, <code>10</code> y <code>10.01</code>) con su resultado esperado.</li>
+<li>Commit en ese repositorio: <code>Pruebas de valores límite de contarAprobados</code>, y <code>push</code>.</li>
+<li>Contesta en la memoria: si alguien cambiara <code>nota &gt;= 5</code> por <code>nota &gt; 5</code>, ¿lo detectarían tus pruebas de caminos de la PRÁCTICA 01? ¿Y la nueva prueba? Razónalo con los datos concretos que usaste.</li>
+</ol>
+<details>
+<summary>Ampliación opcional: integración continua</summary>
+<p>Añade al repositorio el fichero <code>.github/workflows/pruebas.yml</code> del apartado 9 de la teoría y comprueba en la pestaña <strong>Actions</strong> que las pruebas se ejecutan solas tras cada <code>push</code>. Incluye una captura en la memoria. No suma nota, pero el profesor lo tendrá en cuenta para redondear.</p>
+</details>
+<hr />
+<h2 id="entregables">Entregables</h2>
+<ol>
+<li><strong>Memoria en PDF</strong> (<code>apellido1_apellido2_nombre_ut03p02.pdf</code>) con:<ul>
+<li>Portada con tu nombre y el <strong>enlace al repositorio</strong>.</li>
+<li>Parte A: las tres tablas.</li>
+<li>Parte D: lista de ejecuciones que fallan con su mensaje, explicación de los dos defectos y su corrección.</li>
+<li>Parte E: enlace al commit de la prueba de límites en <code>eedd-ut03-practica01</code> y respuesta razonada.</li>
+<li><strong>Captura 1:</strong> salida de <code>mvn test</code> con fallos (antes de corregir).</li>
+<li><strong>Captura 2:</strong> salida de <code>mvn test</code> con <code>BUILD SUCCESS</code> (después de corregir).</li>
+<li><strong>Captura 3:</strong> informe de cobertura de <code>CalculadoraEnvio</code>.</li>
+<li><strong>Captura 4:</strong> historial de commits (<code>git log --oneline</code> o la pestaña <em>Commits</em> de GitHub).</li>
+</ul>
+</li>
+<li><strong>Repositorio de GitHub</strong> con el proyecto Maven completo (sin la carpeta <code>target/</code>).</li>
+</ol>
+<h2 id="entrega-en-moodle">Entrega en Moodle</h2>
+<p>Sube <strong>solo el PDF</strong> a la tarea <strong>"UT03 · PRÁCTICA 02"</strong> del aula virtual antes de la fecha indicada en ella. El profesor revisará el repositorio a partir del enlace. Las prácticas entregadas fuera de plazo no se califican (programación, apartado 9.3).</p>
+<h2 id="rubrica">Rúbrica</h2>
+<table>
+<thead>
+<tr>
+<th>Criterio</th>
+<th>CE</th>
+<th>Excelente</th>
+<th>Adecuado</th>
+<th>Insuficiente</th>
+<th>Puntos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clases de equivalencia</td>
+<td>b)</td>
+<td>Todas las clases de peso y zona, válidas y no válidas, con representante y esperado (2)</td>
+<td>Falta alguna clase o algún esperado (1)</td>
+<td>Faltan varias clases o están mal planteadas (0)</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Valores límite y tabla de casos</td>
+<td>b)</td>
+<td>Los cuatro límites con anterior/posterior y tabla completa (2)</td>
+<td>Falta algún límite o la tabla está incompleta (1)</td>
+<td>No aplica la técnica (0)</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Pruebas JUnit</td>
+<td>f)</td>
+<td>Todas las pruebas pedidas, parametrizadas, con excepciones, <code>null</code> y nombres legibles (2,5)</td>
+<td>Faltan algunos casos o no usa pruebas parametrizadas (1,25)</td>
+<td>Menos de la mitad de los casos o no compilan (0)</td>
+<td>2,5</td>
+</tr>
+<tr>
+<td>Detección y corrección de defectos</td>
+<td>b), f)</td>
+<td>Detecta, explica y corrige los dos defectos (1,5)</td>
+<td>Detecta y corrige uno (0,75)</td>
+<td>No los detecta con sus pruebas (0)</td>
+<td>1,5</td>
+</tr>
+<tr>
+<td>Ejecución automática con Maven</td>
+<td>g)</td>
+<td><code>mvn test</code> antes y después, con cobertura (1)</td>
+<td>Solo una de las ejecuciones (0,5)</td>
+<td>No usa Maven (0)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Límites sobre la PRÁCTICA 01 (parte E)</td>
+<td>b), f)</td>
+<td>Prueba parametrizada de límites correcta y respuesta razonada (0,5)</td>
+<td>Solo la prueba o solo la respuesta (0,25)</td>
+<td>Sin hacer (0)</td>
+<td>0,5</td>
+</tr>
+<tr>
+<td>Git y memoria</td>
+<td>—</td>
+<td>Commits separados y descriptivos, memoria clara con todas las capturas (0,5)</td>
+<td>Pocos commits o faltan capturas (0,25)</td>
+<td>Sin repositorio o memoria desordenada (0)</td>
+<td>0,5</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>10</strong></td>
+</tr>
+</tbody>
+</table>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navegación de pie de página">
+        <a href="../practica01/" class="btn btn-neutral float-left" title="PRÁCTICA 01"><span class="icon icon-circle-arrow-left"></span> Anterior</a>
+        <a href="../practica03/" class="btn btn-neutral float-right" title="PRÁCTICA 03">Siguiente <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Construído con <a href="https://properdocs.org/">ProperDocs</a> usando un <a href="https://github.com/readthedocs/sphinx_rtd_theme">tema</a> provisto por <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versiones">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../practica01/" style="color: #fcfcfc">&laquo; Anterior</a></span>
+    
+    
+      <span><a href="../practica03/" style="color: #fcfcfc">Siguiente &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../../..";</script>
+    <script src="../../../js/theme_extra.js"></script>
+    <script src="../../../js/theme.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      <script src="../../../js/copy-button.js"></script>
+      <script src="../../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

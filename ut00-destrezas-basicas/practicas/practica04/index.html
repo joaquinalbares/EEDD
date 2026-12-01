@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="es" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../../../img/favicon.ico" />
+    <title>PRÁCTICA 04 - Entornos de Desarrollo - IES Los Albares</title>
+    <link rel="stylesheet" href="../../../css/theme.css" />
+    <link rel="stylesheet" href="../../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../../../css/estilo.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var properdocs_page_name = "PR\u00c1CTICA 04";
+        var properdocs_page_input_path = "ut00-destrezas-basicas/practicas/practica04.md";
+        var properdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../../.." class="icon icon-home"> Entornos de Desarrollo - IES Los Albares
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+      <input type="text" name="q" placeholder="Buscar documentos" aria-label="Buscar documentos" title="Escriba el término de búsqueda aquí" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu de navegación">
+              <ul>
+                <li class="toctree-l1"><a class="" href="https://joaquinalbares.github.io/">HOME</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../..">GUÍA DEL MÓDULO</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT00</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">PRÁCTICA 04</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#objetivos">🎯 Objetivos</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#requisitos">🧰 Requisitos</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#1-lo-que-necesitas-de-markdown">1. Lo que necesitas de Markdown</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-enunciado">2. Enunciado</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-1-preparar-la-carpeta">Paso 1: Preparar la carpeta</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-2-escribir-el-curriculum">Paso 2: Escribir el currículum</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-3-elementos-de-markdown-obligatorios">Paso 3: Elementos de Markdown obligatorios</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#paso-4-comprimir">Paso 4: Comprimir</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#entregables">📑 Entregables</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#criterios-de-correccion">✅ Criterios de corrección</a>
+    </li>
+    </ul>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT01</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/ut01/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicio-libreta-lenguajes/">EJERCICIO DE LIBRETA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT02</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/teoria/ut02/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT03</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/teoria/ut03/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/ejercicio-caja-blanca-fidelizacion/">EJERCICIO CAJA BLANCA</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menú de navegación en móvil">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../..">Entornos de Desarrollo - IES Los Albares</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../.." class="icon icon-home" aria-label="Documentos"></a></li>
+          <li class="breadcrumb-item">UT00</li>
+      <li class="breadcrumb-item active">PRÁCTICA 04</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="practica-ut00p04-tu-curriculum-en-markdown">Práctica UT00P04: Tu currículum en Markdown</h1>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Entrega en el aula virtual</strong></td>
+<td><strong>UT00-P02</strong></td>
+</tr>
+<tr>
+<td><strong>Resultados de aprendizaje y criterios de evaluación</strong></td>
+<td>RA2 – CE c). Se califica dentro de las prácticas en el aula virtual del RA2</td>
+</tr>
+<tr>
+<td><strong>Duración estimada</strong></td>
+<td>2 sesiones (2 h)</td>
+</tr>
+<tr>
+<td><strong>Modalidad</strong></td>
+<td>Individual</td>
+</tr>
+<tr>
+<td><strong>Sistemas operativos</strong></td>
+<td>Xubuntu 24.04 o Windows 11</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="objetivos">🎯 Objetivos</h2>
+<ul>
+<li>Conocer la sintaxis básica de <strong>Markdown</strong>.</li>
+<li>Escribir un documento estructurado con títulos, listas, énfasis e imágenes.</li>
+<li>Preparar la forma en que documentarás todas las prácticas del curso.</li>
+</ul>
+<h2 id="requisitos">🧰 Requisitos</h2>
+<ul>
+<li>Haber hecho las <strong>Prácticas 01 a 03</strong> de la UT00.</li>
+<li>Un editor de texto plano: <strong>Mousepad</strong> (Xubuntu), <strong>Bloc de notas</strong> (Windows) o <strong>VS Code</strong>.</li>
+<li>Una foto tuya en formato <code>.jpg</code> o <code>.png</code>.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">¿Qué es Markdown?</p>
+<p><strong>Markdown</strong> es un lenguaje de marcas ligero: escribes texto plano con unos pocos símbolos (<code>#</code>, <code>*</code>, <code>-</code>…) y un programa lo convierte en un documento con formato. Se usa en la documentación de casi todos los proyectos de software: los ficheros <code>README.md</code> de GitHub, la documentación técnica, las notas… Estos mismos apuntes están escritos en Markdown.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Tus datos personales</p>
+<p>El currículum solo lo verá el profesor en el aula virtual. Aun así, usa tu <strong>correo de murciaeduca</strong> en lugar del personal y <strong>no incluyas</strong> tu DNI, tu dirección ni tu teléfono. Si prefieres no usar una foto tuya, puedes usar un avatar o un dibujo.</p>
+</div>
+<hr />
+<h2 id="1-lo-que-necesitas-de-markdown">1. Lo que necesitas de Markdown</h2>
+<table>
+<thead>
+<tr>
+<th>Quieres escribir…</th>
+<th>En Markdown escribes…</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Título de nivel 1</td>
+<td><code># Ana García López</code></td>
+<td>Título grande</td>
+</tr>
+<tr>
+<td>Título de nivel 2</td>
+<td><code>## Formación</code></td>
+<td>Subtítulo</td>
+</tr>
+<tr>
+<td>Título de nivel 3</td>
+<td><code>### 2024 - 2026</code></td>
+<td>Subtítulo más pequeño</td>
+</tr>
+<tr>
+<td><strong>Negrita</strong></td>
+<td><code>**Técnico Superior**</code></td>
+<td><strong>Técnico Superior</strong></td>
+</tr>
+<tr>
+<td><em>Cursiva</em></td>
+<td><code>*en curso*</code></td>
+<td><em>en curso</em></td>
+</tr>
+<tr>
+<td>Lista no numerada</td>
+<td><code>- Java</code> (un guion y un espacio al principio de cada línea)</td>
+<td>• Java</td>
+</tr>
+<tr>
+<td>Enlace</td>
+<td><code>[GitHub](https://github.com/usuario)</code></td>
+<td><a href="https://github.com/usuario">GitHub</a></td>
+</tr>
+<tr>
+<td>Imagen</td>
+<td><code>![Mi foto](foto.jpg)</code></td>
+<td>La imagen <code>foto.jpg</code></td>
+</tr>
+<tr>
+<td>Separador</td>
+<td><code>---</code> en una línea sola</td>
+<td>Una línea horizontal</td>
+</tr>
+</tbody>
+</table>
+<details>
+<summary>¿Cómo veo el resultado?</summary>
+<ul>
+<li>En <strong>VS Code</strong>, abre el fichero <code>.md</code> y pulsa <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-v">V</kbd></span> para ver la vista previa.</li>
+<li>Sin VS Code, puedes escribir con cualquier editor de texto plano: el profesor verá el resultado con formato.</li>
+</ul>
+<p>Deja siempre una <strong>línea en blanco</strong> antes y después de cada título y de cada lista: si no, algunos programas no muestran bien el formato.</p>
+</details>
+<hr />
+<h2 id="2-enunciado">2. Enunciado</h2>
+<h3 id="paso-1-preparar-la-carpeta">Paso 1: Preparar la carpeta</h3>
+<p>Crea la carpeta de la práctica y copia dentro tu foto con el nombre <strong><code>foto.jpg</code></strong> (o <code>foto.png</code>).</p>
+<p>En Xubuntu:</p>
+<div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>~/Escritorio/EDD_2026_2027/UT00_P02
+</code></pre></div>
+<p>En Windows (PowerShell):</p>
+<div class="highlight"><pre><span></span><code><span class="nb">Set-Location</span> <span class="p">(</span><span class="no">[Environment]</span><span class="p">::</span><span class="n">GetFolderPath</span><span class="p">(</span><span class="s2">"Desktop"</span><span class="p">))</span>
+<span class="nb">New-Item</span> <span class="n">-ItemType</span> <span class="n">Directory</span> <span class="n">-Path</span> <span class="n">EDD_2026_2027</span><span class="p">\</span><span class="n">UT00_P02</span>
+</code></pre></div>
+<h3 id="paso-2-escribir-el-curriculum">Paso 2: Escribir el currículum</h3>
+<p>Dentro de esa carpeta, crea el fichero <strong><code>NRE-UT00-P02.md</code></strong> (sustituye <code>NRE</code> por tu número; por ejemplo, <code>123456-UT00-P02.md</code>) con estos apartados, <strong>en este orden</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Apartado</th>
+<th>Qué debe incluir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Datos personales</strong></td>
+<td>Nombre y apellidos (título de nivel 1), correo de murciaeduca y tu foto</td>
+</tr>
+<tr>
+<td><strong>Puesto deseado / Especialidad</strong></td>
+<td>El puesto al que te gustaría optar al terminar el ciclo</td>
+</tr>
+<tr>
+<td><strong>Formación</strong></td>
+<td>Estudios realizados y en curso (este ciclo incluido, marcado <em>en curso</em>)</td>
+</tr>
+<tr>
+<td><strong>Experiencia previa</strong></td>
+<td>Trabajos, prácticas o voluntariados. Si no tienes, proyectos personales o del instituto</td>
+</tr>
+<tr>
+<td><strong>Habilidades</strong></td>
+<td>Lenguajes, herramientas e idiomas que conoces</td>
+</tr>
+<tr>
+<td><strong>Redes sociales</strong></td>
+<td>Enlaces a tus perfiles profesionales (por ejemplo, GitHub o LinkedIn). Si no tienes, déjalo indicado</td>
+</tr>
+</tbody>
+</table>
+<h3 id="paso-3-elementos-de-markdown-obligatorios">Paso 3: Elementos de Markdown obligatorios</h3>
+<p>Tu documento debe contener <strong>como mínimo</strong>:</p>
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox" disabled/> <strong>Títulos</strong> de al menos dos niveles (<code>#</code> y <code>##</code>).</li>
+<li class="task-list-item"><input type="checkbox" disabled/> Texto en <strong>negrita</strong>.</li>
+<li class="task-list-item"><input type="checkbox" disabled/> Texto en <em>cursiva</em>.</li>
+<li class="task-list-item"><input type="checkbox" disabled/> Al menos una <strong>lista no numerada</strong>.</li>
+<li class="task-list-item"><input type="checkbox" disabled/> Una <strong>imagen</strong> con tu foto, enlazada con una ruta relativa (<code>![Mi foto](foto.jpg)</code>).</li>
+</ul>
+<details>
+<summary>Ejemplo de comienzo</summary>
+<div class="highlight"><pre><span></span><code><span class="gh"># Ana García López</span>
+
+![<span class="nt">Mi foto</span>](<span class="na">foto.jpg</span>)
+
+<span class="k">-</span><span class="w"> </span><span class="gs">**Correo:**</span> ana.garcia@murciaeduca.es
+
+---
+
+<span class="gu">## Puesto deseado</span>
+
+Desarrolladora web <span class="ge">*backend*</span>.
+
+<span class="gu">## Formación</span>
+
+<span class="k">-</span><span class="w"> </span><span class="gs">**Técnico Superior en Desarrollo de Aplicaciones Web**</span>, IES Los Albares (<span class="ge">*en curso*</span>).
+<span class="k">-</span><span class="w"> </span>Bachillerato de Ciencias y Tecnología.
+</code></pre></div>
+</details>
+<h3 id="paso-4-comprimir">Paso 4: Comprimir</h3>
+<p>Comprime la carpeta <code>UT00_P02</code> en un fichero llamado <strong><code>NRE-UT00-P02.zip</code></strong>, tal como aprendiste en la práctica 03. Así el profesor recibe el <code>.md</code> <strong>y</strong> la foto, y la imagen se ve en su sitio.</p>
+<hr />
+<h2 id="entregables">📑 Entregables</h2>
+<ul>
+<li>El fichero <strong><code>NRE-UT00-P02.zip</code></strong>, que contiene:<ul>
+<li><code>NRE-UT00-P02.md</code></li>
+<li><code>foto.jpg</code> (o <code>foto.png</code>)</li>
+</ul>
+</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">Entrega en Moodle</p>
+<p>Sube el <code>.zip</code> a la tarea <strong>«UT00-P02 – Currículum en Markdown»</strong> del aula virtual (<a href="https://aulavirtual.murciaeduca.es">aulavirtual.murciaeduca.es</a>) antes de la fecha indicada en la tarea. Después, descárgalo y comprueba que la foto se ve al abrir el <code>.md</code>.</p>
+</div>
+<hr />
+<h2 id="criterios-de-correccion">✅ Criterios de corrección</h2>
+<table>
+<thead>
+<tr>
+<th>Criterio</th>
+<th>Excelente (100 %)</th>
+<th>Adecuado (50 %)</th>
+<th>Insuficiente (0 %)</th>
+<th>Peso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Apartados del currículum</td>
+<td>Los 6 apartados, en orden y con contenido</td>
+<td>Faltan uno o dos apartados</td>
+<td>Faltan más de dos</td>
+<td>30 %</td>
+</tr>
+<tr>
+<td>Elementos de Markdown</td>
+<td>Los 5 elementos obligatorios, bien usados</td>
+<td>Faltan uno o dos elementos o están mal usados</td>
+<td>Faltan más de dos</td>
+<td>40 %</td>
+</tr>
+<tr>
+<td>Imagen con ruta relativa</td>
+<td>La foto se ve al abrir el <code>.md</code> dentro de la carpeta descomprimida</td>
+<td>La imagen está, pero la ruta no funciona</td>
+<td>Sin imagen</td>
+<td>15 %</td>
+</tr>
+<tr>
+<td>Nombre y formato de la entrega</td>
+<td><code>.zip</code> y <code>.md</code> con el nombre <code>NRE-UT00-P02</code> correcto</td>
+<td>Nombre con pequeños errores</td>
+<td>Formato o nombre incorrectos</td>
+<td>15 %</td>
+</tr>
+</tbody>
+</table>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navegación de pie de página">
+        <a href="../practica03/" class="btn btn-neutral float-left" title="PRÁCTICA 03"><span class="icon icon-circle-arrow-left"></span> Anterior</a>
+        <a href="../../../ut01-teoria-del-software/teoria/ut01/" class="btn btn-neutral float-right" title="CONTENIDOS">Siguiente <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Construído con <a href="https://properdocs.org/">ProperDocs</a> usando un <a href="https://github.com/readthedocs/sphinx_rtd_theme">tema</a> provisto por <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versiones">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../practica03/" style="color: #fcfcfc">&laquo; Anterior</a></span>
+    
+    
+      <span><a href="../../../ut01-teoria-del-software/teoria/ut01/" style="color: #fcfcfc">Siguiente &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../../..";</script>
+    <script src="../../../js/theme_extra.js"></script>
+    <script src="../../../js/theme.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      <script src="../../../js/copy-button.js"></script>
+      <script src="../../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

@@ -56,17 +56,21 @@
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica03/">PRÁCTICA 03</a>
                   </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
               </ul>
               <p class="caption"><span class="caption-text">UT01</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/">CONTENIDOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/ut01/">CONTENIDOS</a>
                   </li>
-                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/practica01/">PRÁCTICA 01</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicio-libreta-lenguajes/">EJERCICIO DE LIBRETA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
                   </li>
               </ul>
               <p class="caption"><span class="caption-text">UT02</span></p>
               <ul class="current">
-                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/">CONTENIDOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/ut02/">CONTENIDOS</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../practica01/">PRÁCTICA 01</a>
                   </li>
@@ -141,7 +145,17 @@
               </ul>
               <p class="caption"><span class="caption-text">UT03</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/teoria/">CONTENIDOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/teoria/ut03/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/ejercicio-caja-blanca-fidelizacion/">EJERCICIO CAJA BLANCA</a>
                   </li>
               </ul>
       </div>
@@ -168,7 +182,7 @@
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
             <div class="section" itemprop="articleBody">
               
-                <h1 id="practica-ut02p02-instalacion-de-java-eclipse-temurin-y-configuracion-del-path">Práctica UT02P02: Instalación de Java (Eclipse Temurin) y configuración del PATH</h1>
+                <h2 id="ut02-practica-02-instalacion-de-java-eclipse-temurin-y-configuracion-del-path">UT02 - PRÁCTICA 02 · Instalación de Java (Eclipse Temurin) y configuración del PATH</h2>
 <table>
 <thead>
 <tr>
@@ -196,14 +210,14 @@
 </tbody>
 </table>
 <hr />
-<h2 id="objetivos">🎯 Objetivos</h2>
+<h3 id="objetivos">🎯 Objetivos</h3>
 <ul>
 <li>Instalar el kit de desarrollo de Java (<strong>JDK</strong>) de <strong>Eclipse Temurin</strong> en Xubuntu y en Windows 11.</li>
 <li>Entender qué son las variables de entorno <strong><code>PATH</code></strong> y <strong><code>JAVA_HOME</code></strong> y para qué sirven.</li>
 <li>Configurar <code>PATH</code> y <code>JAVA_HOME</code> en los dos sistemas operativos.</li>
 <li>Compilar y ejecutar un programa Java desde la terminal, diferenciando código fuente, <em>bytecode</em> y máquina virtual.</li>
 </ul>
-<h2 id="requisitos">🧰 Requisitos</h2>
+<h3 id="requisitos">🧰 Requisitos</h3>
 <ul>
 <li>Una máquina (física o virtual) con <strong>Xubuntu 24.04</strong> y otra con <strong>Windows 11</strong>.</li>
 <li>Usuario con permisos de administrador (<code>sudo</code> en Xubuntu; cuenta de administrador en Windows).</li>
@@ -216,7 +230,7 @@
 <p>Instalaremos siempre una versión <strong>LTS</strong> (<em>Long Term Support</em>, soporte a largo plazo), porque garantiza estabilidad y actualizaciones de seguridad durante años. En esta práctica usamos <strong>Java 21 LTS</strong>.</p>
 </div>
 <hr />
-<h2 id="1-conceptos-previos-path-y-java_home">1. Conceptos previos: <code>PATH</code> y <code>JAVA_HOME</code></h2>
+<h3 id="1-conceptos-previos-path-y-java_home">1. Conceptos previos: <code>PATH</code> y <code>JAVA_HOME</code></h3>
 <p>Cuando escribes un comando en la terminal (por ejemplo, <code>javac</code>), el sistema operativo no busca el programa en todo el disco: lo busca <strong>solo en las carpetas que aparecen en la variable de entorno <code>PATH</code></strong>, en orden, y ejecuta el primero que encuentra. Si la carpeta donde está <code>javac</code> no aparece en el <code>PATH</code>, verás un error como este:</p>
 <div class="highlight"><pre><span></span><code>javac: orden no encontrada                       (Xubuntu)
 "javac" no se reconoce como un comando interno… (Windows)
@@ -256,19 +270,19 @@
 </ol>
 </div>
 <hr />
-<h2 id="2-instalacion-en-xubuntu-2404">2. Instalación en Xubuntu 24.04</h2>
+<h3 id="2-instalacion-en-xubuntu-2404">2. Instalación en Xubuntu 24.04</h3>
 <p>Crea primero la carpeta de la práctica:</p>
 <div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>~/ut02p02<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">cd</span><span class="w"> </span>~/ut02p02
 </code></pre></div>
-<h3 id="paso-1-actualizar-el-sistema-e-instalar-las-herramientas-necesarias">Paso 1: Actualizar el sistema e instalar las herramientas necesarias</h3>
+<h4 id="paso-1-actualizar-el-sistema-e-instalar-las-herramientas-necesarias">Paso 1: Actualizar el sistema e instalar las herramientas necesarias</h4>
 <div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>update<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>sudo<span class="w"> </span>apt<span class="w"> </span>upgrade<span class="w"> </span>-y
 sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>wget<span class="w"> </span>apt-transport-https<span class="w"> </span>gpg
 </code></pre></div>
-<h3 id="paso-2-anadir-la-clave-del-repositorio-de-adoptium">Paso 2: Añadir la clave del repositorio de Adoptium</h3>
+<h4 id="paso-2-anadir-la-clave-del-repositorio-de-adoptium">Paso 2: Añadir la clave del repositorio de Adoptium</h4>
 <p>La clave GPG permite comprobar que los paquetes que descargas proceden realmente de Adoptium y no han sido modificados:</p>
 <div class="highlight"><pre><span></span><code>wget<span class="w"> </span>-qO<span class="w"> </span>-<span class="w"> </span>https://packages.adoptium.net/artifactory/api/gpg/key/public<span class="w"> </span><span class="p">|</span><span class="w"> </span>gpg<span class="w"> </span>--dearmor<span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/apt/trusted.gpg.d/adoptium.gpg<span class="w"> </span>&gt;<span class="w"> </span>/dev/null
 </code></pre></div>
-<h3 id="paso-3-anadir-el-repositorio-de-temurin">Paso 3: Añadir el repositorio de Temurin</h3>
+<h4 id="paso-3-anadir-el-repositorio-de-temurin">Paso 3: Añadir el repositorio de Temurin</h4>
 <div class="highlight"><pre><span></span><code><span class="nb">echo</span><span class="w"> </span><span class="s2">"deb https://packages.adoptium.net/artifactory/deb </span><span class="k">$(</span>awk<span class="w"> </span>-F<span class="o">=</span><span class="w"> </span><span class="s1">'/^VERSION_CODENAME/{print$2}'</span><span class="w"> </span>/etc/os-release<span class="k">)</span><span class="s2"> main"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/apt/sources.list.d/adoptium.list
 </code></pre></div>
 <details>
@@ -276,11 +290,11 @@ sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> <
 <p>Lee el nombre en clave de tu versión de Ubuntu del fichero <code>/etc/os-release</code> (en Xubuntu 24.04 es <code>noble</code>) y lo inserta en la línea del repositorio. Así se descarga el paquete compilado para tu versión.</p>
 <p>En distribuciones derivadas que <strong>no</strong> son sabores oficiales de Ubuntu (por ejemplo, Linux Mint), hay que cambiar <code>VERSION_CODENAME</code> por <code>UBUNTU_CODENAME</code>. Xubuntu es un sabor oficial, así que no hace falta.</p>
 </details>
-<h3 id="paso-4-instalar-el-jdk">Paso 4: Instalar el JDK</h3>
+<h4 id="paso-4-instalar-el-jdk">Paso 4: Instalar el JDK</h4>
 <div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>update
 sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>temurin-21-jdk
 </code></pre></div>
-<h3 id="paso-5-comprobar-la-instalacion">Paso 5: Comprobar la instalación</h3>
+<h4 id="paso-5-comprobar-la-instalacion">Paso 5: Comprobar la instalación</h4>
 <div class="highlight"><pre><span></span><code>java<span class="w"> </span>-version
 javac<span class="w"> </span>-version
 </code></pre></div>
@@ -294,17 +308,17 @@ sudo<span class="w"> </span>update-alternatives<span class="w"> </span>--config<
 <p>Escribe el número de la opción que contiene <code>temurin-21</code> y pulsa <span class="keys"><kbd class="key-enter">Enter</kbd></span>.</p>
 </div>
 <hr />
-<h2 id="3-configuracion-de-path-y-java_home-en-xubuntu">3. Configuración de <code>PATH</code> y <code>JAVA_HOME</code> en Xubuntu</h2>
+<h3 id="3-configuracion-de-path-y-java_home-en-xubuntu">3. Configuración de <code>PATH</code> y <code>JAVA_HOME</code> en Xubuntu</h3>
 <p>Al instalar con <code>apt</code>, el sistema crea enlaces en <code>/usr/bin</code>, que ya está en el <code>PATH</code>; por eso <code>java</code> funciona sin hacer nada más. Aun así, vamos a configurar las variables <strong>a mano</strong>, porque es lo que necesitarás con herramientas como Maven o si algún día instalas un JDK descargado en un <code>.tar.gz</code>.</p>
-<h3 id="paso-1-localizar-la-carpeta-del-jdk">Paso 1: Localizar la carpeta del JDK</h3>
+<h4 id="paso-1-localizar-la-carpeta-del-jdk">Paso 1: Localizar la carpeta del JDK</h4>
 <div class="highlight"><pre><span></span><code>readlink<span class="w"> </span>-f<span class="w"> </span><span class="s2">"</span><span class="k">$(</span>which<span class="w"> </span>javac<span class="k">)</span><span class="s2">"</span>
 </code></pre></div>
 <p>La salida será parecida a <code>/usr/lib/jvm/temurin-21-jdk-amd64/bin/javac</code>. La carpeta raíz del JDK (tu <code>JAVA_HOME</code>) es la parte <strong>anterior</strong> a <code>/bin/javac</code>.</p>
-<h3 id="paso-2-ver-el-path-actual">Paso 2: Ver el <code>PATH</code> actual</h3>
+<h4 id="paso-2-ver-el-path-actual">Paso 2: Ver el <code>PATH</code> actual</h4>
 <div class="highlight"><pre><span></span><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$PATH</span>
 </code></pre></div>
 <p>Las carpetas aparecen separadas por <strong>dos puntos</strong> (<code>:</code>).</p>
-<h3 id="paso-3-anadir-las-variables-a-bashrc">Paso 3: Añadir las variables a <code>~/.bashrc</code></h3>
+<h4 id="paso-3-anadir-las-variables-a-bashrc">Paso 3: Añadir las variables a <code>~/.bashrc</code></h4>
 <p>El fichero <code>~/.bashrc</code> se ejecuta cada vez que abres una terminal. Añade al final las dos variables:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">echo</span><span class="w"> </span><span class="s1">'export JAVA_HOME=/usr/lib/jvm/temurin-21-jdk-amd64'</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.bashrc
 <span class="nb">echo</span><span class="w"> </span><span class="s1">'export PATH="$JAVA_HOME/bin:$PATH"'</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.bashrc
@@ -313,7 +327,7 @@ sudo<span class="w"> </span>update-alternatives<span class="w"> </span>--config<
 <p class="admonition-title">Cuidado con <code>&gt;&gt;</code></p>
 <p>Usa siempre <strong>dos</strong> símbolos <code>&gt;&gt;</code> (añadir al final). Con uno solo (<code>&gt;</code>) <strong>borrarías todo el contenido</strong> de tu <code>~/.bashrc</code>.</p>
 </div>
-<h3 id="paso-4-cargar-los-cambios-y-comprobar">Paso 4: Cargar los cambios y comprobar</h3>
+<h4 id="paso-4-cargar-los-cambios-y-comprobar">Paso 4: Cargar los cambios y comprobar</h4>
 <div class="highlight"><pre><span></span><code><span class="nb">source</span><span class="w"> </span>~/.bashrc
 <span class="nb">echo</span><span class="w"> </span><span class="nv">$JAVA_HOME</span>
 <span class="nb">echo</span><span class="w"> </span><span class="nv">$PATH</span>
@@ -322,14 +336,14 @@ java<span class="w"> </span>-version
 </code></pre></div>
 <p><code>echo $PATH</code> debe mostrar ahora la carpeta <code>…/temurin-21-jdk-amd64/bin</code> <strong>al principio</strong> de la lista.</p>
 <hr />
-<h2 id="4-instalacion-en-windows-11">4. Instalación en Windows 11</h2>
-<h3 id="paso-1-descargar-el-instalador">Paso 1: Descargar el instalador</h3>
+<h3 id="4-instalacion-en-windows-11">4. Instalación en Windows 11</h3>
+<h4 id="paso-1-descargar-el-instalador">Paso 1: Descargar el instalador</h4>
 <ol>
 <li>Entra en <a href="https://adoptium.net/es/temurin/releases/">https://adoptium.net/es/temurin/releases/</a>.</li>
 <li>Selecciona: <strong>Sistema operativo</strong> <code>Windows</code>, <strong>Arquitectura</strong> <code>x64</code>, <strong>Tipo de paquete</strong> <code>JDK</code>, <strong>Versión</strong> <code>21 - LTS</code>.</li>
 <li>Descarga el fichero <strong><code>.msi</code></strong>.</li>
 </ol>
-<h3 id="paso-2-ejecutar-el-instalador-y-elegir-las-opciones">Paso 2: Ejecutar el instalador y elegir las opciones</h3>
+<h4 id="paso-2-ejecutar-el-instalador-y-elegir-las-opciones">Paso 2: Ejecutar el instalador y elegir las opciones</h4>
 <p>Ejecuta el <code>.msi</code> y avanza hasta la pantalla <strong>Configuración personalizada</strong> (<em>Custom Setup</em>). Comprueba que están marcadas estas opciones (haz clic en el icono de cada una y elige <em>Se instalará en la unidad de disco duro local</em>):</p>
 <table>
 <thead>
@@ -370,21 +384,21 @@ java<span class="w"> </span>-version
 </code></pre></div>
 <p>En este caso <strong>no</strong> se crea <code>JAVA_HOME</code>, así que tendrás que configurarla a mano como se explica en el apartado 5.</p>
 </details>
-<h3 id="paso-3-comprobar-la-instalacion">Paso 3: Comprobar la instalación</h3>
+<h4 id="paso-3-comprobar-la-instalacion">Paso 3: Comprobar la instalación</h4>
 <p>Cierra todas las terminales abiertas y abre una <strong>nueva</strong> (las variables de entorno solo se leen al abrir la terminal). En <strong>PowerShell</strong>:</p>
 <div class="highlight"><pre><span></span><code><span class="n">java</span> <span class="n">-version</span>
 <span class="n">javac</span> <span class="n">-version</span>
 </code></pre></div>
 <hr />
-<h2 id="5-configuracion-de-path-y-java_home-en-windows-11">5. Configuración de <code>PATH</code> y <code>JAVA_HOME</code> en Windows 11</h2>
+<h3 id="5-configuracion-de-path-y-java_home-en-windows-11">5. Configuración de <code>PATH</code> y <code>JAVA_HOME</code> en Windows 11</h3>
 <p>Aunque el instalador ya haya creado las variables, debes saber <strong>revisarlas y crearlas a mano</strong>: es una tarea habitual cuando una herramienta no encuentra Java.</p>
-<h3 id="paso-1-abrir-el-editor-de-variables-de-entorno">Paso 1: Abrir el editor de variables de entorno</h3>
+<h4 id="paso-1-abrir-el-editor-de-variables-de-entorno">Paso 1: Abrir el editor de variables de entorno</h4>
 <ol>
 <li>Pulsa <span class="keys"><kbd class="key-windows">Win</kbd></span> y escribe <strong>«variables de entorno»</strong>.</li>
 <li>Abre <strong>Editar las variables de entorno del sistema</strong>.</li>
 <li>Pulsa el botón <strong>Variables de entorno…</strong></li>
 </ol>
-<h3 id="paso-2-revisar-o-crear-java_home">Paso 2: Revisar o crear <code>JAVA_HOME</code></h3>
+<h4 id="paso-2-revisar-o-crear-java_home">Paso 2: Revisar o crear <code>JAVA_HOME</code></h4>
 <p>En <strong>Variables del sistema</strong>:</p>
 <ul>
 <li>Si ya existe <code>JAVA_HOME</code>, selecciónala y pulsa <strong>Editar</strong> para comprobar su valor.</li>
@@ -398,7 +412,7 @@ java<span class="w"> </span>-version
 <p class="admonition-title">Sin <code>\bin</code></p>
 <p><code>JAVA_HOME</code> apunta a la carpeta <strong>raíz</strong> del JDK, <strong>sin</strong> <code>\bin</code> al final.</p>
 </div>
-<h3 id="paso-3-revisar-o-anadir-la-entrada-en-path">Paso 3: Revisar o añadir la entrada en <code>Path</code></h3>
+<h4 id="paso-3-revisar-o-anadir-la-entrada-en-path">Paso 3: Revisar o añadir la entrada en <code>Path</code></h4>
 <ol>
 <li>En <strong>Variables del sistema</strong>, selecciona <strong>Path</strong> y pulsa <strong>Editar</strong>.</li>
 <li>
@@ -411,7 +425,7 @@ java<span class="w"> </span>-version
 </li>
 <li>Acepta todas las ventanas.</li>
 </ol>
-<h3 id="paso-4-comprobar-la-configuracion">Paso 4: Comprobar la configuración</h3>
+<h4 id="paso-4-comprobar-la-configuracion">Paso 4: Comprobar la configuración</h4>
 <p>Abre una <strong>nueva</strong> ventana de PowerShell:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">echo </span><span class="nv">$env:JAVA_HOME</span>
 <span class="nv">$env:Path</span> <span class="n">-split</span> <span class="s1">';'</span>
@@ -427,7 +441,7 @@ where java
 </code></pre></div>
 </details>
 <hr />
-<h2 id="6-prueba-final-compilar-y-ejecutar-en-los-dos-sistemas">6. Prueba final: compilar y ejecutar en los dos sistemas</h2>
+<h3 id="6-prueba-final-compilar-y-ejecutar-en-los-dos-sistemas">6. Prueba final: compilar y ejecutar en los dos sistemas</h3>
 <p>Realiza estos pasos <strong>en Xubuntu (carpeta <code>~/ut02p02</code>) y en Windows</strong> (crea una carpeta <code>ut02p02</code> en tus Documentos).</p>
 <ol>
 <li>
@@ -458,7 +472,7 @@ where java
 </li>
 </ol>
 <hr />
-<h2 id="entregables">📑 Entregables</h2>
+<h3 id="entregables">📑 Entregables</h3>
 <p>Carpeta <strong><code>ut02p02</code></strong> comprimida en un fichero llamado <strong><code>ut02p02_apellido_nombre.zip</code></strong> con:</p>
 <ul>
 <li><code>HolaMundo.java</code>.</li>
@@ -479,7 +493,7 @@ where java
 <p>Sube el <code>.zip</code> a la tarea <strong>«UT02 – Práctica 02: Java y PATH»</strong> del aula virtual (<a href="https://aulavirtual.murciaeduca.es">aulavirtual.murciaeduca.es</a>) antes de la fecha indicada en la tarea.</p>
 </div>
 <hr />
-<h2 id="criterios-de-correccion">✅ Criterios de corrección</h2>
+<h3 id="criterios-de-correccion">✅ Criterios de corrección</h3>
 <table>
 <thead>
 <tr>
@@ -542,6 +556,7 @@ where java
 </tr>
 </tbody>
 </table>
+<hr />
               
             </div>
           </div><footer>

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="es" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../../../img/favicon.ico" />
+    <title>EXAMEN UT 03 · PRUEBAS DE CAJA BLANCA - Entornos de Desarrollo - IES Los Albares</title>
+    <link rel="stylesheet" href="../../../css/theme.css" />
+    <link rel="stylesheet" href="../../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../../../css/estilo.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var properdocs_page_name = "EXAMEN UT 03 \u00b7 PRUEBAS DE CAJA BLANCA";
+        var properdocs_page_input_path = "ut03-pruebas/practicas/ejercicios-caja-blanca-ut03.md";
+        var properdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../../.." class="icon icon-home"> Entornos de Desarrollo - IES Los Albares
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+      <input type="text" name="q" placeholder="Buscar documentos" aria-label="Buscar documentos" title="Escriba el término de búsqueda aquí" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu de navegación">
+              <ul>
+                <li class="toctree-l1"><a class="" href="https://joaquinalbares.github.io/">HOME</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../..">GUÍA DEL MÓDULO</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT00</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT01</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/ut01/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicio-libreta-lenguajes/">EJERCICIO DE LIBRETA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT02</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/teoria/ut02/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut02-entornos-integrados-ide/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">UT03</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/ut03/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ejercicio-caja-blanca-fidelizacion/">EJERCICIO CAJA BLANCA</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menú de navegación en móvil">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../..">Entornos de Desarrollo - IES Los Albares</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../.." class="icon icon-home" aria-label="Documentos"></a></li>
+      <li class="breadcrumb-item active">EXAMEN UT 03 · PRUEBAS DE CAJA BLANCA</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="examen-ut-03-pruebas-de-caja-blanca">EXAMEN UT 03 · PRUEBAS DE CAJA BLANCA</h1>
+<p><strong>Entornos de Desarrollo · 1.º DAW · IES Los Albares · Curso 2026-27</strong></p>
+<p>Nombre y apellidos: ______________________________________________ Fecha: ____________</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Resultado de aprendizaje</strong></td>
+<td>RA3. Verifica el funcionamiento de programas diseñando y realizando pruebas.</td>
+</tr>
+<tr>
+<td><strong>Criterio evaluado</strong></td>
+<td>RA3 – CE b) Se han definido casos de prueba.</td>
+</tr>
+<tr>
+<td><strong>Bloque</strong></td>
+<td>B1 · Diseño de pruebas y pruebas unitarias</td>
+</tr>
+<tr>
+<td><strong>Duración</strong></td>
+<td>1 sesión de 55 minutos</td>
+</tr>
+<tr>
+<td><strong>Material</strong></td>
+<td>Bolígrafo y regla. Sin apuntes, sin ordenador.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Ejercicio</th>
+<th>Apartado</th>
+<th>Puntos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Coste de envío</td>
+<td>a) Numeración de nodos y grafo de flujo</td>
+<td>2</td>
+</tr>
+<tr>
+<td></td>
+<td>b) Complejidad ciclomática y nodos predicado</td>
+<td>1,5</td>
+</tr>
+<tr>
+<td></td>
+<td>c) Caminos independientes</td>
+<td>1,5</td>
+</tr>
+<tr>
+<td></td>
+<td>d) Casos de prueba justificados</td>
+<td>1,5</td>
+</tr>
+<tr>
+<td></td>
+<td>e) Camino no factible</td>
+<td>0,5</td>
+</tr>
+<tr>
+<td>2. Revisión de pruebas</td>
+<td>a), b) y c)</td>
+<td>3</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td><strong>10</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Normas para el grafo</p>
+<ul>
+<li>Sentencias consecutivas sin saltos → <strong>un solo nodo</strong>.</li>
+<li><strong>Cada condición simple</strong> es un nodo predicado (Java evalúa <code>||</code> y <code>&amp;&amp;</code> en cortocircuito).</li>
+<li>Todas las salidas deben llegar a un <strong>único nodo final</strong>.</li>
+<li>Marca con <strong>V</strong> y <strong>F</strong> las dos aristas que salen de cada nodo predicado.</li>
+</ul>
+</div>
+<hr />
+<h2 id="ejercicio-1-coste-de-envio-7-puntos-ra3-ce-b">Ejercicio 1. Coste de envío (7 puntos) — RA3 – CE b)</h2>
+<p>Una tienda online calcula el coste de sus envíos con este método:</p>
+<ul>
+<li>Si el peso o la distancia no son positivos, devuelve un mensaje de error.</li>
+<li>Los paquetes de <strong>más de 20 kg</strong> pagan 15 € fijos más 0,10 € por km; el resto, 5 € más 0,05 € por km.</li>
+<li>Los clientes <strong>premium</strong> tienen un 20 % de descuento si el coste supera los 10 €.</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="nf">calcularEnvio</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">peso</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">distancia</span><span class="p">,</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="n">esPremium</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">coste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.0</span><span class="p">;</span><span class="w">                                 </span><span class="c1">// ___</span>
+<span class="w">    </span><span class="n">String</span><span class="w"> </span><span class="n">resultado</span><span class="p">;</span><span class="w">                                   </span><span class="c1">// ___</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">peso</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">distancia</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">                  </span><span class="c1">// ___   ___</span>
+<span class="w">        </span><span class="n">resultado</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"Error: datos no válidos"</span><span class="p">;</span><span class="w">          </span><span class="c1">// ___</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">peso</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">20</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">                                </span><span class="c1">// ___</span>
+<span class="w">            </span><span class="n">coste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">15.0</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">distancia</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">0.10</span><span class="p">;</span><span class="w">            </span><span class="c1">// ___</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">coste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">5.0</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">distancia</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">0.05</span><span class="p">;</span><span class="w">             </span><span class="c1">// ___</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">esPremium</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">coste</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">10</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">                  </span><span class="c1">// ___   ___</span>
+<span class="w">            </span><span class="n">coste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">coste</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">0.80</span><span class="p">;</span><span class="w">                       </span><span class="c1">// ___</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="n">resultado</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"Coste del envío: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">coste</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" €"</span><span class="p">;</span><span class="w"> </span><span class="c1">// ___</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">resultado</span><span class="p">;</span><span class="w">                                   </span><span class="c1">// ___</span>
+<span class="p">}</span>
+</code></pre></div>
+<p><strong>a)</strong> Escribe en los huecos <code>// ___</code> del código el número de nodo de cada sentencia o condición (en las líneas con condición compuesta hay dos huecos: uno por condición simple). Después dibuja el <strong>grafo de flujo</strong>, numerando los nodos y marcando V/F en las aristas que salen de los nodos predicado. (2 puntos)</p>
+<p><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></p>
+<p><strong>b)</strong> Calcula la <strong>complejidad ciclomática V(G)</strong> con <strong>las tres fórmulas</strong>, indicando los valores de A, N y P y señalando las regiones en tu grafo. Enumera los <strong>nodos predicado</strong>. ¿Qué riesgo tiene este método? (1,5 puntos)</p>
+<table>
+<thead>
+<tr>
+<th>Fórmula</th>
+<th>Cálculo</th>
+<th>V(G)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Regiones</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>A − N + 2</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P + 1</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Nodos predicado: ____________________________________ Riesgo: ____________________</p>
+<p><strong>c)</strong> Escribe un conjunto de <strong>caminos independientes</strong> (tantos como indica V(G)). Para cada camino, señala qué arista nueva aporta respecto a los anteriores. (1,5 puntos)</p>
+<table>
+<thead>
+<tr>
+<th>Camino</th>
+<th>Nodos</th>
+<th>Arista(s) nueva(s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C2</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C3</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C4</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C5</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C6</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>d)</strong> Diseña un <strong>caso de prueba</strong> para cada camino: valores de entrada y resultado esperado <strong>exacto</strong> (la cadena que devuelve el método). Justifica brevemente por qué esos valores fuerzan el camino. (1,5 puntos)</p>
+<table>
+<thead>
+<tr>
+<th>Camino</th>
+<th><code>peso</code></th>
+<th><code>distancia</code></th>
+<th><code>esPremium</code></th>
+<th>Resultado esperado</th>
+<th>Justificación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C4</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C5</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C6</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>e)</strong> Uno de los caminos del grafo que pasa por el descuento <strong>no se puede recorrer con ningún dato de entrada</strong>. Indica cuál es (secuencia de nodos) y explica por qué es imposible. (0,5 puntos)</p>
+<p><br><br><br><br></p>
+<hr />
+<h2 id="ejercicio-2-revision-de-pruebas-3-puntos-ra3-ce-b">Ejercicio 2. Revisión de pruebas (3 puntos) — RA3 – CE b)</h2>
+<p>Un compañero ha preparado estas pruebas para el método <code>contarAprobados</code> y asegura que, como la tabla tiene tres casos, ya ha probado todos los caminos.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">contarAprobados</span><span class="p">(</span><span class="kt">int</span><span class="o">[]</span><span class="w"> </span><span class="n">notas</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">aprobados</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w">                              </span><span class="c1">// ___</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w">                                      </span><span class="c1">// ___</span>
+<span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">notas</span><span class="p">.</span><span class="na">length</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">                      </span><span class="c1">// ___</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">notas</span><span class="o">[</span><span class="n">i</span><span class="o">]</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">notas</span><span class="o">[</span><span class="n">i</span><span class="o">]</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">10</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">      </span><span class="c1">// ___   ___</span>
+<span class="w">            </span><span class="n">aprobados</span><span class="o">++</span><span class="p">;</span><span class="w">                            </span><span class="c1">// ___</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="n">i</span><span class="o">++</span><span class="p">;</span><span class="w">                                        </span><span class="c1">// ___</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">aprobados</span><span class="p">;</span><span class="w">                               </span><span class="c1">// ___</span>
+<span class="p">}</span>
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Caso</th>
+<th><code>notas</code></th>
+<th>Resultado esperado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CP1</td>
+<td><code>{}</code></td>
+<td>0</td>
+</tr>
+<tr>
+<td>CP2</td>
+<td><code>{7}</code></td>
+<td>1</td>
+</tr>
+<tr>
+<td>CP3</td>
+<td><code>{3}</code></td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>a)</strong> Numera los nodos en el código, dibuja el grafo y calcula V(G) con <strong>dos</strong> fórmulas. (1 punto)</p>
+<p><br><br><br><br><br><br><br><br></p>
+<p><strong>b)</strong> Escribe la secuencia de nodos que recorre cada uno de los tres casos del compañero. (1 punto)</p>
+<table>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Nodos recorridos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CP1</td>
+<td></td>
+</tr>
+<tr>
+<td>CP2</td>
+<td></td>
+</tr>
+<tr>
+<td>CP3</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>c)</strong> ¿Tiene razón tu compañero? Indica qué arista del grafo <strong>no recorre ninguno</strong> de sus casos, escribe el camino que falta y propón un caso de prueba CP4 (entrada y resultado esperado) que lo fuerce. (1 punto)</p>
+<p><br><br><br><br></p>
+<hr />
+<h2 id="criterios-de-correccion">Criterios de corrección</h2>
+<ul>
+<li><strong>Grafo (1 a y 2 a):</strong> nodos agrupados según las normas, una condición simple por nodo predicado, nodo final único y V/F en todas las aristas de salida de los predicados. Un grafo con errores se corrige "en cadena": los apartados siguientes se puntúan según <strong>tu</strong> grafo si son coherentes con él.</li>
+<li><strong>V(G):</strong> cada fórmula bien aplicada puntúa por separado. Si las tres no coinciden y no lo indicas, se resta la mitad del apartado.</li>
+<li><strong>Caminos:</strong> cada camino debe ir del nodo inicial al final y aportar al menos una arista nueva. No se puntúan caminos no factibles.</li>
+<li><strong>Casos de prueba:</strong> valores que realmente fuerzan el camino y resultado esperado exacto, incluido el formato de la cadena (<code>7.5</code>, no <code>7,5</code>). Sin justificación, la mitad de la puntuación.</li>
+<li><strong>Presentación:</strong> grafo legible, hecho con regla. Un grafo ilegible no se corrige.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Construído con <a href="https://properdocs.org/">ProperDocs</a> usando un <a href="https://github.com/readthedocs/sphinx_rtd_theme">tema</a> provisto por <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versiones">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+    
+  </span>
+</div>
+    <script src="../../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../../..";</script>
+    <script src="../../../js/theme_extra.js"></script>
+    <script src="../../../js/theme.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      <script src="../../../js/copy-button.js"></script>
+      <script src="../../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

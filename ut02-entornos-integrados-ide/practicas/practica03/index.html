@@ -56,17 +56,21 @@
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica03/">PRÁCTICA 03</a>
                   </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut00-destrezas-basicas/practicas/practica04/">PRÁCTICA 04</a>
+                  </li>
               </ul>
               <p class="caption"><span class="caption-text">UT01</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/">CONTENIDOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/teoria/ut01/">CONTENIDOS</a>
                   </li>
-                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/practica01/">PRÁCTICA 01</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicio-libreta-lenguajes/">EJERCICIO DE LIBRETA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut01-teoria-del-software/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
                   </li>
               </ul>
               <p class="caption"><span class="caption-text">UT02</span></p>
               <ul class="current">
-                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/">CONTENIDOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../teoria/ut02/">CONTENIDOS</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../practica01/">PRÁCTICA 01</a>
                   </li>
@@ -155,7 +159,17 @@
               </ul>
               <p class="caption"><span class="caption-text">UT03</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/teoria/">CONTENIDOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/teoria/ut03/">CONTENIDOS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica01/">PRÁCTICA 01</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica02/">PRÁCTICA 02</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/practica03/">PRÁCTICA 03</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/ejercicios-clase/">EJERCICIOS DE CLASE</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../../ut03-pruebas/practicas/ejercicio-caja-blanca-fidelizacion/">EJERCICIO CAJA BLANCA</a>
                   </li>
               </ul>
       </div>
@@ -182,7 +196,7 @@
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
             <div class="section" itemprop="articleBody">
               
-                <h1 id="practica-ut02p03-instalacion-y-configuracion-de-visual-studio-code-para-java">Práctica UT02P03: Instalación y configuración de Visual Studio Code para Java</h1>
+                <h2 id="ut02-practica-03-instalacion-y-configuracion-de-visual-studio-code-para-java">UT02 - PRÁCTICA 03 · Instalación y configuración de Visual Studio Code para Java</h2>
 <table>
 <thead>
 <tr>
@@ -210,7 +224,7 @@
 </tbody>
 </table>
 <hr />
-<h2 id="objetivos">🎯 Objetivos</h2>
+<h3 id="objetivos">🎯 Objetivos</h3>
 <ul>
 <li>Instalar <strong>Visual Studio Code</strong> en Xubuntu y en Windows 11.</li>
 <li>Usar el comando <strong><code>code</code></strong> desde la terminal y comprobar que está en el <code>PATH</code>.</li>
@@ -219,7 +233,7 @@
 <li>Crear, ejecutar y depurar un proyecto Java.</li>
 <li>Personalizar el editor y configurar sus actualizaciones.</li>
 </ul>
-<h2 id="requisitos">🧰 Requisitos</h2>
+<h3 id="requisitos">🧰 Requisitos</h3>
 <ul>
 <li>Haber terminado la <strong>Práctica 02</strong>: Temurin 21 instalado y <code>JAVA_HOME</code> y <code>PATH</code> configurados en los dos sistemas.</li>
 <li>Usuario con permisos de administrador.</li>
@@ -235,19 +249,19 @@
 <p>Durante la práctica, dibuja en tu <strong>cuaderno</strong> un esquema de la ventana de VS Code y señala sus partes: <strong>barra de actividad</strong>, <strong>barra lateral</strong>, <strong>editor</strong>, <strong>panel</strong> (terminal, problemas, consola de depuración) y <strong>barra de estado</strong>. Indica para qué sirve cada una.</p>
 </div>
 <hr />
-<h2 id="1-instalacion-en-xubuntu-2404">1. Instalación en Xubuntu 24.04</h2>
+<h3 id="1-instalacion-en-xubuntu-2404">1. Instalación en Xubuntu 24.04</h3>
 <p>Instalaremos VS Code desde el <strong>repositorio oficial de Microsoft</strong>. Así se actualizará junto con el resto del sistema cada vez que hagas <code>sudo apt upgrade</code>.</p>
 <p>Crea primero la carpeta de la práctica:</p>
 <div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>~/ut02p03<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">cd</span><span class="w"> </span>~/ut02p03
 </code></pre></div>
-<h3 id="paso-1-actualizar-el-sistema-e-instalar-las-herramientas-necesarias">Paso 1: Actualizar el sistema e instalar las herramientas necesarias</h3>
+<h4 id="paso-1-actualizar-el-sistema-e-instalar-las-herramientas-necesarias">Paso 1: Actualizar el sistema e instalar las herramientas necesarias</h4>
 <div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>update<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>sudo<span class="w"> </span>apt<span class="w"> </span>upgrade<span class="w"> </span>-y
 sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>wget<span class="w"> </span>gpg<span class="w"> </span>apt-transport-https
 </code></pre></div>
-<h3 id="paso-2-anadir-la-clave-de-microsoft">Paso 2: Añadir la clave de Microsoft</h3>
+<h4 id="paso-2-anadir-la-clave-de-microsoft">Paso 2: Añadir la clave de Microsoft</h4>
 <div class="highlight"><pre><span></span><code>wget<span class="w"> </span>-qO-<span class="w"> </span>https://packages.microsoft.com/keys/microsoft.asc<span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>gpg<span class="w"> </span>--dearmor<span class="w"> </span>-o<span class="w"> </span>/usr/share/keyrings/microsoft.gpg
 </code></pre></div>
-<h3 id="paso-3-anadir-el-repositorio-de-vs-code">Paso 3: Añadir el repositorio de VS Code</h3>
+<h4 id="paso-3-anadir-el-repositorio-de-vs-code">Paso 3: Añadir el repositorio de VS Code</h4>
 <p>Crea el fichero <code>/etc/apt/sources.list.d/vscode.sources</code> con este contenido:</p>
 <div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/apt/sources.list.d/vscode.sources<span class="w"> </span>&gt;<span class="w"> </span>/dev/null<span class="w"> </span><span class="s">&lt;&lt;'EOF'</span>
 <span class="s">Types: deb</span>
@@ -262,11 +276,11 @@ sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> <
 <summary>¿Por qué este formato y no una línea <code>deb …</code> como en cursos anteriores?</summary>
 <p>Las versiones recientes de Ubuntu usan el formato <strong>deb822</strong> (ficheros <code>.sources</code>, con un campo por línea), más fácil de leer que la antigua línea única de los ficheros <code>.list</code>. Las dos formas funcionan, pero no debes tener <strong>las dos a la vez</strong> para el mismo repositorio, porque <code>apt</code> mostraría avisos de repositorio duplicado.</p>
 </details>
-<h3 id="paso-4-instalar-vs-code">Paso 4: Instalar VS Code</h3>
+<h4 id="paso-4-instalar-vs-code">Paso 4: Instalar VS Code</h4>
 <div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>update
 sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>code
 </code></pre></div>
-<h3 id="paso-5-comprobar-la-instalacion-y-el-comando-code">Paso 5: Comprobar la instalación y el comando <code>code</code></h3>
+<h4 id="paso-5-comprobar-la-instalacion-y-el-comando-code">Paso 5: Comprobar la instalación y el comando <code>code</code></h4>
 <div class="highlight"><pre><span></span><code>code<span class="w"> </span>--version
 which<span class="w"> </span>code
 </code></pre></div>
@@ -279,10 +293,10 @@ which<span class="w"> </span>code
 <p>Durante la instalación te preguntará si quieres añadir el repositorio de Microsoft para recibir actualizaciones: responde que <strong>sí</strong>.</p>
 </details>
 <hr />
-<h2 id="2-instalacion-en-windows-11">2. Instalación en Windows 11</h2>
-<h3 id="paso-1-descargar-el-instalador">Paso 1: Descargar el instalador</h3>
+<h3 id="2-instalacion-en-windows-11">2. Instalación en Windows 11</h3>
+<h4 id="paso-1-descargar-el-instalador">Paso 1: Descargar el instalador</h4>
 <p>Entra en <a href="https://code.visualstudio.com/download">code.visualstudio.com/download</a> y descarga el <strong>User Installer</strong> de Windows x64. Se instala solo para tu usuario y no necesita permisos de administrador.</p>
-<h3 id="paso-2-ejecutar-el-instalador">Paso 2: Ejecutar el instalador</h3>
+<h4 id="paso-2-ejecutar-el-instalador">Paso 2: Ejecutar el instalador</h4>
 <p>En la pantalla <strong>Seleccione las tareas adicionales</strong>, marca estas opciones:</p>
 <table>
 <thead>
@@ -321,7 +335,7 @@ which<span class="w"> </span>code
 <div class="highlight"><pre><span></span><code><span class="n">winget</span> <span class="n">install</span> <span class="n">Microsoft</span><span class="p">.</span><span class="n">VisualStudioCode</span>
 </code></pre></div>
 </details>
-<h3 id="paso-3-comprobar-la-instalacion-y-el-comando-code">Paso 3: Comprobar la instalación y el comando <code>code</code></h3>
+<h4 id="paso-3-comprobar-la-instalacion-y-el-comando-code">Paso 3: Comprobar la instalación y el comando <code>code</code></h4>
 <p>Abre una <strong>nueva</strong> ventana de PowerShell (las variables de entorno se leen al abrir la terminal):</p>
 <div class="highlight"><pre><span></span><code><span class="n">code</span> <span class="p">-</span><span class="n">-version</span>
 <span class="n">where</span><span class="p">.</span><span class="n">exe</span> <span class="n">code</span>
@@ -336,8 +350,8 @@ which<span class="w"> </span>code
 <p>El comando de la paleta <strong>«Shell Command: Install 'code' command in PATH»</strong> que verás en algunos tutoriales <strong>solo existe en macOS</strong>.</p>
 </div>
 <hr />
-<h2 id="3-primer-arranque-y-uso-del-comando-code">3. Primer arranque y uso del comando <code>code</code></h2>
-<h3 id="paso-1-abrir-vs-code-desde-la-terminal">Paso 1: Abrir VS Code desde la terminal</h3>
+<h3 id="3-primer-arranque-y-uso-del-comando-code">3. Primer arranque y uso del comando <code>code</code></h3>
+<h4 id="paso-1-abrir-vs-code-desde-la-terminal">Paso 1: Abrir VS Code desde la terminal</h4>
 <p>El comando <code>code</code> abre VS Code directamente en una carpeta o fichero. En los dos sistemas, desde la carpeta de la práctica:</p>
 <table>
 <thead>
@@ -374,17 +388,17 @@ which<span class="w"> </span>code
 </tbody>
 </table>
 <p>Ejecuta <code>code .</code> dentro de <code>ut02p03</code>. La primera vez, VS Code te preguntará si <strong>confías en los autores</strong> de la carpeta: responde que sí, porque es tu propia carpeta.</p>
-<h3 id="paso-2-poner-vs-code-en-castellano">Paso 2: Poner VS Code en castellano</h3>
+<h4 id="paso-2-poner-vs-code-en-castellano">Paso 2: Poner VS Code en castellano</h4>
 <ol>
 <li>Pulsa <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span> para abrir la <strong>paleta de comandos</strong>.</li>
 <li>Escribe <code>Configure Display Language</code> y selecciona <strong>Español</strong>.</li>
 <li>Si no aparece, VS Code te ofrecerá instalar el paquete de idioma <strong>Spanish Language Pack for Visual Studio Code</strong>. Instálalo y reinicia cuando te lo pida.</li>
 </ol>
-<h3 id="paso-3-elegir-un-tema">Paso 3: Elegir un tema</h3>
+<h4 id="paso-3-elegir-un-tema">Paso 3: Elegir un tema</h4>
 <p>Abre la paleta de comandos y busca <strong>Preferencias: Tema de color</strong>. Elige el que prefieras; puedes cambiarlo cuando quieras.</p>
 <hr />
-<h2 id="4-extensiones-anadir-y-eliminar-modulos">4. Extensiones: añadir y eliminar módulos</h2>
-<h3 id="paso-1-instalar-el-extension-pack-for-java">Paso 1: Instalar el Extension Pack for Java</h3>
+<h3 id="4-extensiones-anadir-y-eliminar-modulos">4. Extensiones: añadir y eliminar módulos</h3>
+<h4 id="paso-1-instalar-el-extension-pack-for-java">Paso 1: Instalar el Extension Pack for Java</h4>
 <ol>
 <li>Pulsa el icono <strong>Extensiones</strong> de la barra de actividad (o <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-x">X</kbd></span>).</li>
 <li>Busca <strong>Extension Pack for Java</strong> (publicado por Microsoft, identificador <code>vscjava.vscode-java-pack</code>).</li>
@@ -428,7 +442,7 @@ which<span class="w"> </span>code
 <p>Comprueba desde la terminal qué extensiones tienes instaladas:</p>
 <div class="highlight"><pre><span></span><code>code<span class="w"> </span>--list-extensions
 </code></pre></div>
-<h3 id="paso-2-instalar-y-desinstalar-una-extension-desde-la-terminal">Paso 2: Instalar y desinstalar una extensión desde la terminal</h3>
+<h4 id="paso-2-instalar-y-desinstalar-una-extension-desde-la-terminal">Paso 2: Instalar y desinstalar una extensión desde la terminal</h4>
 <p>Instala la extensión <strong>Markdown All in One</strong>, que te será útil para escribir la documentación de las prácticas:</p>
 <div class="highlight"><pre><span></span><code>code<span class="w"> </span>--install-extension<span class="w"> </span>yzhang.markdown-all-in-one
 code<span class="w"> </span>--list-extensions
@@ -439,11 +453,11 @@ code<span class="w"> </span>--list-extensions
 </code></pre></div>
 <p>Vuelve a instalarla (desde la terminal o desde la vista Extensiones); la usarás en el entregable.</p>
 <hr />
-<h2 id="5-indicar-a-vs-code-que-jdk-debe-usar">5. Indicar a VS Code qué JDK debe usar</h2>
+<h3 id="5-indicar-a-vs-code-que-jdk-debe-usar">5. Indicar a VS Code qué JDK debe usar</h3>
 <p>La extensión de Java busca el JDK en <code>JAVA_HOME</code> y en el <code>PATH</code>. Si hiciste bien la práctica 02, ya encontrará <strong>Temurin 21</strong>. Aun así, vamos a comprobarlo y a fijarlo en la configuración.</p>
-<h3 id="paso-1-comprobar-el-jdk-detectado">Paso 1: Comprobar el JDK detectado</h3>
+<h4 id="paso-1-comprobar-el-jdk-detectado">Paso 1: Comprobar el JDK detectado</h4>
 <p>Abre la paleta de comandos y ejecuta <strong>Java: Configure Java Runtime</strong>. En la pestaña <strong>Project JDKs</strong> debe aparecer el JDK 21 de Temurin.</p>
-<h3 id="paso-2-fijar-el-jdk-en-la-configuracion-de-usuario">Paso 2: Fijar el JDK en la configuración de usuario</h3>
+<h4 id="paso-2-fijar-el-jdk-en-la-configuracion-de-usuario">Paso 2: Fijar el JDK en la configuración de usuario</h4>
 <p>Abre la paleta de comandos y ejecuta <strong>Preferencias: Abrir configuración de usuario (JSON)</strong>. Añade la configuración de tu sistema dentro de las llaves <code>{ }</code> (si ya hay otras líneas, separa cada entrada con una coma).</p>
 <p>En <strong>Xubuntu</strong>:</p>
 <div class="highlight"><pre><span></span><code><span class="nt">"java.configuration.runtimes"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
@@ -468,8 +482,8 @@ code<span class="w"> </span>--list-extensions
 <p>Sustituye <code>jdk-21.0.x.y-hotspot</code> por el nombre real de la carpeta que tengas en <code>C:\Program Files\Eclipse Adoptium</code>. Es el mismo valor que pusiste en <code>JAVA_HOME</code> en la práctica 02.</p>
 </div>
 <hr />
-<h2 id="6-crear-ejecutar-y-depurar-un-proyecto-java">6. Crear, ejecutar y depurar un proyecto Java</h2>
-<h3 id="paso-1-crear-el-proyecto">Paso 1: Crear el proyecto</h3>
+<h3 id="6-crear-ejecutar-y-depurar-un-proyecto-java">6. Crear, ejecutar y depurar un proyecto Java</h3>
+<h4 id="paso-1-crear-el-proyecto">Paso 1: Crear el proyecto</h4>
 <ol>
 <li>Abre la paleta de comandos y ejecuta <strong>Java: Create Java Project…</strong></li>
 <li>Elige <strong>No build tools</strong> (sin Maven ni Gradle; los veremos en la UT03).</li>
@@ -483,7 +497,7 @@ code<span class="w"> </span>--list-extensions
 ├── src/App.java            ← código fuente
 └── README.md
 </code></pre></div>
-<h3 id="paso-2-escribir-el-programa">Paso 2: Escribir el programa</h3>
+<h4 id="paso-2-escribir-el-programa">Paso 2: Escribir el programa</h4>
 <p>Sustituye el contenido de <code>src/App.java</code> por este:</p>
 <div class="highlight"><pre><span></span><code><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">App</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -501,9 +515,9 @@ code<span class="w"> </span>--list-extensions
 <span class="w">    </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
-<h3 id="paso-3-ejecutar">Paso 3: Ejecutar</h3>
+<h4 id="paso-3-ejecutar">Paso 3: Ejecutar</h4>
 <p>Pulsa <strong>Run</strong> (encima del método <code>main</code>) o el botón ▷ de la esquina superior derecha. La salida aparece en el <strong>terminal</strong> integrado.</p>
-<h3 id="paso-4-depurar">Paso 4: Depurar</h3>
+<h4 id="paso-4-depurar">Paso 4: Depurar</h4>
 <ol>
 <li>Haz clic a la izquierda del número de la línea <code>suma = suma + i;</code> para poner un <strong>punto de ruptura</strong> (aparece un círculo rojo).</li>
 <li>Pulsa <strong>Debug</strong> encima del método <code>main</code> (o <span class="keys"><kbd class="key-f5">F5</kbd></span>).</li>
@@ -515,7 +529,7 @@ code<span class="w"> </span>--list-extensions
 <p>Antes de depurar, haz en tu <strong>cuaderno</strong> la <strong>traza</strong> del bucle: una tabla con los valores de <code>i</code> y <code>suma</code> en cada vuelta. Después, compruébala con el depurador.</p>
 </div>
 <hr />
-<h2 id="7-personalizar-y-automatizar-el-editor">7. Personalizar y automatizar el editor</h2>
+<h3 id="7-personalizar-y-automatizar-el-editor">7. Personalizar y automatizar el editor</h3>
 <p>Abre la configuración de usuario en JSON (como en el apartado 5) y añade estas opciones:</p>
 <div class="highlight"><pre><span></span><code><span class="nt">"editor.fontSize"</span><span class="p">:</span><span class="w"> </span><span class="mi">16</span><span class="p">,</span>
 <span class="nt">"editor.formatOnSave"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
@@ -557,7 +571,7 @@ code<span class="w"> </span>--list-extensions
 </ul>
 </details>
 <hr />
-<h2 id="8-configurar-las-actualizaciones">8. Configurar las actualizaciones</h2>
+<h3 id="8-configurar-las-actualizaciones">8. Configurar las actualizaciones</h3>
 <p>Abre <strong>Configuración</strong> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-comma">,</kbd></span>) y busca <code>update</code>:</p>
 <table>
 <thead>
@@ -589,7 +603,7 @@ code<span class="w"> </span>--list-extensions
 </ul>
 </div>
 <hr />
-<h2 id="entregables">📑 Entregables</h2>
+<h3 id="entregables">📑 Entregables</h3>
 <p>Carpeta <strong><code>ut02p03</code></strong> comprimida en un fichero llamado <strong><code>ut02p03_NRE.zip</code></strong> con:</p>
 <ul>
 <li>El proyecto <strong><code>hola-vscode</code></strong> completo (de uno de los dos sistemas).</li>
@@ -612,7 +626,7 @@ code<span class="w"> </span>--list-extensions
 <p>Sube el <code>.zip</code> a la tarea <strong>«UT02 – Práctica 03: VS Code para Java»</strong> del aula virtual (<a href="https://aulavirtual.murciaeduca.es">aulavirtual.murciaeduca.es</a>) antes de la fecha indicada en la tarea.</p>
 </div>
 <hr />
-<h2 id="criterios-de-correccion">✅ Criterios de corrección</h2>
+<h3 id="criterios-de-correccion">✅ Criterios de corrección</h3>
 <table>
 <thead>
 <tr>
@@ -683,6 +697,7 @@ code<span class="w"> </span>--list-extensions
 </tr>
 </tbody>
 </table>
+<hr />
               
             </div>
           </div><footer>
