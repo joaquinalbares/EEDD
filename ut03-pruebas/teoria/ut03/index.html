@@ -1272,6 +1272,35 @@ mvn<span class="w"> </span>clean<span class="w"> </span>package<span class="w"> 
 <p><em>RA3 – CE c), f), g)</em></p>
 <p><strong>JUnit</strong> es el <em>framework</em> estándar de pruebas unitarias en Java. Una prueba es un <strong>método de una clase de prueba</strong> que llama al código y <strong>comprueba el resultado con una aserción</strong>.</p>
 <h3 id="81-mi-primera-prueba">8.1. Mi primera prueba</h3>
+<p>Vamos a probar la clase del ejemplo del apartado 6.3. Este es el <strong>código que se prueba</strong>; va en <code>src/main/java/es/albares/eedd/ut03/PrecioEntrada.java</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">package</span><span class="w"> </span><span class="nn">es.albares.eedd.ut03</span><span class="p">;</span>
+
+<span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">PrecioEntrada</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">    </span><span class="cm">/**</span>
+<span class="cm">     * Calcula el precio de la entrada de cine según la edad.</span>
+<span class="cm">     *</span>
+<span class="cm">     * @param edad edad del espectador (de 0 a 120)</span>
+<span class="cm">     * @return precio en euros</span>
+<span class="cm">     * @throws IllegalArgumentException si la edad es menor que 0 o mayor que 120</span>
+<span class="cm">     */</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="nf">calcularPrecio</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">edad</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">edad</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">edad</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">120</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">throw</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">IllegalArgumentException</span><span class="p">(</span><span class="s">"Edad no válida: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">edad</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">edad</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="mf">0.0</span><span class="p">;</span><span class="w">   </span><span class="c1">// de 0 a 3 años: gratis</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">edad</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">17</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="mf">5.0</span><span class="p">;</span><span class="w">   </span><span class="c1">// de 4 a 17 años</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">edad</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">64</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="mf">8.0</span><span class="p">;</span><span class="w">   </span><span class="c1">// de 18 a 64 años</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="mf">4.0</span><span class="p">;</span><span class="w">   </span><span class="c1">// de 65 a 120 años</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Y esta es su <strong>clase de prueba</strong>, en <code>src/test/java/es/albares/eedd/ut03/PrecioEntradaTest.java</code>:</p>
 <div class="highlight"><pre><span></span><code><span class="kn">package</span><span class="w"> </span><span class="nn">es.albares.eedd.ut03</span><span class="p">;</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">org.junit.jupiter.api.DisplayName</span><span class="p">;</span>
@@ -1441,6 +1470,19 @@ mvn<span class="w"> </span>clean<span class="w"> </span>package<span class="w"> 
 <details>
 <summary>¿Y en Python? pytest</summary>
 <p>Si un ejercicio es en Python, el equivalente a JUnit es <strong>pytest</strong>. Las pruebas son funciones que empiezan por <code>test_</code> dentro de ficheros <code>test_*.py</code>, y se usa <code>assert</code> directamente:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># precio.py (código que se prueba)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">calcular_precio</span><span class="p">(</span><span class="n">edad</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">edad</span> <span class="o">&lt;</span> <span class="mi">0</span> <span class="ow">or</span> <span class="n">edad</span> <span class="o">&gt;</span> <span class="mi">120</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Edad no válida: </span><span class="si">{</span><span class="n">edad</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">edad</span> <span class="o">&lt;=</span> <span class="mi">3</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mf">0.0</span>
+    <span class="k">elif</span> <span class="n">edad</span> <span class="o">&lt;=</span> <span class="mi">17</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mf">5.0</span>
+    <span class="k">elif</span> <span class="n">edad</span> <span class="o">&lt;=</span> <span class="mi">64</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mf">8.0</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mf">4.0</span>
+</code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="c1"># test_precio.py</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pytest</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">precio</span><span class="w"> </span><span class="kn">import</span> <span class="n">calcular_precio</span>
